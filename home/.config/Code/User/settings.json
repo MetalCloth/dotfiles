@@ -1,0 +1,7 @@
+{
+    "editor.minimap.enabled": false,
+    "files.autoSave": "afterDelay",
+    "codeium.enableCodeLens": false,
+    "chat.viewSessions.orientation": "stacked",
+    "workbench.editor.empty.hint": "hidden"
+}

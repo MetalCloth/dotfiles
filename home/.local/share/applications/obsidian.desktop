@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Obsidian
+Comment=Knowledge base and notes (AppImage 1.13.7)
+Exec=/home/puneet/Applications/Obsidian-1.13.7.AppImage --no-sandbox %U
+Icon=obsidian
+Terminal=false
+Type=Application
+Categories=Office;Utility;
+Keywords=notes;markdown;knowledge;vault;obsidian;
+StartupWMClass=md.obsidian.Obsidian
+StartupNotify=true
+MimeType=x-scheme-handler/obsidian;

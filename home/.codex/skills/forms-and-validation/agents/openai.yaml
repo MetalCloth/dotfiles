@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forms & Validation"
+  short_description: "react-hook-form + zod with shadcn/ui Form"
+  default_prompt: "Help me build forms with react-hook-form, zod validation, and accessible error handling"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auth Screens"
+  short_description: "Login, signup, and password reset UI"
+  default_prompt: "Help me build secure authentication screens with proper validation and UX"

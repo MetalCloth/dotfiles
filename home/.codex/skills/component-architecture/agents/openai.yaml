@@ -1,0 +1,4 @@
+interface:
+  display_name: "Component Architecture"
+  short_description: "React component structure with shadcn/ui and cva"
+  default_prompt: "Help me structure React components using shadcn/ui, cva variants, and compound patterns"

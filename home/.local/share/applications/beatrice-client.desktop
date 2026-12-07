@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Beatrice Client
+Comment=Beatrice voice changer through Wine
+Exec=/home/puneet/.local/bin/beatrice-client
+Path=/home/puneet/.local/opt/beatrice-client
+Icon=audio-input-microphone
+Terminal=false
+Categories=AudioVideo;Audio;
+StartupNotify=true

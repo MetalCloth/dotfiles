@@ -1,0 +1,6 @@
+#!/bin/sh
+# Open ncdu in its own themed terminal; pass any normal ncdu options.
+if [ "$#" -eq 0 ]; then
+    set -- "$HOME"
+fi
+exec /usr/bin/foot --config=/home/puneet/.config/ncdu/foot.ini -- /usr/bin/ncdu "$@"

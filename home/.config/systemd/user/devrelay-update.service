@@ -1,0 +1,6 @@
+[Unit]
+Description=DevRelay gateway and skill refresh
+
+[Service]
+Type=oneshot
+ExecStart=/home/puneet/.devrelay/bin/devrelay-update

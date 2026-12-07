@@ -1,0 +1,4 @@
+interface:
+  display_name: "Responsive Layout"
+  short_description: "App shell, sidebar, and responsive grids"
+  default_prompt: "Help me build responsive app layouts with sidebar, topbar, and fluid grids"

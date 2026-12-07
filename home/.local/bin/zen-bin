@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 -I /home/puneet/.local/opt/zen-launch-lock/browser-launch-lock.py --browser zen "$@"

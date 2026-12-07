@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test-Driven Development"
+  short_description: "Red-green-refactor TDD workflow"
+  default_prompt: "Help me practice test-driven development with red-green-refactor cycles"

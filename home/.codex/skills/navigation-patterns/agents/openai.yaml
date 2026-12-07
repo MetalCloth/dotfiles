@@ -1,0 +1,4 @@
+interface:
+  display_name: "Navigation Patterns"
+  short_description: "Sidebar, command palette, tabs, and breadcrumbs"
+  default_prompt: "Help me build navigation with sidebar, command palette, tabs, and breadcrumbs"

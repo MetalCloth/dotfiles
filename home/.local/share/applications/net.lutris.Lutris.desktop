@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=Lutris
+StartupWMClass=net.lutris.Lutris
+Comment=Video Game Preservation Platform
+Categories=Game;PackageManager;
+Keywords=gaming;wine;emulator;
+Exec=/home/puneet/.local/bin/lutris %U
+Icon=/home/puneet/.local/opt/lutris/source/share/icons/hicolor/scalable/apps/net.lutris.Lutris.svg
+Terminal=false
+Type=Application
+StartupNotify=true
+MimeType=x-scheme-handler/lutris;application/x-lutris;
+X-GNOME-UsesNotifications=true

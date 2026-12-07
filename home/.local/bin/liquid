@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+config="${HOME}/.config/foot/liquid.ini"
+workdir="${PWD}"
+
+args=(
+  --config "$config"
+  --app-id "liquid-foot"
+  --title "liquid"
+  --working-directory "$workdir"
+)
+
+if [ "$#" -gt 0 ]; then
+  exec foot "${args[@]}" "$@"
+else
+  exec foot "${args[@]}"
+fi

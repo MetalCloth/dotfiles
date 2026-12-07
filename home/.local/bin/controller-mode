@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+exec /home/puneet/controller-mode/.venv/bin/controller-mode "$@"

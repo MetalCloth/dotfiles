@@ -1,0 +1,7 @@
+[Unit]
+Description=Monitor Phone Lab health and backup freshness
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/puneet/Documents/Codex/2026-08-23/can
+ExecStart=/usr/bin/python3 /home/puneet/Documents/Codex/2026-08-23/can/work/phone-lab-monitor.py

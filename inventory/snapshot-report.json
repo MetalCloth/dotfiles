@@ -1,0 +1,18 @@
+{
+  "captured_at": "2026-12-07T10:25:14.837193+00:00",
+  "files": 942,
+  "bytes": 17660198,
+  "skipped": [
+    {
+      "path": ".config/systemd/user/graphical-session.target.wants/nala.service",
+      "reason": "link outside home"
+    },
+    {
+      "path": ".config/autostart/windscribe.desktop",
+      "reason": "link outside home"
+    }
+  ],
+  "unavailable_inventory": [
+    "flatpak-apps.txt"
+  ]
+}

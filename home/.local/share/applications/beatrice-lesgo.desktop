@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=LESGO - Beatrice
+Comment=LESGO voice changer through Lutris
+Exec=/home/puneet/.local/bin/lesgo
+Path=/home/puneet/.local/opt/beatrice-lesgo
+Icon=audio-input-microphone
+Terminal=false
+Categories=AudioVideo;Audio;
+StartupNotify=true

@@ -1,0 +1,3770 @@
+{
+  ".Xresources": {
+    "sha256": "de36dfb8b5152ec78cf15bdb4270f60754d10fca298513d6ab2f4e522bbcaf22",
+    "mode": 420
+  },
+  ".agents/AGENTS.md": {
+    "sha256": "363c84a727f940b83d3f61d92b15cbe31cd04ba8b202ee4e8f53edd99cd9bfe5",
+    "mode": 420
+  },
+  ".agents/skills/advanced-evaluation/SKILL.md": {
+    "sha256": "8b9e3d9de07a0505ae2b42df2e15dd75bab5f2486e336194481c558e0648ded0",
+    "mode": 420
+  },
+  ".agents/skills/advanced-evaluation/references/bias-mitigation.md": {
+    "sha256": "bf43f18e5cc20f803546fece9e90fe032a2d54f6d4280dfd5cd2af3b0707fc17",
+    "mode": 420
+  },
+  ".agents/skills/advanced-evaluation/references/evaluation-pipeline.md": {
+    "sha256": "72e95259a14db1da9ddb3b979c71e821e75aa80d729da956eaaedc94a8e9b3d2",
+    "mode": 420
+  },
+  ".agents/skills/advanced-evaluation/references/implementation-patterns.md": {
+    "sha256": "73711fad51abf1bcc20a12491968baea65d6e16fde1a397be4f0648bd44fbec4",
+    "mode": 420
+  },
+  ".agents/skills/advanced-evaluation/references/metrics-guide.md": {
+    "sha256": "3882bf84692a82f33e3a2ffecdc94b475a4bd84545b0015cf38810c734a7bef8",
+    "mode": 420
+  },
+  ".agents/skills/advanced-evaluation/scripts/evaluation_example.py": {
+    "sha256": "4965a42dfbf0ba54e184d654e3c6a781ebf3915b8da5e6f3ee1b5819a23125f1",
+    "mode": 420
+  },
+  ".agents/skills/context-fundamentals/SKILL.md": {
+    "sha256": "03b56e1c40edc6314b1f204498c3ba40163a32e63bdbceaeba93513ccddcaba6",
+    "mode": 420
+  },
+  ".agents/skills/context-fundamentals/references/context-components.md": {
+    "sha256": "a2deabba79769ab610ce941a6d94ed769512842a639c87ef92fc29e68c25fc33",
+    "mode": 420
+  },
+  ".agents/skills/context-fundamentals/scripts/context_manager.py": {
+    "sha256": "b2aa1bf10e677253abb017054f53168a094c096c7ef71fffe5151db6c74206cf",
+    "mode": 420
+  },
+  ".agents/skills/context-optimization/SKILL.md": {
+    "sha256": "8cecc30872ec76752aadd7b6dceb40033e3b3efbc5dd2ee52c5d09bb4229b706",
+    "mode": 420
+  },
+  ".agents/skills/context-optimization/references/optimization_techniques.md": {
+    "sha256": "8fa1c2eaca5965d5e9bdf1823236514f83ed8cf0f6b5a21511c139ffce061bec",
+    "mode": 420
+  },
+  ".agents/skills/context-optimization/scripts/compaction.py": {
+    "sha256": "7d7986d82639e60cf6c8aca470fc8d2b80507e33340dc208b00d7727a168a978",
+    "mode": 420
+  },
+  ".agents/skills/devrelay-challenges/SKILL.md": {
+    "sha256": "47a27100f268ec51dc00014573137fab22859bcb4eac92cd3e8b37d18a078d85",
+    "mode": 420
+  },
+  ".agents/skills/devrelay-community-wisdom/SKILL.md": {
+    "sha256": "3ab4dd900a94707a903a54d7816b364bc0332822a2c19219779cf2173d0cd019",
+    "mode": 420
+  },
+  ".agents/skills/devrelay-knowledge/SKILL.md": {
+    "sha256": "a7b09dcccbcca30e97886ff6ff6aa47dff33cf12b96656c846b8af1a21829efc",
+    "mode": 420
+  },
+  ".agents/skills/devrelay-mlh-organizer-applications/SKILL.md": {
+    "sha256": "594a1d66c5b5382760ac0e035f596cb7c7860ad50c2e89f0d6f6476026758c19",
+    "mode": 420
+  },
+  ".agents/skills/devrelay-mlh-submissions/SKILL.md": {
+    "sha256": "d27cb729dd2d8b75ed61c8ec537e23df57002fbb66acb6ade76db871642a2dc2",
+    "mode": 420
+  },
+  ".agents/skills/devrelay-navigator/SKILL.md": {
+    "sha256": "5544236fe27fab39c61f0fa86cd3eb123f1067aef1f58f5cbc9447c22c6c5532",
+    "mode": 420
+  },
+  ".agents/skills/devrelay-offers/SKILL.md": {
+    "sha256": "85b67e45d4a54944f5caa50659ad7374958dd1badca1251bceb8cf775e10ae95",
+    "mode": 420
+  },
+  ".agents/skills/devrelay-organizing/SKILL.md": {
+    "sha256": "14894bfc7ccdca580e0b449f2e0b5ad55709cc2c87613d2e9debcde04dcc221e",
+    "mode": 420
+  },
+  ".agents/skills/devrelay-publishing/SKILL.md": {
+    "sha256": "6db05ad08498f31f3917ec2ba08d1dc234cf51dbdc6978f65bf2000b59f65225",
+    "mode": 420
+  },
+  ".agents/skills/devrelay-sessions/SKILL.md": {
+    "sha256": "521389d8cf16b02fdd636ca34c9b22f4f89134aa22e24f7247f660680323c083",
+    "mode": 420
+  },
+  ".agents/skills/devrelay-sponsor-skills/SKILL.md": {
+    "sha256": "6caaab89324263e776ade788a0c1908c4f1d14b096227608b5ecd45228edf04f",
+    "mode": 420
+  },
+  ".agents/skills/evaluation/SKILL.md": {
+    "sha256": "1f31cda0910dfd48d928e1485b303b739608ceeb0babca0e9a6f821cbf4320ff",
+    "mode": 420
+  },
+  ".agents/skills/evaluation/references/metrics.md": {
+    "sha256": "342db4111af7a627ea1ce90ac17a637d553ee3b8bcbcc3017b4cbc0c7695a4a8",
+    "mode": 420
+  },
+  ".agents/skills/evaluation/scripts/evaluator.py": {
+    "sha256": "c4736f9211cd494d1da594f1ecccd1a0ed8d95ee50a084561f4432b624328c67",
+    "mode": 420
+  },
+  ".agents/skills/filesystem-context/SKILL.md": {
+    "sha256": "bbde98d3481f1f51394e9fa84bbfff6807d9cce1f91dcf9161280fef17ae7f94",
+    "mode": 420
+  },
+  ".agents/skills/filesystem-context/references/implementation-patterns.md": {
+    "sha256": "78380a2f426f43bcae4658d6498e0953470c3398673e807d861c268d9b96b6b2",
+    "mode": 420
+  },
+  ".agents/skills/filesystem-context/scripts/filesystem_context.py": {
+    "sha256": "daccf94285ec679ff39f28d3531dea92528a9443736009d8949e488bb21330bb",
+    "mode": 420
+  },
+  ".agents/skills/harness-engineering/SKILL.md": {
+    "sha256": "dde3d8f46d4d09dbab41358baa3e8310d7fdfcd2fbefa127153ac4f6b5ef7b16",
+    "mode": 420
+  },
+  ".agents/skills/memory-systems/SKILL.md": {
+    "sha256": "9e2b38ffe9474ba19c93b3d75c80e683705d82e8a4b59af16d603d133bab8d2f",
+    "mode": 420
+  },
+  ".agents/skills/memory-systems/references/implementation.md": {
+    "sha256": "3bd3fa6464a42624f09a31ee262e2e76a4b1c4d10a8e677f398fd08f7b3fccc8",
+    "mode": 420
+  },
+  ".agents/skills/memory-systems/scripts/memory_store.py": {
+    "sha256": "42fc44b2d7545de833b6c70f0ed711285dd3009e631f0711ffe48150ad2c795e",
+    "mode": 420
+  },
+  ".agents/skills/multi-agent-patterns/SKILL.md": {
+    "sha256": "786ff9345eb49f1d8e1bc5183e437a6d882f15b50bdb2ce0055a9d54390a3ce2",
+    "mode": 420
+  },
+  ".agents/skills/multi-agent-patterns/references/frameworks.md": {
+    "sha256": "9bdfc21927dba6390c8ca38b13b32601c2936a30e6821beff8466ad95e3beb76",
+    "mode": 420
+  },
+  ".agents/skills/multi-agent-patterns/scripts/coordination.py": {
+    "sha256": "703848c18c1be4e1c2bb1d9eb30a267593c2523957b0e3e852912a0f61f2edf2",
+    "mode": 420
+  },
+  ".agents/skills/project-development/SKILL.md": {
+    "sha256": "acfeda3048cf6213be2d0c4699c1884914a1a044ca2707094483ca6423d17a11",
+    "mode": 420
+  },
+  ".agents/skills/project-development/references/case-studies.md": {
+    "sha256": "243ee1adc820f6fef822334dd747dad6069cb22fee6f8e285bad1c8e5309357f",
+    "mode": 420
+  },
+  ".agents/skills/project-development/references/pipeline-patterns.md": {
+    "sha256": "d27c755a0e8dcca6d2c92ff7260a0a884f5fe76fef0d492de6b8eecf8cc4619a",
+    "mode": 420
+  },
+  ".agents/skills/project-development/scripts/pipeline_template.py": {
+    "sha256": "ca23fd98d7bafb81e32117efd1163316995f04152ebc75cf9cb133bff3e3a16e",
+    "mode": 420
+  },
+  ".agents/skills/tool-design/SKILL.md": {
+    "sha256": "14f5a12b69113bc6450da69c5b4d408fe91601832ab1055ae25311339c84a06b",
+    "mode": 420
+  },
+  ".agents/skills/tool-design/references/architectural_reduction.md": {
+    "sha256": "0d27e7991ccaac97f0db37c151837d5cc795075ba7b44a82560aeb45bb35b1c7",
+    "mode": 420
+  },
+  ".agents/skills/tool-design/references/best_practices.md": {
+    "sha256": "3dc82e05ba5f9e5d5e8b0f48e05241e5850130b9b0f365e032bf0635fd3380b6",
+    "mode": 420
+  },
+  ".agents/skills/tool-design/scripts/description_generator.py": {
+    "sha256": "ad20d1550dc41b6cbedba6c09f927765d54d1267bbe4bc8bfdf930b8987697ce",
+    "mode": 420
+  },
+  ".bash_logout": {
+    "sha256": "4330edf340394d0dae50afb04ac2a621f106fe67fb634ec81c4bfb98be2a1eb5",
+    "mode": 420
+  },
+  ".bash_profile": {
+    "sha256": "1f2d9ec1d394e83942745b915326775789c0f32136e1599ea529f0212f8a5e5b",
+    "mode": 420
+  },
+  ".bashrc": {
+    "sha256": "be2a2da250f7dfe55f6b0a43240cb8590267ef53f39862d0d569ef45073c4559",
+    "mode": 420
+  },
+  ".codex/AGENTS.md": {
+    "sha256": "374dbbe65391f83997694fcb0d7ed8f009d9711ba2073f755bee9dfce81e092e",
+    "mode": 420
+  },
+  ".codex/config.toml": {
+    "sha256": "23c5b794f55a8d3f6092a07c7a02610bcdbc77bea41e0d45216918b743746088",
+    "mode": 384
+  },
+  ".codex/rules/default.rules": {
+    "sha256": "f5ff00deb2e045ba123880bd167102616fdfd8584aa71be0b020325ab6637f37",
+    "mode": 420
+  },
+  ".codex/skills/accessible-components/SKILL.md": {
+    "sha256": "c3bdf08ca408bef4cf1f6f1a3bacaf8c43b84098de16d4963c76126819862606",
+    "mode": 420
+  },
+  ".codex/skills/accessible-components/agents/openai.yaml": {
+    "sha256": "3cf8678105802608918a9a5a023fc40a07385ac338a58508d18a97dcd67ffd61",
+    "mode": 420
+  },
+  ".codex/skills/auth-screens/SKILL.md": {
+    "sha256": "4ec30c627a88f158967fb76e8f448763e7a4c355ac37ce16fbe183b0a4de6885",
+    "mode": 420
+  },
+  ".codex/skills/auth-screens/agents/openai.yaml": {
+    "sha256": "a27ab4f88c452ccbf66977d966be26bf6e9d7ae7d5bc79b4973a541eb33c6534",
+    "mode": 420
+  },
+  ".codex/skills/babysit-pr/SKILL.md": {
+    "sha256": "8e4b149a345eca77207cb061209eed500924695c9d5547c99f0a42215597de2e",
+    "mode": 420
+  },
+  ".codex/skills/babysit-pr/agents/openai.yaml": {
+    "sha256": "28565a936da54b49abaf71a1087491a0593b336e8219b80fd83764429d05d422",
+    "mode": 420
+  },
+  ".codex/skills/babysit-pr/references/github-api-notes.md": {
+    "sha256": "33e0202472fa2e01e41d11ddc6cdc625d67ebff2c3282a0ca14f23a0950d23d2",
+    "mode": 420
+  },
+  ".codex/skills/babysit-pr/references/heuristics.md": {
+    "sha256": "6da7e334fa16a3cd4d022e996e819c0285e5ffde37ff83a5c3b7a907c6848c07",
+    "mode": 420
+  },
+  ".codex/skills/babysit-pr/scripts/gh_pr_watch.py": {
+    "sha256": "9f9e992ec1f3e5a99546c79334ae2e0f810279edbd8b50fa894f2b275d644417",
+    "mode": 420
+  },
+  ".codex/skills/babysit-pr/scripts/test_gh_pr_watch.py": {
+    "sha256": "a6c719d03bda4dd1d2aead3ec49b83f443320776e721d72dfd57256c95d60ea4",
+    "mode": 420
+  },
+  ".codex/skills/billing-and-pricing/SKILL.md": {
+    "sha256": "b9d0908ccb2ce457994f8a133f687b689beb797112a542f8fc2d4cec946ac862",
+    "mode": 420
+  },
+  ".codex/skills/billing-and-pricing/agents/openai.yaml": {
+    "sha256": "ea7ba3cbd24a4ff03055249b3a572c77bf8712030a8992549628fd6a0fccf442",
+    "mode": 420
+  },
+  ".codex/skills/brainstorm-experiments-new/SKILL.md": {
+    "sha256": "fe66d9ba76cf6b0e156298c88f752d8e1e62549fe77a7c01c0a74d8679da9334",
+    "mode": 420
+  },
+  ".codex/skills/brainstorm-ideas-new/SKILL.md": {
+    "sha256": "400e5e0760d6dc52bfe34953d90db6223df532ce720d7e85568696ab5c3d34d2",
+    "mode": 420
+  },
+  ".codex/skills/career-profile-builder/SKILL.md": {
+    "sha256": "ab3752f7b0fb64d959fff652032b74c990fbeafd33baa90545a2b2e4b6ac7653",
+    "mode": 420
+  },
+  ".codex/skills/career-profile-builder/references/branching-questions.md": {
+    "sha256": "ca3977cda6017a198333ea6810682b6878bbcfb492e174804d27c37a5e3778fd",
+    "mode": 420
+  },
+  ".codex/skills/career-profile-builder/references/profile-template.md": {
+    "sha256": "d1d4547dfa595b38a5d9557d4fefced1ae9d5aabc80798fff0afc3251f0c7b1c",
+    "mode": 420
+  },
+  ".codex/skills/component-architecture/SKILL.md": {
+    "sha256": "623d43c5c3846f5e6650ae8919a03d4a766867b553624fae007534d26b5285c5",
+    "mode": 420
+  },
+  ".codex/skills/component-architecture/agents/openai.yaml": {
+    "sha256": "9df5214e7ce3ba22c48639a4cda67a8eae7a2647d5f1a4168bae11fb8d36f19d",
+    "mode": 420
+  },
+  ".codex/skills/dashboard-layout/SKILL.md": {
+    "sha256": "40eaafccfc2626ce9d16cabb2cf00f9086c27d1071dbee842a43f9e14cf4afee",
+    "mode": 420
+  },
+  ".codex/skills/dashboard-layout/agents/openai.yaml": {
+    "sha256": "8d6cfa570f44d83dd1f242209a574edb8d6b5dd16017de187e99b7a54a6dde75",
+    "mode": 420
+  },
+  ".codex/skills/data-tables/SKILL.md": {
+    "sha256": "1c03c08084a7bc7027067f0fd7cad3045333f23353ea64f68b0b6b95b2d46234",
+    "mode": 420
+  },
+  ".codex/skills/data-tables/agents/openai.yaml": {
+    "sha256": "a1fd1e711da5c34f5041dc5d9b7498c8a8fbfc5df81d63237c974e947c9d53eb",
+    "mode": 420
+  },
+  ".codex/skills/design-tokens-theming/SKILL.md": {
+    "sha256": "e547335051b928594cca90d41039e6ecf3617398db867577b6ca0dbf47baf02f",
+    "mode": 420
+  },
+  ".codex/skills/design-tokens-theming/agents/openai.yaml": {
+    "sha256": "c8621034a16d1f384921a54474a6aa09e19e06ca09d9d259e73282ee20490456",
+    "mode": 420
+  },
+  ".codex/skills/devrelay-challenges/SKILL.md": {
+    "sha256": "47a27100f268ec51dc00014573137fab22859bcb4eac92cd3e8b37d18a078d85",
+    "mode": 420
+  },
+  ".codex/skills/devrelay-community-wisdom/SKILL.md": {
+    "sha256": "3ab4dd900a94707a903a54d7816b364bc0332822a2c19219779cf2173d0cd019",
+    "mode": 420
+  },
+  ".codex/skills/devrelay-knowledge/SKILL.md": {
+    "sha256": "a7b09dcccbcca30e97886ff6ff6aa47dff33cf12b96656c846b8af1a21829efc",
+    "mode": 420
+  },
+  ".codex/skills/devrelay-mlh-organizer-applications/SKILL.md": {
+    "sha256": "594a1d66c5b5382760ac0e035f596cb7c7860ad50c2e89f0d6f6476026758c19",
+    "mode": 420
+  },
+  ".codex/skills/devrelay-mlh-submissions/SKILL.md": {
+    "sha256": "d27cb729dd2d8b75ed61c8ec537e23df57002fbb66acb6ade76db871642a2dc2",
+    "mode": 420
+  },
+  ".codex/skills/devrelay-navigator/SKILL.md": {
+    "sha256": "5544236fe27fab39c61f0fa86cd3eb123f1067aef1f58f5cbc9447c22c6c5532",
+    "mode": 420
+  },
+  ".codex/skills/devrelay-offers/SKILL.md": {
+    "sha256": "85b67e45d4a54944f5caa50659ad7374958dd1badca1251bceb8cf775e10ae95",
+    "mode": 420
+  },
+  ".codex/skills/devrelay-organizing/SKILL.md": {
+    "sha256": "14894bfc7ccdca580e0b449f2e0b5ad55709cc2c87613d2e9debcde04dcc221e",
+    "mode": 420
+  },
+  ".codex/skills/devrelay-publishing/SKILL.md": {
+    "sha256": "6db05ad08498f31f3917ec2ba08d1dc234cf51dbdc6978f65bf2000b59f65225",
+    "mode": 420
+  },
+  ".codex/skills/devrelay-sessions/SKILL.md": {
+    "sha256": "521389d8cf16b02fdd636ca34c9b22f4f89134aa22e24f7247f660680323c083",
+    "mode": 420
+  },
+  ".codex/skills/devrelay-sponsor-skills/SKILL.md": {
+    "sha256": "6caaab89324263e776ade788a0c1908c4f1d14b096227608b5ecd45228edf04f",
+    "mode": 420
+  },
+  ".codex/skills/dogfood/SKILL.md": {
+    "sha256": "e7f1793c8d48e87262d55c5df40dedbd543eaca696700bd15c999c2ad01135e9",
+    "mode": 420
+  },
+  ".codex/skills/eas-workflows/SKILL.md": {
+    "sha256": "6c54224fa405c0167748ef97624ac79b00477fffa21d491ec042f4a70f47de0d",
+    "mode": 420
+  },
+  ".codex/skills/eas-workflows/agents/openai.yaml": {
+    "sha256": "7a85d17343456a986142460c97d683ec60035487e3749da38104e48ddfabdb53",
+    "mode": 420
+  },
+  ".codex/skills/eas-workflows/scripts/fetch.js": {
+    "sha256": "6e00c6fa7277c429c18ae211d1b6515caf2fdf500136cf297921c05d27447483",
+    "mode": 420
+  },
+  ".codex/skills/eas-workflows/scripts/package.json": {
+    "sha256": "4445d509a3dcd6a57ce4da9bfc99589659235c1354e4559c62957cb54fd6260c",
+    "mode": 420
+  },
+  ".codex/skills/empty-and-loading-states/SKILL.md": {
+    "sha256": "b0bdc63a1b56e94602ef90552003b87bc822b861120847092c9bb30410498f8e",
+    "mode": 420
+  },
+  ".codex/skills/empty-and-loading-states/agents/openai.yaml": {
+    "sha256": "40c789e9131ef359180fc033445df4808661cbfbf007ca7e454c3cd83c17b6fe",
+    "mode": 420
+  },
+  ".codex/skills/expo-data-fetching/SKILL.md": {
+    "sha256": "cb79a899ccfaed4fa544034440138f34982b18752248066af98feeb50e43f35d",
+    "mode": 420
+  },
+  ".codex/skills/expo-data-fetching/agents/openai.yaml": {
+    "sha256": "50254d420a1db8e631ee24aaf8463708a525049059ac391b0d219dce8ce82e0a",
+    "mode": 420
+  },
+  ".codex/skills/expo-data-fetching/references/expo-router-loaders.md": {
+    "sha256": "f842c86483a15380c44a4b49db27bf3d41e17b48b1f44b9a2bbacc563a9dcbe6",
+    "mode": 420
+  },
+  ".codex/skills/expo-data-fetching/references/offline-and-cancellation.md": {
+    "sha256": "750f7f25acc4e6143a6ff4daacffbcd5daf64370540a75e7b3a4f3b4b1aa462c",
+    "mode": 420
+  },
+  ".codex/skills/expo-design-system/SKILL.md": {
+    "sha256": "2cf4c79cdf05fd748968d999b1fd42a0cafcd538ca94f932b138ef9173f5e896",
+    "mode": 420
+  },
+  ".codex/skills/expo-design-system/agents/openai.yaml": {
+    "sha256": "16d7f7f1bb47bc02fa2a816280403bfaccd24e436672cd1503670fcc2a42fd26",
+    "mode": 420
+  },
+  ".codex/skills/expo-design-system/references/audit.md": {
+    "sha256": "e96351097e687f5591bfce088da9df8f8270205177297f71fd81434a7fa85d57",
+    "mode": 420
+  },
+  ".codex/skills/expo-dev-client/SKILL.md": {
+    "sha256": "f39d8f589e3b22e93fecd4a17b5102c3ff3eb392a7fe69081b181d7f0743826d",
+    "mode": 420
+  },
+  ".codex/skills/expo-dev-client/agents/openai.yaml": {
+    "sha256": "5264dcf91147638731286e38421b65de4bd60858bba93707ab6b4f1f1ad854aa",
+    "mode": 420
+  },
+  ".codex/skills/expo-native-ui/SKILL.md": {
+    "sha256": "3af5c164a7f91336100b4aeaa7ed3ecaa1b94ff2e9716f1bbb9656aec1c4cc1c",
+    "mode": 420
+  },
+  ".codex/skills/expo-native-ui/agents/openai.yaml": {
+    "sha256": "b7cecc5e5a81e98b386b06316bc175540a97806f6c8a1c714b52209980b88f7b",
+    "mode": 420
+  },
+  ".codex/skills/expo-native-ui/references/animations.md": {
+    "sha256": "4faacd3e2a4f58437d9eeb715336590b2d7ca0e130e59f7db885e2689a9d38b0",
+    "mode": 420
+  },
+  ".codex/skills/expo-native-ui/references/controls.md": {
+    "sha256": "e4782895d885807c1953ed3451d65a34c62f4cdd28824464b870190dcd5210fb",
+    "mode": 420
+  },
+  ".codex/skills/expo-native-ui/references/gradients.md": {
+    "sha256": "63ced0392f67c41bf90e726613d139a389db609799bfcb91124e6e69b9a66e70",
+    "mode": 420
+  },
+  ".codex/skills/expo-native-ui/references/icons.md": {
+    "sha256": "b6e6c1226e83f6e7345e185294872dc9f2b7c8fe21b2315524c69c16e2a8d360",
+    "mode": 420
+  },
+  ".codex/skills/expo-native-ui/references/media.md": {
+    "sha256": "06f92362a4a28c2ad0f8826b9b113c4747b199585e8afd205b94e787fb15c564",
+    "mode": 420
+  },
+  ".codex/skills/expo-native-ui/references/storage.md": {
+    "sha256": "265e8bc21adcd698062f18fa442e0e07e99e67868576f18aac2112e5381ffbf1",
+    "mode": 420
+  },
+  ".codex/skills/expo-native-ui/references/visual-effects.md": {
+    "sha256": "3b7cfcff2a3eb9e63cef42a0dbbaa31f659fc2e4b527e0da5f7906a50191279d",
+    "mode": 420
+  },
+  ".codex/skills/expo-native-ui/references/webgpu-three.md": {
+    "sha256": "3a247a7740e4bab4aea5dec8b81c7782a5918bb221838a05f6a94c669f145679",
+    "mode": 420
+  },
+  ".codex/skills/expo-overview/SKILL.md": {
+    "sha256": "f991966e9fad88cef9a2749e60eaca77db1ce40f2a94934e5dcd9bd7ac146309",
+    "mode": 420
+  },
+  ".codex/skills/expo-overview/agents/openai.yaml": {
+    "sha256": "a488fa6e5659f702b5e27d4bcc1ab601cc64c0fc001404d64fcdef1627f81494",
+    "mode": 420
+  },
+  ".codex/skills/forms-and-validation/SKILL.md": {
+    "sha256": "fa54eeb9fe0d7ab7ba75b87da05ffe5c7f24f4f61af55a807e3f460c83b742a3",
+    "mode": 420
+  },
+  ".codex/skills/forms-and-validation/agents/openai.yaml": {
+    "sha256": "443cef7c6d1d05dd1b0a64681618ba2275f47e953af4528b845c484894a95bc3",
+    "mode": 420
+  },
+  ".codex/skills/frontend-design/SKILL.md": {
+    "sha256": "1608ea77fbb6fc30d13a97d12cfa8ebf31358d40f0dd97beed24829d6b3f45dd",
+    "mode": 420
+  },
+  ".codex/skills/frontend-design/agents/openai.yaml": {
+    "sha256": "347f85f25874aae1d4df7c6c476d7c91b176fb3f15413300f86f6b920b2d6260",
+    "mode": 420
+  },
+  ".codex/skills/grill-me/SKILL.md": {
+    "sha256": "caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637",
+    "mode": 420
+  },
+  ".codex/skills/grill-me/agents/openai.yaml": {
+    "sha256": "c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b",
+    "mode": 420
+  },
+  ".codex/skills/grilling/SKILL.md": {
+    "sha256": "a146842ed93ca43d833550fa9adf02e58cb63c83fea9d4b4522995b82242d4e2",
+    "mode": 420
+  },
+  ".codex/skills/grilling/agents/openai.yaml": {
+    "sha256": "1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b",
+    "mode": 420
+  },
+  ".codex/skills/interview-prep-generator/SKILL.md": {
+    "sha256": "1c543ab0eb226b0e404fcbd4495e7322ae129c5cb940b248ae58656fd2e240d6",
+    "mode": 420
+  },
+  ".codex/skills/ip-as-logo/.gitignore": {
+    "sha256": "fd9e4a80457e0613c2b3fec550672447929bd4972e906faa6132c24a5fcd8b6e",
+    "mode": 420
+  },
+  ".codex/skills/ip-as-logo/LICENSE": {
+    "sha256": "b8f39925b1c36ca531c5e663aeb7ba427f94a526495785b4d1b2797fae8f2546",
+    "mode": 420
+  },
+  ".codex/skills/ip-as-logo/README.md": {
+    "sha256": "01fdc4729a1d7c13c5f5a71414d4a28756b142458a727a1f75e41c161fba4179",
+    "mode": 420
+  },
+  ".codex/skills/ip-as-logo/SKILL.md": {
+    "sha256": "468429f9391c29dc5ead2cde9159a831435afcdae464631498eabce2ff1c9695",
+    "mode": 420
+  },
+  ".codex/skills/ip-as-logo/assets/ip-as-logo-wall.webp": {
+    "sha256": "80e4b0e1fecb4648f53be77a1ec1efc6f2ca4a7c01f19305eec28c812df78fd1",
+    "mode": 420
+  },
+  ".codex/skills/job-description-analyzer/SKILL.md": {
+    "sha256": "9898051a4a54ddeb82115778e4dfe24dbf226a6457dcb7be6c94bddca15479d5",
+    "mode": 420
+  },
+  ".codex/skills/linkedin-profile-optimizer/SKILL.md": {
+    "sha256": "3fffcd58f30fe045bcdf7e776417dfccb3061efd3ad15ec537b7e8c285547862",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/.gitattributes": {
+    "sha256": "a959933df501b1540e3b78c74dc6d84d72ff5bdffb0cbc96ea4e76264409d8d9",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/.gitignore": {
+    "sha256": "ec5929cc084ff84d862a73dbb00266396e4ef100480c480820c2728262aa1d00",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/LICENSE": {
+    "sha256": "06e3af964437cd353f47fcfad724a2abf8d48b54b442cebbfb2495b231d334f5",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/README.md": {
+    "sha256": "83a20f8606a4edcfa0e389cd70216d801ed93ea621ab9dbb5e4ac4119f4e179a",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/README_EN.md": {
+    "sha256": "f4058a9ecccc74ead6fba911cb33d067c5c0b2731cddcefb559ac6e3d9e912e1",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/SKILL.md": {
+    "sha256": "0b4c17f88cd3ff19c2119f5035db2d77eda34747a5fd560ad94e09d72bd479f0",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/agents/openai.yaml": {
+    "sha256": "5314989923672a355b4a7d39dd6f6c8e7121af6bfa8570c244e545d94a8b621d",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/docs/e1b5c6a672b04d5a9f8a3c7e2d1a0b49.txt": {
+    "sha256": "fe9a0727976c14a96f80c798291b05e0bcaa11eba7650f3e263d9985aa096045",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/docs/frontier-training-jd-notes.md": {
+    "sha256": "9e403f5988efae52b41d64eacc2cd2e644c1361648045778d07defc79f283577",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/docs/index.html": {
+    "sha256": "1317f2665fbc3651135877d3e793c668ce12003bb4f5b64877ef960922f30706",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/docs/robots.txt": {
+    "sha256": "7a619f9c799493957b1189f1b3ee7a88860d08ba171be0b06ad1fe7da6a9ab05",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/docs/sitemap.xml": {
+    "sha256": "394f87709ec7992d724433b5645f7b0690ac154011607d652a2207af007102a5",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/evals/manual-eval-suite.md": {
+    "sha256": "1fbb383b06754706a216a086d7bf9a4618260694da22f0f29f7838b2e0922bf6",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/examples/agent-rag-input.md": {
+    "sha256": "7ee8c171bac357f474f30e34515faaa3013201ab525ca174928f2cb544c77db3",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/examples/agent-rag-output.md": {
+    "sha256": "723a6b311c8f58a01c68c05a4338bedfaae5d744454f69bee889e7ee2695d5b3",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/examples/doubao-seed-final-pack.md": {
+    "sha256": "38269db0c83d67aa0a7fa5e75eada62db5681b8f8e0673dd77efd88fe4134b9e",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/examples/doubao-seed-materials-input.md": {
+    "sha256": "d1db3d83cd9f1e51ac104edde3f8a74c9776505fb0cc39fbb4c790d29c11d1ac",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/examples/doubao-seed-search-ranking-jd.md": {
+    "sha256": "5af918a2007fce33c75a108dbd534d62475bf5c62cbf8eb8bb60680e3c620e93",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/examples/lora-weak-metrics.md": {
+    "sha256": "99d1683efe71c3e788aa00e5b48b7afbca156a1df2504cf06a914f172cd81e7d",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/examples/posttraining-agentic-rl-case.md": {
+    "sha256": "a41f11a3544ae8b10752212dfff650133c18bf33ea49f408a115cdc4b035f5a5",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/examples/project-scout-minimind.md": {
+    "sha256": "0d611798b790d0e9822381801be9790c5cd76c96435299af4fb806e7e07fb39f",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/examples/project-scout-search-rerank.md": {
+    "sha256": "b55548aea7c88ff1377503deb0fc6543e0f515ac6fc1f945a98127dc106eb622",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/examples/prompt-only-downgrade.md": {
+    "sha256": "a36d587596bbccb5279decfe0f5647cb177cedbfd77bd623ca89cde63880eb19",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/examples/resume-polish-before-after.md": {
+    "sha256": "991659a639eff985425aa23c61b851f3b636b7f704d8369d8bfc851e46142c30",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/examples/seed-resume-latex/README.md": {
+    "sha256": "66725a7e8c992e41f9858c5164989abb497b6426d7ecce0234f0773cd755410c",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/examples/seed-resume-latex/seed-topseed-resume.pdf": {
+    "sha256": "e60d4e825e92b29b5935b8eec4f6b72005a7d76161abc3ceb66a44040099b953",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/references/README.md": {
+    "sha256": "938cb79c5e84f120a0950fc4ae0ddfa40d1b7a5edb8eb64f38c94d1eea6597a7",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/answer-cards.md": {
+    "sha256": "f28fa02fb4f6ad462b3eb1cc57a9e89e3902cff284dd5cf226bb758b2906271c",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/evidence-contract.md": {
+    "sha256": "ea7745f7d01a913792acecbe51d468ea22212ccb1350ea8fd9da1e078156cf38",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/interview-grilling.md": {
+    "sha256": "f2027ef9fd328a2b72dbd64b457d95648ede5b50bc77a2a8736bd30619d6733d",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/jd-analysis.md": {
+    "sha256": "2b8ee4a77749fd3f094c63ad4ee8087d91300cb0c6166049df58bc63063c021d",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/materials-audit.md": {
+    "sha256": "4a1885f5f299bf81004509fa8767ef0a38f2215c31ba918dea15cd3dc7ef28b8",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/project-scout.md": {
+    "sha256": "421a2b1dc283cadfd8d309bf73a2a8bdb5e970d5725b241d22dcce54ecfa1edc",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/resume-polish.md": {
+    "sha256": "46b935710dc0bac1ecfe87094cdc4eb96fb8760e4cefca6e200250b666a04038",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/resume-tailoring.md": {
+    "sha256": "affab49750b9c4c911717bb2853dc913edd0e276ac570557c8cd208283d2c215",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/roles/role-agent.md": {
+    "sha256": "25e8e9e1be140b41e9754038b557f8e40079fa9e05e291a6405ec12fe1475a12",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/roles/role-agentic-rl.md": {
+    "sha256": "3e1f2d0ffb14514112ef85c2fc1455fee43d3a057c343475b8449fcd66a4c869",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/roles/role-aigc.md": {
+    "sha256": "b0c83237b5e9d3116de57da6b033e621a6e415e25c7ea66a5d3a470be1f0123e",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/roles/role-backend-ai.md": {
+    "sha256": "050fd9c92a78cd9863933c49088a2b1976c0155e2c1054a5f96e5fb42ed39c1e",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/roles/role-llm-algorithm.md": {
+    "sha256": "512e33a41c31b5dd30e28a4f5938c9f8390f74f4936a14c391cc21d9852feced",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/roles/role-llm-app.md": {
+    "sha256": "3a0b55acdca1c2244a734d96fcea0b7ee61abf21addce322b1f38d0b5e0a8c8f",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/roles/role-multimodal.md": {
+    "sha256": "fff7309c5880e0b43cd698e1da95da7e175f9ccc5657a4908e893b9932f225b2",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/roles/role-posttraining.md": {
+    "sha256": "68d48407b391606d52a9ac61e01c64db517cc894ebc815c006d3023e644374aa",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/roles/role-pretraining.md": {
+    "sha256": "f638e35a18d56bd0b48631a437068e45af85d3fffd7222d88da3f177666eab77",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/roles/role-rag.md": {
+    "sha256": "6b7fe8f51a4364e462424bba4d6c807cd05a1e2577870931f4785a4874b70a5c",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/roles/role-search-ranking.md": {
+    "sha256": "80a601d815c8434f2b3120f3f7d9e7bb3da69a519981cc22c8bf485afe1ba3a8",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/truth-boundary.md": {
+    "sha256": "319f1edeb51c04c06518312e142f7f3e4c3962feb9d61ca031a11dea3ac9aea0",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/skill-references/upgrade-plan.md": {
+    "sha256": "7626ca7bb9402ef2de1cba2ce6e0dc449495e437475dafdbad19f10e66e4fefb",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/final-pack.md": {
+    "sha256": "878638b45417ba54ab152bb5286b31769a30f18c799170597d4b663406287127",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/intake.md": {
+    "sha256": "716b64f2243d044251cdc1ee1a61844c40f4f74ed3e481848f9dbbfa857a9c86",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/materials-folder.md": {
+    "sha256": "64b2afecaebd4f84d061f2d6f29014b613f86b2f8f43b75d635ad181fda84549",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/project-search-criteria.md": {
+    "sha256": "da182d3d35a834a4016ab2bd2a72e82b16e15a2d3a5f4aa999cf36f7b57f1adc",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/README.md": {
+    "sha256": "b904c1e6e224ba564771a7805607c4ba07ea6a65f62e6a21b2e662d143aca169",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/.gitignore": {
+    "sha256": "0593c36fe49ed485ae1061001966fd273d50b5e962408ab3b12b51a3a64ae115",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/IEEEtran.bst": {
+    "sha256": "b445bc94cfde36bb836a4c6f5ce7149f1488d76dfe8acd39a8771f084ba8f348",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/LICENSE": {
+    "sha256": "d92e7f89ae796169222b476b1a629a73a1c1c807ac974cd6ff934062505367a5",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/Makefile": {
+    "sha256": "9296f9db7e8056e5d4fab76e8230eb4cc5d8eaee4344fb4359aa2a3c82122e50",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/NotoSansSC_external.sty": {
+    "sha256": "55ad4743bd89bae8ff0a70f8805597afef732c9a50818a91e5be89fa21fdce03",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/NotoSerifCJKsc_external.sty": {
+    "sha256": "e71832e215eaea4d54123c864ca82326d0c5dbea750cf089c203682619b1e126",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/README.md": {
+    "sha256": "fad0765dc3c8c96b1238216938d1950a3ce0f77db3f28ffd73c9096cbd9bd6b7",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/SOURCE.md": {
+    "sha256": "555d29f7e3738984c92d45ba5eca7fac9e4e53a3aaf78fd7e46f250ede059e07",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/avatar.jpg": {
+    "sha256": "20507f448ce57bc9816343b7d13b47aacda5883588003aa2c6f47b2d0354a05f",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/fontawesome.sty": {
+    "sha256": "89806b38da7003341974e3f0002992a518b49533b0819ff4b1b740fc8c5fc7bb",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/fontawesomesymbols-generic.tex": {
+    "sha256": "996ddb004a7bf36a008c19e071f239b1e4b85f09e5cd30a4611f56ea7a235d24",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/fontawesomesymbols-pdftex.tex": {
+    "sha256": "7bc2f031e024bca701b5d0381bb6e7c820edc2fa71b11aaaa6b7c471229dca64",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/fontawesomesymbols-xeluatex.tex": {
+    "sha256": "0efc39ae7cf412eb18009875168582b9115f1cde670a5c6e4f9291a2a131a802",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/fonts/Main/Fontin-SmallCaps.otf": {
+    "sha256": "7c545ffc6d7f07ccf75632baa4d2ca6896b1232aafc0abc99e922740d7660444",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/fonts/Main/texgyretermes-bold.otf": {
+    "sha256": "82a10c23679e05343a46a35bc3db8d948f90bfa41aa4f342ba3fabbd2349166a",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/fonts/Main/texgyretermes-bolditalic.otf": {
+    "sha256": "02633be879677b592c1e025b48f9d15429139668ab4e64767ad4a0592ed6a8bd",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/fonts/Main/texgyretermes-italic.otf": {
+    "sha256": "124aa8d1c887e3762d89e31c05eabe7b2f00c7179dc5a495334182cafc90427e",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/fonts/Main/texgyretermes-regular.otf": {
+    "sha256": "7d09842e7c0e74f1795f1c6b0d41652b7b749191bee9ebc182dfb8bbd031e022",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/fonts/fontawesome-webfont.ttf": {
+    "sha256": "7b5a4320fba0d4c8f79327645b4b9cc875a2ec617a557e849b813918eb733499",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/fonts/fontawesome/opentype/FontAwesome.otf": {
+    "sha256": "6f1b43ad22a6291fb5c7fb143b7ef9a5e56ee85565546c17e75028e8f20466e7",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/latexmkrc": {
+    "sha256": "b9e916bd56a06f4bec8ed1a3b71c271c0d1415f0d8ab108721d1dd3d269b2751",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/linespacing_fix.sty": {
+    "sha256": "7e9c23d16eb3ad3477b3c0765d0808b7fc7dfa5ad2ce049687fdbd371d305298",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/mycite.bib": {
+    "sha256": "947bb1b638b0a08677d23ef246d6d6dd9bf63b7aa28cef0b89b5b846453d1142",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/resume-en_US-zh_CN.png": {
+    "sha256": "5ef8c7339706d290d0db9a7b3ffb19b4fa7f17bc21bc54a315bed10b0f279cd6",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/resume-zh_CN.tex": {
+    "sha256": "0fec2e331fc0ff95fac50b325a58db200f60ebbccbb3854f630e938601e24b63",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/resume.cls": {
+    "sha256": "4d293646b3f12f9f49eb33faae5d20ba69831370bce8430cca9be261ce7d9c0a",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/resume.tex": {
+    "sha256": "ab6ccae5471721811304f7c1243954d6a51baca55d8a873baae04019f5357003",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/resume_photo.tex": {
+    "sha256": "6debc57fc12179dca6189b3f4f9ffa437985f568677792d270af67a3abb92207",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/scripts/fontawesome_preamble.sty": {
+    "sha256": "568a42472a8e62acd765f686ed68c175ee33d52aa84e92c7b7e0df4ac40d4102",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/scripts/fontawesome_tail.sty": {
+    "sha256": "75e15644d5c376216612111f12b2238459afc6a40dfc72159d2a33dd7281052d",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/scripts/fs_sty.py": {
+    "sha256": "aa3f373db22bf72e478df47826ca5ab055915e634d00206721b94712f95fd662",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/scripts/fs_sty.sh": {
+    "sha256": "7981d6ee33476239bbbf43e26fa0f738674dc14da7c305943c4a54e27d176006",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/seed-topseed-resume.tex": {
+    "sha256": "eed52434e9c0935f9e0b0b32d2c899a370356e873bf2ee370c06b7dc4c48bdd8",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/zh_CN-Adobefonts_external.sty": {
+    "sha256": "8cf0198b0892777d73c504b9d8df53b42a0d6cb9524c5468476208e432d49fc1",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant-zh_CN/zh_CN-Adobefonts_internal.sty": {
+    "sha256": "abb17651e14cc09b2393da0b9476af6dd994fe6375613fde77ac154315d3a5eb",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/.gitignore": {
+    "sha256": "66008cd11dbe102991d9d19a0edf854598e60592ad83d90560a86ff480c04678",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/IEEEtran.bst": {
+    "sha256": "b445bc94cfde36bb836a4c6f5ce7149f1488d76dfe8acd39a8771f084ba8f348",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/LICENSE": {
+    "sha256": "d92e7f89ae796169222b476b1a629a73a1c1c807ac974cd6ff934062505367a5",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/Makefile": {
+    "sha256": "9296f9db7e8056e5d4fab76e8230eb4cc5d8eaee4344fb4359aa2a3c82122e50",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/README.md": {
+    "sha256": "2c8a1ca26b7db9eff4b19fb9caefa3dc501bb29177164b13ae487241afb6e8c4",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/SOURCE.md": {
+    "sha256": "588da100f914192d9ce0cd0f0a78cabdcf3317a6975f6875b86659d3161d6b93",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/avatar.jpg": {
+    "sha256": "20507f448ce57bc9816343b7d13b47aacda5883588003aa2c6f47b2d0354a05f",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/fontawesome.sty": {
+    "sha256": "89806b38da7003341974e3f0002992a518b49533b0819ff4b1b740fc8c5fc7bb",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/fontawesomesymbols-generic.tex": {
+    "sha256": "996ddb004a7bf36a008c19e071f239b1e4b85f09e5cd30a4611f56ea7a235d24",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/fontawesomesymbols-pdftex.tex": {
+    "sha256": "7bc2f031e024bca701b5d0381bb6e7c820edc2fa71b11aaaa6b7c471229dca64",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/fontawesomesymbols-xeluatex.tex": {
+    "sha256": "0efc39ae7cf412eb18009875168582b9115f1cde670a5c6e4f9291a2a131a802",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/fonts/Main/Fontin-SmallCaps.otf": {
+    "sha256": "7c545ffc6d7f07ccf75632baa4d2ca6896b1232aafc0abc99e922740d7660444",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/fonts/Main/texgyretermes-bold.otf": {
+    "sha256": "82a10c23679e05343a46a35bc3db8d948f90bfa41aa4f342ba3fabbd2349166a",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/fonts/Main/texgyretermes-bolditalic.otf": {
+    "sha256": "02633be879677b592c1e025b48f9d15429139668ab4e64767ad4a0592ed6a8bd",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/fonts/Main/texgyretermes-italic.otf": {
+    "sha256": "124aa8d1c887e3762d89e31c05eabe7b2f00c7179dc5a495334182cafc90427e",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/fonts/Main/texgyretermes-regular.otf": {
+    "sha256": "7d09842e7c0e74f1795f1c6b0d41652b7b749191bee9ebc182dfb8bbd031e022",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/fonts/fontawesome-webfont.ttf": {
+    "sha256": "7b5a4320fba0d4c8f79327645b4b9cc875a2ec617a557e849b813918eb733499",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/fonts/fontawesome/opentype/FontAwesome.otf": {
+    "sha256": "6f1b43ad22a6291fb5c7fb143b7ef9a5e56ee85565546c17e75028e8f20466e7",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/latexmkrc": {
+    "sha256": "b9e916bd56a06f4bec8ed1a3b71c271c0d1415f0d8ab108721d1dd3d269b2751",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/mycite.bib": {
+    "sha256": "947bb1b638b0a08677d23ef246d6d6dd9bf63b7aa28cef0b89b5b846453d1142",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/resume.cls": {
+    "sha256": "4d293646b3f12f9f49eb33faae5d20ba69831370bce8430cca9be261ce7d9c0a",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/resume.tex": {
+    "sha256": "ab6ccae5471721811304f7c1243954d6a51baca55d8a873baae04019f5357003",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/resume_photo.tex": {
+    "sha256": "ffea8fb7d7058c2ba3a97e35643f29a2a37363430e069759244764126c18ab84",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/scripts/fontawesome_preamble.sty": {
+    "sha256": "568a42472a8e62acd765f686ed68c175ee33d52aa84e92c7b7e0df4ac40d4102",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/scripts/fontawesome_tail.sty": {
+    "sha256": "75e15644d5c376216612111f12b2238459afc6a40dfc72159d2a33dd7281052d",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/scripts/fs_sty.py": {
+    "sha256": "aa3f373db22bf72e478df47826ca5ab055915e634d00206721b94712f95fd662",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/scripts/fs_sty.sh": {
+    "sha256": "7981d6ee33476239bbbf43e26fa0f738674dc14da7c305943c4a54e27d176006",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/zh_CN-Adobefonts_external.sty": {
+    "sha256": "8cf0198b0892777d73c504b9d8df53b42a0d6cb9524c5468476208e432d49fc1",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-latex/bill-ryan-elegant/zh_CN-Adobefonts_internal.sty": {
+    "sha256": "abb17651e14cc09b2393da0b9476af6dd994fe6375613fde77ac154315d3a5eb",
+    "mode": 420
+  },
+  ".codex/skills/llm-intern-skill/templates/resume-polish-report.md": {
+    "sha256": "464c12336fe5ea3f8b4bb9b70c0f2513f038feb5ee498a64cf61b04fc05453da",
+    "mode": 420
+  },
+  ".codex/skills/modals-and-dialogs/SKILL.md": {
+    "sha256": "ad05559bb1abc025fa6b3a45d084fb7e44a44b3f4e9efd630d15708aaed7fbdb",
+    "mode": 420
+  },
+  ".codex/skills/modals-and-dialogs/agents/openai.yaml": {
+    "sha256": "ecbfcdc2dfbbdc860a4da1317143e30d2b25ef216ea5b478cb4f23564108b0bf",
+    "mode": 420
+  },
+  ".codex/skills/monetization-strategy/SKILL.md": {
+    "sha256": "2306d3c987e9572258fa1327a864049965dda3e4e873093482c6b671d686eea5",
+    "mode": 420
+  },
+  ".codex/skills/navigation-patterns/SKILL.md": {
+    "sha256": "273f1a5d080bfe60665181d1be2dc70a8180b189fc5328b71e1c6a6fffda2d28",
+    "mode": 420
+  },
+  ".codex/skills/navigation-patterns/agents/openai.yaml": {
+    "sha256": "7bb513b64cf87dfdcd2cd92f1870726d1ed5a722981f7f2ed5397818bd23b0ee",
+    "mode": 420
+  },
+  ".codex/skills/notifications-and-toasts/SKILL.md": {
+    "sha256": "782b330dffeea43545dc3f84ed9993f5952648f537476e7c18efa9700efcb7d6",
+    "mode": 420
+  },
+  ".codex/skills/notifications-and-toasts/agents/openai.yaml": {
+    "sha256": "46d8f534ab9ee90113702492b0fc9afdeb420d0cf8136e1620418f65b8b3fd9b",
+    "mode": 420
+  },
+  ".codex/skills/onboarding-flows/SKILL.md": {
+    "sha256": "e4aa85534fa5cd416410e133167148668911f40efc1b35165534360c039c84bd",
+    "mode": 420
+  },
+  ".codex/skills/onboarding-flows/agents/openai.yaml": {
+    "sha256": "e63a58537e434a04adace346076e568421f1c585990801320b2225c2f2df46e1",
+    "mode": 420
+  },
+  ".codex/skills/react-doctor/SKILL.md": {
+    "sha256": "48aa353031dabe76c84f1009e97caf4dca9562c750deeba3c9020e72ceaf2dec",
+    "mode": 420
+  },
+  ".codex/skills/react-doctor/references/explain.md": {
+    "sha256": "21fa0414874d117a63e5360d527884ccd42bf0906e6dcab371409cebac8b3d12",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/AGENTS.md": {
+    "sha256": "72996343b8260800fbeb9af63ddaed91f14b65dc547e0922f9f8e9bd72076cbf",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/README.md": {
+    "sha256": "d60d7623005a833b928be6a109ed9d14dea43d7217fb534e8f2e4de5fc1f0ddf",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/SKILL.md": {
+    "sha256": "4012750a5ccbe064ca04af3835d5d1b011979d2d09d9b6df1c8128fac58e0a66",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/metadata.json": {
+    "sha256": "59ee2274cadbd95b2220727028f0dbc26d3e0251e7937226edc9e7640756ba21",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/_sections.md": {
+    "sha256": "21d7445e92bd7d393b420118c3fb9ebbf30aaf123a15143afb6c0b1b562cfdfd",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/_template.md": {
+    "sha256": "99df2a3ea088c6c22de2484ddc7e964d0e9923846f44c63380343ecc64455442",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/animation-derived-value.md": {
+    "sha256": "689228e9d59227934f296563963951aa9368be0afb2a188f650de161203b1862",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/animation-gesture-detector-press.md": {
+    "sha256": "69408d4be669e74689d865c5f50a22fc3a802d521fe493371761abd20526e58e",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/animation-gpu-properties.md": {
+    "sha256": "f885e4179445da27cbc225e0a4aa3ed9016fc3507ca6f864392ba7a9d0bd7516",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/design-system-compound-components.md": {
+    "sha256": "dcb10900a58fcf57cca2e27c062d02df2325a7949e08fb45e9e05cc2b132b1a6",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/fonts-config-plugin.md": {
+    "sha256": "b92568774064a604e7a479d4c8d7263aed5609740e9161d2f2764bfff761905d",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/imports-design-system-folder.md": {
+    "sha256": "aa6337f7f2869a46a9141ec65e02c3da5c3bf051023899b82e0f0aef5bff8423",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/js-hoist-intl.md": {
+    "sha256": "b4b08622465ffcd5e5961878eb8c6d7359aa242d16c990b59941c9111962fe46",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/list-performance-callbacks.md": {
+    "sha256": "db800e9dfe0080eb4954b96e2a362ee8344d08e08b1ed06bc8059450f3e6f0dd",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/list-performance-function-references.md": {
+    "sha256": "b54470e41d578b207ee3223f6853efb7fbf8e5f83d9aecf8da16989072f99544",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/list-performance-images.md": {
+    "sha256": "e88f16ac113c29230d674b7aa2c66c31d5772a74b1ea378d48a97b1143fe6c19",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/list-performance-inline-objects.md": {
+    "sha256": "e2a80aac0f29c6abaf0163c1cc273d09cc8a0030ec077ca2022bbf5c309e4625",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/list-performance-item-expensive.md": {
+    "sha256": "a68cc8ec5dba3c55761bd5df9dfd3d98485f63076868d3e03af15f1e58907ce3",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/list-performance-item-memo.md": {
+    "sha256": "38ec1d149ee485434d11c2b9e2101dfc914afadae4a0738ca905f26b05f708c1",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/list-performance-item-types.md": {
+    "sha256": "eed225f4e9e504bfa7db01f5395d1402545cc47de8adf1829a9408cd5d158cf6",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/list-performance-virtualize.md": {
+    "sha256": "98cad308118acb4d6e8e975c0168ce56e2d48ca52ed47f23bc9a30667c066ada",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/monorepo-native-deps-in-app.md": {
+    "sha256": "8368b109027fcec1b8a81bfb99718aef2b64edaba77107f73d7c465cc5a14217",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/monorepo-single-dependency-versions.md": {
+    "sha256": "61c01b9eaab1e319bf078204231fb573bdfea3c43a6eb99e7ef73ee95d474ccc",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/navigation-native-navigators.md": {
+    "sha256": "6642dedb57e72f0b56df5fbc3d5b8aaa91fc4456932c12712cfd076d393f32c6",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/react-compiler-destructure-functions.md": {
+    "sha256": "8048926a4fa3fbd28fc0ecf4ba4c383a2f0ed06c2fd7330dd4a15d7f4e548044",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/react-compiler-reanimated-shared-values.md": {
+    "sha256": "3174303a72b6849ff0eda5cd9f9650f26baa5f31ed28d35a75076af714fb2ffc",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/react-state-dispatcher.md": {
+    "sha256": "7ec5b653e3ff8d9ca97d8d66981cce5590c0e49fa79ab708fd6324542b588870",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/react-state-fallback.md": {
+    "sha256": "eb76e386d71680bfdfc0ab64dba1221f4d3d0fdcb4980bb4a871381d58e9e58b",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/react-state-minimize.md": {
+    "sha256": "31b989de61defda1c61d8578c4700efd64a427218c3f3dbb7062a1666e1cbe43",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/rendering-no-falsy-and.md": {
+    "sha256": "7300fa45ac3a4968db144727a21052421bc62de9b5e9f6f59e28bd16d2fff001",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/rendering-text-in-text-component.md": {
+    "sha256": "fc67897b6126b6b5574f4d284a6c5b2282528fe89de8ec08e6cfd2a86ab5b235",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/scroll-position-no-state.md": {
+    "sha256": "70aa1ee679e755556d7b01b326431fe898d3c23ddba40d0da6bdac23c87a1525",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/state-ground-truth.md": {
+    "sha256": "9f3efc73d2e66a5deb3199c9774f42524cd6a0f69784af38301946be5d747cb5",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/ui-expo-image.md": {
+    "sha256": "c3c13cce3dd2cc7f8a9b4861e5743af98f62e28f5699f72f492e79a335cfae55",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/ui-image-gallery.md": {
+    "sha256": "b34d1ba03710ed9622187716541ae618968e7d03bc28895c2ac918d3cc5853f1",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/ui-measure-views.md": {
+    "sha256": "170d058abc4900ea9e851e54f5e8b437ffffc2c9d3847ae35e30a515c8990c3d",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/ui-menus.md": {
+    "sha256": "5964adbecfe9aeb28d736a4eaacec6469a1c4ca3f48779d243eb38b6d181cfe9",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/ui-native-modals.md": {
+    "sha256": "d803493b3046ad31cbb2c189f1fffb948fd0055050e3c322589bd548421e23a8",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/ui-pressable.md": {
+    "sha256": "52cdbad127d713d7d32c59ef74ab1bbd6dca211edc9b25993453f7f4545e79fa",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/ui-safe-area-scroll.md": {
+    "sha256": "3dd776caef2344d73529010940b50042861d06d31a192122a4df64bc06aed0e8",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/ui-scrollview-content-inset.md": {
+    "sha256": "89e4bbe5e9a602660f4155e9d4c0dee09db1adf21c73f47213cd67ec896e5a13",
+    "mode": 420
+  },
+  ".codex/skills/react-native-skills/rules/ui-styling.md": {
+    "sha256": "cdef4d8b1a097b844e5992ab78e66a2dc604faf1e90f8d325a0eb116e8ef6a7e",
+    "mode": 420
+  },
+  ".codex/skills/responsive-layout/SKILL.md": {
+    "sha256": "a7d2a9a9266d364b8fcb62a05eb5588489cc2b13368fb331957b5a8c7be77ed2",
+    "mode": 420
+  },
+  ".codex/skills/responsive-layout/agents/openai.yaml": {
+    "sha256": "696e240f0a49fecda789f1d84317083537f17aaccda01af04ca5daed7bf06b79",
+    "mode": 420
+  },
+  ".codex/skills/resume-ats-optimizer/SKILL.md": {
+    "sha256": "03ad07d45afa209a41f8a0acdfc4286bc61ededd8371ced5242b5caf97d86702",
+    "mode": 420
+  },
+  ".codex/skills/resume-bullet-writer/SKILL.md": {
+    "sha256": "49ea6a533a72112cc4935c40924830d13979b86321e593892a45244fef0a14fb",
+    "mode": 420
+  },
+  ".codex/skills/resume-tailor/SKILL.md": {
+    "sha256": "96853a389e2043cd3cc46667b89576cd3755bbef2c72ebeafc486230609b0981",
+    "mode": 420
+  },
+  ".codex/skills/salary-negotiation-prep/SKILL.md": {
+    "sha256": "efac612f8ab539a7946f77e6b0c6d820713283c309eee6daf36e3ed7a27a7088",
+    "mode": 420
+  },
+  ".codex/skills/settings-pages/SKILL.md": {
+    "sha256": "97a1d8f1505fc59c93577e41b0921d4015e663b873fac43cee6d561edb18096a",
+    "mode": 420
+  },
+  ".codex/skills/settings-pages/agents/openai.yaml": {
+    "sha256": "fc91f10d3525a638b7040cc6c4bdda90846b564432186c30338836d5359dbe7f",
+    "mode": 420
+  },
+  ".codex/skills/tdd/SKILL.md": {
+    "sha256": "5363bb2775679fe9311fbb67947f95359169c6e7f1fac77c0f25e190bca6cf2f",
+    "mode": 420
+  },
+  ".codex/skills/tdd/agents/openai.yaml": {
+    "sha256": "66a4ce0ec9f1d1bdf0b35ef4740fd1b4fab7b5e8abb977f1dabb03e5f25f1ca8",
+    "mode": 420
+  },
+  ".codex/skills/ui-review/SKILL.md": {
+    "sha256": "2c9189069534e3bc7dd6f0fb7ec4de8a8bf3dd043d848eaa439c7be6268b89a9",
+    "mode": 420
+  },
+  ".codex/skills/ui-review/references/review-criteria.md": {
+    "sha256": "6ae8ebeb5176983f64f1d373c2dd5a3fb8e3b52e891dc84c7e60ab00a8ef2ef5",
+    "mode": 420
+  },
+  ".codex/skills/ui-review/references/viewports.md": {
+    "sha256": "3087dfded8cf0351e949089f00aa80d7a36a5af843619e5f12f11be7550c7911",
+    "mode": 420
+  },
+  ".config/Code/User/settings.json": {
+    "sha256": "486457ef8df85e393e45aff3a99463632edf201e14c69c88e0009ee1f7446ae2",
+    "mode": 420
+  },
+  ".config/Thunar/accels.scm": {
+    "sha256": "ba45f153ee49f53627b88a968df0d059fff2ecde9c3b309123ee5e3a8efd1f84",
+    "mode": 420
+  },
+  ".config/Thunar/uca.xml": {
+    "sha256": "236263c0832da8452ff0f9003a868bafc92e56068ed897e2638566c5e1aa2442",
+    "mode": 384
+  },
+  ".config/antimicrox/antimicrox_settings.ini": {
+    "sha256": "b77cd4bcb6624bb3290f920b11bdfc3dd5a3d9cb45a0beb83010a4d042497078",
+    "mode": 420
+  },
+  ".config/autostart/FDM.desktop": {
+    "sha256": "d508c2cab36769d535b873067903d2c8e4419049bab27fbf93c041b6baaa85ab",
+    "mode": 420
+  },
+  ".config/autostart/firewall-applet.desktop": {
+    "sha256": "d665b5ed7ed98bb1c1bb97c28baeb23509768b51d0e7614cf88e0cab3a966816",
+    "mode": 420
+  },
+  ".config/autostart/gammastep-indicator.desktop": {
+    "sha256": "c7a50717488307cb9e0ccd6aab0c37dbf74ec01576d20826238988523e404c7a",
+    "mode": 420
+  },
+  ".config/autostart/nala.desktop": {
+    "sha256": "24f5d866ed00b20c867f85a305c3b5f84764b4129e8ede7d91053fe77265a026",
+    "mode": 420
+  },
+  ".config/btop/btop.conf": {
+    "sha256": "8331af0a13668a692bea11f364f9a150b1df85d42f227a82f03dc11322167eaf",
+    "mode": 420
+  },
+  ".config/btop/themes/caelestia.theme": {
+    "sha256": "08a124735acd837170251cc3142d4b8e97f37744c00479acf7a6ad5a8071a810",
+    "mode": 384
+  },
+  ".config/caelestia/clipboard-data.py": {
+    "sha256": "7998b03d28f50a4a7e56964380e53c72965d640f13955e364e3d36f31853be15",
+    "mode": 493
+  },
+  ".config/caelestia/clipboard-picker.py": {
+    "sha256": "e5978adf7b5d4a00c0787f70062a0bcc8406d258564c27cb0072791e036656bf",
+    "mode": 493
+  },
+  ".config/caelestia/hypr-user.conf": {
+    "sha256": "131fa240b49273866535be2285ed3b838799ecfe53ab16e3d58dc209a90861f3",
+    "mode": 420
+  },
+  ".config/caelestia/hypr-vars.conf": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mode": 420
+  },
+  ".config/caelestia/shell.json": {
+    "sha256": "424e9729c759bc422158edf0edef3d47e708a51377a6700ec53eaeaacfc7f2c7",
+    "mode": 420
+  },
+  ".config/caelestia/templates/yazi-theme.toml": {
+    "sha256": "ec6d315a08735c5d75dec67d3a0cb15ac5afda8e94b20ae14c8b32db00902778",
+    "mode": 420
+  },
+  ".config/cava/config": {
+    "sha256": "702fd9f18ed7dd1c16c9682cf7af7599c5651462f6f55be589e81733f7d304ca",
+    "mode": 384
+  },
+  ".config/controller-mode/config.toml": {
+    "sha256": "5076f9fc71eed33b346d3489a8439a632c3931b7d303701f02b62cb40c68a1ee",
+    "mode": 420
+  },
+  ".config/dunst/dunstrc": {
+    "sha256": "37c76b76b5aa208f2421b745482c496f5f2f172e817de1a5e2077c3cb772d1d3",
+    "mode": 420
+  },
+  ".config/fastfetch/ascii.txt": {
+    "sha256": "2c2003dd025feb8726903211976f805f4c9f527b1d49c4cc58639d0059b90ed7",
+    "mode": 420
+  },
+  ".config/fastfetch/config.jsonc": {
+    "sha256": "2c2da72da203400ce0329ff36ec20012b1cc5c0b341c1eb4dc7b91a4a373b42d",
+    "mode": 420
+  },
+  ".config/fastfetch/hollow.png": {
+    "sha256": "32e9f7ab05b118ab4d9c3e1206a0d043c0bd3ae8eb280708dd7802b5c89939dc",
+    "mode": 420
+  },
+  ".config/fastfetch/hollow.txt": {
+    "sha256": "4bbfc7a2d2d71aae6ebc4ef4c6b4810392416a756cac1059b67662232fec316c",
+    "mode": 420
+  },
+  ".config/fish/config.fish": {
+    "sha256": "f8bebd2b9b73570effb0a02a08e34e1a5cdf2fc2c7a18ff287457a44f675b346",
+    "mode": 420
+  },
+  ".config/fish/functions/cls.fish": {
+    "sha256": "d3882d7918cbbce988c5cf441ae4d9d63f474807bf580dca834601688f90d2e3",
+    "mode": 420
+  },
+  ".config/fish/functions/fish_greeting.fish": {
+    "sha256": "f540f5280476d0e2795952281f8e668c15bddc593b7a49ca82fa812c8ef84f0d",
+    "mode": 420
+  },
+  ".config/foot/foot.ini": {
+    "sha256": "735605e0716c3c23c5e4154830d9d8124fb47cdca8d84f73e69821cf2b7fb733",
+    "mode": 420
+  },
+  ".config/foot/liquid.ini": {
+    "sha256": "605ec29527d29f84fd53d8df517effac63c7a03488847c0bfac9c264b41dc957",
+    "mode": 420
+  },
+  ".config/fuzzel/fuzzel.ini": {
+    "sha256": "c6b83a30ffa9c44da879f1930aff1c587fcfa0b302d055ba74dc93a265f9b65d",
+    "mode": 384
+  },
+  ".config/gtk-3.0/gtk.css": {
+    "sha256": "cc0e711bb71d8b361daf74c23a88f587467c67a91700d89f20fcdb2cdb6779e7",
+    "mode": 384
+  },
+  ".config/gtk-3.0/settings.ini": {
+    "sha256": "b6af1d23f95dcd4d21787ad31bbd898848cf1f2a7874fcb91dd49b0c408a6c22",
+    "mode": 493
+  },
+  ".config/gtk-3.0/thunar.css": {
+    "sha256": "e3399390b64030a1e1326db7e5a0eb9b972e2cd6e8cf15f406953ceed8d2b34b",
+    "mode": 384
+  },
+  ".config/gtk-4.0/gtk.css": {
+    "sha256": "cc0e711bb71d8b361daf74c23a88f587467c67a91700d89f20fcdb2cdb6779e7",
+    "mode": 384
+  },
+  ".config/gtk-4.0/settings.ini": {
+    "sha256": "e5c1ce6fe58018090d60ee1bd0f254c5ac6deaf63b24971b887cb206e2384bd3",
+    "mode": 420
+  },
+  ".config/gtk-4.0/thunar.css": {
+    "sha256": "e3399390b64030a1e1326db7e5a0eb9b972e2cd6e8cf15f406953ceed8d2b34b",
+    "mode": 384
+  },
+  ".config/hypr/hyprland.conf": {
+    "sha256": "b911155c5f220a7d81470066494e33043646ef60bba7328f957ff2bac709b7fd",
+    "mode": 420
+  },
+  ".config/hypr/hyprland.lua.disabled": {
+    "sha256": "1eba0583d524a6647fc0f8bac5a427e261443062d6aea12e6506371205fe1763",
+    "mode": 420
+  },
+  ".config/hypr/hyprland/animations.conf": {
+    "sha256": "089c9dfbd0e5a64e58732b9229cb20dcae69d59d966ec7daf3109dbb88dfa535",
+    "mode": 420
+  },
+  ".config/hypr/hyprland/decoration.conf": {
+    "sha256": "6136930755cda3751bd8ac9d9bd7c1586e32ed86777a47442ff3517abdaaeacb",
+    "mode": 420
+  },
+  ".config/hypr/hyprland/env.conf": {
+    "sha256": "8389954e442b446e10e79562917a99fb8576484af4bc12550c45c9ac32b7aab3",
+    "mode": 420
+  },
+  ".config/hypr/hyprland/execs.conf": {
+    "sha256": "899391d72d44e06bdf50d758505692e665f2c6b0360bdd7d3fceeae6a8d71263",
+    "mode": 420
+  },
+  ".config/hypr/hyprland/general.conf": {
+    "sha256": "aae47027ddd1397e30eace8767752ca99ac354a0ca4b9464eada482abf001d27",
+    "mode": 420
+  },
+  ".config/hypr/hyprland/gestures.conf": {
+    "sha256": "6312bcf9c52b08e9aab39117386160b4b547a09ffd18238ce18af6db185f1d50",
+    "mode": 420
+  },
+  ".config/hypr/hyprland/group.conf": {
+    "sha256": "725eac9e4a8dcc130c1e02b6327f9655d6cb02daf62a6f0ef619e736f8550e29",
+    "mode": 420
+  },
+  ".config/hypr/hyprland/input.conf": {
+    "sha256": "0fe8301dd2c8fb6fe15505f792de4445a098c91cfaec6f386d83bff05480ee63",
+    "mode": 420
+  },
+  ".config/hypr/hyprland/keybinds.conf": {
+    "sha256": "eff171f58a589f44ad07c977b2d7d648459992be60b6aab784178356e2dd9b62",
+    "mode": 420
+  },
+  ".config/hypr/hyprland/misc.conf": {
+    "sha256": "ff50250edf14113af8d703bd680f92575f0fcaa3c86e616ec5390e8beb3e8d22",
+    "mode": 420
+  },
+  ".config/hypr/hyprland/rules.conf": {
+    "sha256": "5e91a4d60a55a6b283fb89c9e998d5f4c28d64565cfcb1c3516131d06fd432c6",
+    "mode": 420
+  },
+  ".config/hypr/hyprland/scrolling.conf": {
+    "sha256": "4310962f0edde79b0d5658eb95c6868d965c420d1e09badc5b6b445f32d561f3",
+    "mode": 420
+  },
+  ".config/hypr/openwhispr-binds.conf": {
+    "sha256": "2b75fbe671b0734548f4061c170319a8e9fad9a60c713d149d7cbe1b3d009e59",
+    "mode": 420
+  },
+  ".config/hypr/scheme/current.conf": {
+    "sha256": "620c5e9a37ed02ba2b31d13a98514ceb2f7262edfcf69768ca4ad255bc8b8e50",
+    "mode": 384
+  },
+  ".config/hypr/scheme/default.conf": {
+    "sha256": "474cc4cbc37c218853c93da8368b931ab97ec9d2edb146af745d3636b06ee625",
+    "mode": 420
+  },
+  ".config/hypr/scripts/bt-agent.py": {
+    "sha256": "3b4d693f331aec8d63bc45bd38fc1d1b8c518dcbc8c8d383b5e8f05f23c0ce41",
+    "mode": 493
+  },
+  ".config/hypr/scripts/configs.fish": {
+    "sha256": "d697e48d7e2c23c874285ec234f923d9ed98a1cd3e5ad0b893997d9663ac1a90",
+    "mode": 493
+  },
+  ".config/hypr/scripts/wsaction.fish": {
+    "sha256": "aeaa3575ba0745f7a1fcc2721e9592cdfedb0769d55cec4610b28e072747556b",
+    "mode": 493
+  },
+  ".config/hypr/scripts/wsswap.fish": {
+    "sha256": "2594c51464f15ec02654c145d6c5394860a848559b5b18c05d73a8a265a8391f",
+    "mode": 493
+  },
+  ".config/hypr/shaders/liquid-screen.phase": {
+    "sha256": "1f3e6ee038b0018cd1332b52b51f8225cb09edb058911a973ad72dee755924da",
+    "mode": 420
+  },
+  ".config/hypr/variables.conf": {
+    "sha256": "5b95d049d0a929de389ca9325201846548d5e18ddb50c09796b20bea6d4ec692",
+    "mode": 420
+  },
+  ".config/i3/config": {
+    "sha256": "3a182cf03333cd5f3d2b7068cc5a47547fd3a9a51bf8f2291e8f6bf2038e0ae3",
+    "mode": 420
+  },
+  ".config/i3/i3blocks.conf": {
+    "sha256": "ee1fba94f9c50e6328e2dbb2be6d950558d5d5a6f36174b9cec63e5623067e8a",
+    "mode": 420
+  },
+  ".config/i3/keybindings": {
+    "sha256": "7c597e0acb52edae80dab03f6e3f38bd18e32a52f4da047dd7447b0ad1471ddd",
+    "mode": 420
+  },
+  ".config/i3/scripts/audio-device-switch": {
+    "sha256": "3d64d2e2c801d7f099a70d22c9f7ef7c17bd8c6fbb73c55608396ba663184fb2",
+    "mode": 493
+  },
+  ".config/i3/scripts/bandwidth2": {
+    "sha256": "18259c311b82c669f7b6cc172122c4c7806de41e27fa776e1a1eab84a93fbbb9",
+    "mode": 493
+  },
+  ".config/i3/scripts/battery": {
+    "sha256": "9088daabc1da4ec81558b2794e30ac540b8eabcc9c7af31034a037248c6af786",
+    "mode": 493
+  },
+  ".config/i3/scripts/battery-pinebook-pro": {
+    "sha256": "88532c2de4c7f6b16c5be300abd8936d5aa669200bf096406516b0fe400bbe68",
+    "mode": 493
+  },
+  ".config/i3/scripts/blur-lock": {
+    "sha256": "d4de07da1102efc9d8ec6c56896a43e5404ef35a5e9638855afdec9a58227301",
+    "mode": 493
+  },
+  ".config/i3/scripts/cpu_usage": {
+    "sha256": "7ce56c66d265f693e31015a2a995277a59cb8a863043e1f48449a7d23a686206",
+    "mode": 493
+  },
+  ".config/i3/scripts/cputemp": {
+    "sha256": "5334bddb81bdc10dc451e2470d816fbd6f97078c93dce0ea9276236957f5c329",
+    "mode": 493
+  },
+  ".config/i3/scripts/disk": {
+    "sha256": "b146c898497d288f3e04f4d5427ee05c4f6c48740a5f6a60b3939afc501b5755",
+    "mode": 493
+  },
+  ".config/i3/scripts/empty_workspace": {
+    "sha256": "8fdd150405833a00e1085cd0fb3ff810aed85616fdbd28039191229e01cc32ae",
+    "mode": 493
+  },
+  ".config/i3/scripts/gputemp": {
+    "sha256": "08a5103f3e35f6839dd1e81f19c783a302b179ef1b27d041ed535ff7a3ff6cd2",
+    "mode": 493
+  },
+  ".config/i3/scripts/import-gsettings": {
+    "sha256": "4a9e29c123979977d7e758d946cbbe5a04129b0718cb20ec4735387f9d9e1b3d",
+    "mode": 493
+  },
+  ".config/i3/scripts/keyhint": {
+    "sha256": "38c8f71c55eb465411c311301edd54f4a1ebbb34dcd972121bb591a3ad01582e",
+    "mode": 493
+  },
+  ".config/i3/scripts/keyhint-2": {
+    "sha256": "08f2bfc7747343df9cc3bc9b7fd63f4aa30f5e2bc0089a290f7e3b918d9b4bb8",
+    "mode": 493
+  },
+  ".config/i3/scripts/memory": {
+    "sha256": "bb1a4c05cdfb169f5bf0d369f7603300d26c11d00a1e33bddcabf3be0433480b",
+    "mode": 493
+  },
+  ".config/i3/scripts/openweather": {
+    "sha256": "56a6aea4e383cdd30945a1537b689dbbdccb40e0c5c7edf611657585e63ce179",
+    "mode": 493
+  },
+  ".config/i3/scripts/power-profiles": {
+    "sha256": "225ef6ac838f485b85726292b30675b72724ee80950c28d3a8002855e0b29016",
+    "mode": 493
+  },
+  ".config/i3/scripts/powermenu": {
+    "sha256": "407b40c22cfd62b30d9b2f17792e8a51a581078fd5a8527cd261209dad5a38ad",
+    "mode": 493
+  },
+  ".config/i3/scripts/ppd-status": {
+    "sha256": "1a66b85774e9a535ad0f16f22f72d6cde68c4ca094c8929d5781d7377d1b4a53",
+    "mode": 493
+  },
+  ".config/i3/scripts/temperature": {
+    "sha256": "3cf8682aa63bb8bb180ce6c7cd29c5334e5953a7bb68fd846501a3067c2dd27d",
+    "mode": 493
+  },
+  ".config/i3/scripts/volume": {
+    "sha256": "6dc0f5af124de8c4b0a09672189e2035f12be47f3cdeb879d16f79aa5e3d8352",
+    "mode": 493
+  },
+  ".config/i3/scripts/volume_brightness.sh": {
+    "sha256": "9d36b47dcb47a2bdfde13035cdaf7b041298c6df0eab91c2847f04524dc89ab5",
+    "mode": 493
+  },
+  ".config/i3/scripts/volume_brightness2.sh": {
+    "sha256": "22063b42d9969cfe8b9c872e54f8af577d5fca3d95bfb747433ff8cfb86863e9",
+    "mode": 493
+  },
+  ".config/i3/scripts/vpn": {
+    "sha256": "683dfdb08632b0f895ab1379b85e70a895be341e2c59b6abdc24b01e22a5efc0",
+    "mode": 493
+  },
+  ".config/mako/config": {
+    "sha256": "a745f76d8583d3c9b5f65d9ce065e8005d31b594709b446163afdb92d56dbfdf",
+    "mode": 420
+  },
+  ".config/mimeapps.list": {
+    "sha256": "393bec5849350ec5f1824cf8e7431239fb3c28847190eba383d1f0318c101c35",
+    "mode": 420
+  },
+  ".config/nala/preferences.json": {
+    "sha256": "f4b64f83efcfe237b0e8a6f5437dd4c85cb6fff9d306efd00928bfe096fdc457",
+    "mode": 420
+  },
+  ".config/ncdu/README.txt": {
+    "sha256": "c7068da49f6703a3a64be4b1aeea3744f09a133968ac521934ed24aa9f895c1b",
+    "mode": 420
+  },
+  ".config/ncdu/config": {
+    "sha256": "7f269e22b3cac520998984d4be0611a4cb19677c67895b4b0b4aec9f585e9aef",
+    "mode": 420
+  },
+  ".config/ncdu/foot.ini": {
+    "sha256": "02831aa9967186bf83ac82f361684e50b830219f6b07206b60791a34b91329e3",
+    "mode": 420
+  },
+  ".config/opencode/opencode.jsonc": {
+    "sha256": "d983281f3ffc2dc9f6743a534a7eb4069f60a200a026fc2780fb3e68e5ace220",
+    "mode": 420
+  },
+  ".config/opencode/skills/accessible-components/SKILL.md": {
+    "sha256": "c3bdf08ca408bef4cf1f6f1a3bacaf8c43b84098de16d4963c76126819862606",
+    "mode": 420
+  },
+  ".config/opencode/skills/auth-screens/SKILL.md": {
+    "sha256": "4ec30c627a88f158967fb76e8f448763e7a4c355ac37ce16fbe183b0a4de6885",
+    "mode": 420
+  },
+  ".config/opencode/skills/billing-and-pricing/SKILL.md": {
+    "sha256": "b9d0908ccb2ce457994f8a133f687b689beb797112a542f8fc2d4cec946ac862",
+    "mode": 420
+  },
+  ".config/opencode/skills/component-architecture/SKILL.md": {
+    "sha256": "623d43c5c3846f5e6650ae8919a03d4a766867b553624fae007534d26b5285c5",
+    "mode": 420
+  },
+  ".config/opencode/skills/dashboard-layout/SKILL.md": {
+    "sha256": "40eaafccfc2626ce9d16cabb2cf00f9086c27d1071dbee842a43f9e14cf4afee",
+    "mode": 420
+  },
+  ".config/opencode/skills/data-tables/SKILL.md": {
+    "sha256": "1c03c08084a7bc7027067f0fd7cad3045333f23353ea64f68b0b6b95b2d46234",
+    "mode": 420
+  },
+  ".config/opencode/skills/design-tokens-theming/SKILL.md": {
+    "sha256": "e547335051b928594cca90d41039e6ecf3617398db867577b6ca0dbf47baf02f",
+    "mode": 420
+  },
+  ".config/opencode/skills/empty-and-loading-states/SKILL.md": {
+    "sha256": "b0887b3e71cd27580ee8a35ab3f5089c4558187792963e8893b12ee97fa66d3d",
+    "mode": 420
+  },
+  ".config/opencode/skills/forms-and-validation/SKILL.md": {
+    "sha256": "fa54eeb9fe0d7ab7ba75b87da05ffe5c7f24f4f61af55a807e3f460c83b742a3",
+    "mode": 420
+  },
+  ".config/opencode/skills/frontend-design/LICENSE.txt": {
+    "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "mode": 420
+  },
+  ".config/opencode/skills/frontend-design/SKILL.md": {
+    "sha256": "1608ea77fbb6fc30d13a97d12cfa8ebf31358d40f0dd97beed24829d6b3f45dd",
+    "mode": 420
+  },
+  ".config/opencode/skills/modals-and-dialogs/SKILL.md": {
+    "sha256": "ad05559bb1abc025fa6b3a45d084fb7e44a44b3f4e9efd630d15708aaed7fbdb",
+    "mode": 420
+  },
+  ".config/opencode/skills/navigation-patterns/SKILL.md": {
+    "sha256": "273f1a5d080bfe60665181d1be2dc70a8180b189fc5328b71e1c6a6fffda2d28",
+    "mode": 420
+  },
+  ".config/opencode/skills/notifications-and-toasts/SKILL.md": {
+    "sha256": "782b330dffeea43545dc3f84ed9993f5952648f537476e7c18efa9700efcb7d6",
+    "mode": 420
+  },
+  ".config/opencode/skills/onboarding-flows/SKILL.md": {
+    "sha256": "e4aa85534fa5cd416410e133167148668911f40efc1b35165534360c039c84bd",
+    "mode": 420
+  },
+  ".config/opencode/skills/responsive-layout/SKILL.md": {
+    "sha256": "a7d2a9a9266d364b8fcb62a05eb5588489cc2b13368fb331957b5a8c7be77ed2",
+    "mode": 420
+  },
+  ".config/opencode/skills/settings-pages/SKILL.md": {
+    "sha256": "97a1d8f1505fc59c93577e41b0921d4015e663b873fac43cee6d561edb18096a",
+    "mode": 420
+  },
+  ".config/opencode/skills/tdd/SKILL.md": {
+    "sha256": "5363bb2775679fe9311fbb67947f95359169c6e7f1fac77c0f25e190bca6cf2f",
+    "mode": 420
+  },
+  ".config/opencode/tui.json": {
+    "sha256": "741ff945575bdf8c00b12424e9433f3a7c94d823b246485e3afb39bd27ee7255",
+    "mode": 420
+  },
+  ".config/pipewire/pipewire-pulse.conf.d/90-beatrice-virtual-microphone.conf": {
+    "sha256": "d2e3f6b9731ac21ec91683e979003c7b865aa78096843f8dbdd8ca87ab1f3508",
+    "mode": 420
+  },
+  ".config/qtengine/caelestia.colors": {
+    "sha256": "a837db3abebfc90eff5b854592f102f9c638014a3af41e5764e940799bdf441c",
+    "mode": 384
+  },
+  ".config/qtengine/config.json": {
+    "sha256": "b890140a8b0622aa519657b08b4c490e9f8a67b3634b094d1b11fd48c5d35c04",
+    "mode": 384
+  },
+  ".config/quickshell/caelestia/LICENSE": {
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/assets/activity-tracker.py": {
+    "sha256": "17904b4db624a7ab7056509de74d680aa4283c5a8381519e5d52179cf9a7e398",
+    "mode": 493
+  },
+  ".config/quickshell/caelestia/assets/bongocat.gif": {
+    "sha256": "1fba455dbbf57507f8021fa49ce7ebb1d4a6973f0f1b5a760ad60e473befddf4",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/assets/dino.png": {
+    "sha256": "39015398cf0f6094b851d30163b7ca4e11d1b556bc66a10fb2bcab2a0e4be137",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/assets/google-sans-flex/GoogleSansFlex-VariableFont_GRAD,ROND,opsz,slnt,wdth,wght.ttf": {
+    "sha256": "2510a8b7a24beb1fe8163e9a49813ccfe96b5453444b9443d42665ca4fa320c9",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/assets/google-sans-flex/LICENSE": {
+    "sha256": "fb755fa3280d1d215a20df2e64fe6a0f75f8208439b11671978214aae60d2997",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/assets/kurukuru.gif": {
+    "sha256": "750d6115bb86008ffbeb09dccd2a8b1e20a466da26295fc724a2170be70f8be8",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/assets/logo.svg": {
+    "sha256": "a699a549e370a68ce2eeb390c209b1dac13cd7df62bcfb44d2b95202754c286e",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/assets/pam.d/fprint": {
+    "sha256": "a8c05438bbe3343d842b222f435d1b24648a47b1d7cb1c6b26286e78b974af45",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/assets/pam.d/passwd": {
+    "sha256": "ab02891a8616badb86e014a3a09dafef229c5ff4a546cccb8904b06b3ef095cc",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/assets/wallpaper.webp": {
+    "sha256": "1b87f61b667d6a5fe4bc80b3ce761ba51a3ec0451e6705561a3632a5e9e7220c",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/assets/wrap_term_launch.sh": {
+    "sha256": "5d49fcd54d4fcb7834c869a4a382ef32020926e0c25a641770814fe04551cd2f",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/AnchorAnim.qml": {
+    "sha256": "9d656ab66d9367a46d75603ee9a8537250ccdf61b0fbc53ef0e89a894f6ec719",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/Anim.qml": {
+    "sha256": "b4c5e6a71bf673afa92c1c65d688454d847dcd8584763f7b3c63d2b2e32bc3e1",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/AnimLoader.qml": {
+    "sha256": "5621670b4f2d97711571d842ae09da861f871e644b9afe5941b05384c8ae5c8f",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/CAnim.qml": {
+    "sha256": "39a3ca97b01db880e292ad753935c1cbb0e3a60d93c1ffefbf3019a2044bfd11",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/ConnectionHeader.qml": {
+    "sha256": "5ac940ea01537b01d0e15de30c5d8f612c15fa900f4cac7434f3423fd60b648b",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/ConnectionInfoSection.qml": {
+    "sha256": "8769ae381cd60cc44fb5a13fa8f7adfb4764e8c0d0ef0b59a15a4c764e24b71c",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/DashboardState.qml": {
+    "sha256": "5bc3fc5de93c96d084e1649a06f2ff40816e46860dd4d7ae7412c7ad3a6d15a3",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/DrawerVisibilities.qml": {
+    "sha256": "c2697ce1f6e4732a8f345d2aa8d00e030a562f89b357714290a3c68428760a7a",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/Logo.qml": {
+    "sha256": "8903d529a32ef7b1f9309feef0935205d545a7488a7552956cb36898b272b66d",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/MaterialIcon.qml": {
+    "sha256": "70308f059443f12d04defa684c56b351f3b7c22ba7bd8f871d425255518b5769",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/PropertyRow.qml": {
+    "sha256": "f0b078c531dbc37edd185dd0deb58e3c1c79f01f4e7b6932219c52000a2a40ed",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/SectionContainer.qml": {
+    "sha256": "db3d86eaadbbdf7a6dccaf22c12be04e9aa90b21910d7440e40e888b5796822b",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/SectionHeader.qml": {
+    "sha256": "7363e4a9545632b6ee3b0b8d12c40e54be85d851234f33a8ac8749068d72dfdc",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/StateLayer.qml": {
+    "sha256": "55a08a91cd8d5f5bbcf396eb4addcd9ab1e803c783f2618933ec04cd8a36085a",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/StyledClippingRect.qml": {
+    "sha256": "b2cd81d881f000c131f1ff192471cd31cd6666c463ff15ed7ec9d0a0ce155ad5",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/StyledRect.qml": {
+    "sha256": "e0b161e3a5876dd276a26de9c93e7a0335b74e759399f03d1bd78f712179286e",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/StyledText.qml": {
+    "sha256": "f4cf3c9571a206ea2f26a8e7a93d3e6fd445e05ee91558362dbf0cb89c18e368",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/containers/StyledFlickable.qml": {
+    "sha256": "531148039587e360ef37d330b350891de017f3b965b5bc2823122b4df8422f6d",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/containers/StyledListView.qml": {
+    "sha256": "b20a6f5857306586710bd66a867177440bd3679c8ee3d22d9fd71bf3dbe4b24c",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/containers/StyledWindow.qml": {
+    "sha256": "fc3b79e63a890353accf857ccdbc7e40c8c91833f8ea7b81ff418bb86408affc",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/containers/VerticalFadeFlickable.qml": {
+    "sha256": "a6c2c3fc27616297b80fddbf8c94cab38ff576c2353b0b7419557b43ec72fc10",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/ButtonBase.qml": {
+    "sha256": "6fad0b4054107bfaa021a2608f6afd452a9da63c80dac5935dfd63bca8c62b76",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/CircularIndicator.qml": {
+    "sha256": "16c9d2a26f4597046943b1b8bb0d50c69c538a7d45e5538084fc674103f2e38e",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/CircularProgress.qml": {
+    "sha256": "7a9a6c458bc1226d5cf12a116ab9b548afa5dff392a038cd286fce845f274c36",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/CollapsibleSection.qml": {
+    "sha256": "bcbbe55b5364749f9794c3d2acbc932594836480d0a9d37e044e72ba13b1656c",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/CustomMouseArea.qml": {
+    "sha256": "76fb4fd1f8924acc82294fa5606f84bbf919f3fa79c7732d52ad7df5115aca7b",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/CustomSpinBox.qml": {
+    "sha256": "2ce6bb35cc0b5a61934829df6d3f91f07e7f7e0a25cbb3fa210a4d7dd87cc98f",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/FilledSlider.qml": {
+    "sha256": "8773dca713ee89c2c2f17da23a71ed0365bb955882476492df8e186a9c759a39",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/IconButton.qml": {
+    "sha256": "55de51ad579c966c8ccf8504fed23aa908e93e2cb14515936a41e8489eaa9291",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/IconTextButton.qml": {
+    "sha256": "f23cdf6ceb72c3f282abccbf4c9dc4a13ac277965cca9e2c50ae0331ca748254",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/LoadingIndicator.qml": {
+    "sha256": "9dde4a8bec380ed622004c941fc68ba82eb58c958e25eee985ad4a007b181bd6",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/Menu.qml": {
+    "sha256": "677490448d9d624178c3a28b388121bf8387a1db32c4e80a3f8fc0bf41ea0948",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/MenuItem.qml": {
+    "sha256": "bf3cfb3c8c82dec224dc74a880d74c9064000f0ce757d88f472d9012eee0e58b",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/SpinBoxRow.qml": {
+    "sha256": "8e897bcfad443f39c7e1afc71d224b77bcc421a75c281792af69bb475dccf97f",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/SplitButton.qml": {
+    "sha256": "1b4a64f7c02a031b9a2ce8784f1ea38670e10eda1fd0eff400c4b2952be85915",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/SplitButtonRow.qml": {
+    "sha256": "2ffd41629d1f4118a0e5e27763adce46f6d8ae62815c978faa96248df704db31",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/StyledInputField.qml": {
+    "sha256": "73f88745422b01ed7567e688ace1ea886281cf4f5587036fa869d6bd62483009",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/StyledProgressBar.qml": {
+    "sha256": "83ef116768de609fdcc5c48d7e4ddb26f86090cc13cabd71b2b0ca274b41acea",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/StyledRadioButton.qml": {
+    "sha256": "89e381cd4895ddd4fb40b1e4183a59a90abfc6fcdd5753bea5e2fef722e57b9a",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/StyledScrollBar.qml": {
+    "sha256": "06c8256f2c8fe90b61566f5b467c3c98781d09a0fe9993d7661b94f7ce5b10dd",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/StyledSlider.qml": {
+    "sha256": "377b2a2b810a76fd50748d9123727435c3b4784c7456f22b6a1304d363dfe464",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/StyledSwitch.qml": {
+    "sha256": "84431fc56bd0ac64d560d1b1a5ad8fc7fd9c2753fb9fb68e967655de2a1a3916",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/StyledTextField.qml": {
+    "sha256": "6ce2c00c8000235f27e302bf3688fc0558143557e70f8fbb78049378531e20a9",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/SwitchRow.qml": {
+    "sha256": "2721c0c8a4ae284a90ad3d15b06e87083e244672fc83a1602ac5c0f41cd14c83",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/TextButton.qml": {
+    "sha256": "f559fbbf7daa1fe09b9cf8b422599d59fa7188d4b00bc934eaa3b5bce66bd33e",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/ToggleButton.qml": {
+    "sha256": "ee7e1141fb0d5c1beb7c59d99143702e265a5a181816ed1fc337de672e1720fa",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/ToggleRow.qml": {
+    "sha256": "fb5042b68aa15da2e0cab164efa4a3830bcfe5f00ac45cb835b93a48813b076b",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/controls/Tooltip.qml": {
+    "sha256": "3974e092856d67bb2c23573b26e710dbee6195b1fd47ec275c09cc0dbbc8e111",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/effects/ColouredIcon.qml": {
+    "sha256": "01a144599eb0c14e0edf79599cd4be0d9b3e6bd9f141bedfadc956e40f817c19",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/effects/Colouriser.qml": {
+    "sha256": "2646e63eeb85b4b7e1ef48e867481521e3a9c9eb61b9268026f0a187a3b63c21",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/effects/Elevation.qml": {
+    "sha256": "1b10528634ae9c5397da7f6f60d155b18e0b7276fd8cb9554b9aad87775d5645",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/effects/InnerBorder.qml": {
+    "sha256": "f4edc5ea789a484eb06c36649995b5035619de39bd77908cde23979f92eb9d8a",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/effects/Mask.qml": {
+    "sha256": "3b3c61882775eaf6b1d79d054b0d81da0fcb8f9a280f35fa43b28886070d1624",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/filedialog/CurrentItem.qml": {
+    "sha256": "df63bbc997377c5d989d1615be1c7c85421a1ad52d1f5890ae487f150618f03f",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/filedialog/DialogButtons.qml": {
+    "sha256": "8f211f0f018fe0951ba7151de1f1567707127ccf9a3951b7aeed7ae8ee6d03a4",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/filedialog/FileDialog.qml": {
+    "sha256": "91a032851749f1c0959d3b193d329aa0eaafc3302231389a6184d9c40d6ac01b",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/filedialog/FolderContents.qml": {
+    "sha256": "086efa2ae1c4b8b9e460fefaeea35d7a0f71f82adb03c2f56b68a77fbfe3af3f",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/filedialog/HeaderBar.qml": {
+    "sha256": "7a1c0e0f9229cc3dc0824783fefe142a794c813ff4d7650975513fe29c9611fa",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/filedialog/Sidebar.qml": {
+    "sha256": "c076c4b1aa6054dff6d309488e946b84d675fc2338b36267be257a358dee21d1",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/filedialog/Sizes.qml": {
+    "sha256": "fd3637d2c748ba04d4e119df7d054d96fe2a7b54d59c9f2c9f45d4cc0d0b0663",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/images/CachingIconImage.qml": {
+    "sha256": "d789eb02b012d4001ddde6bfd250440fc734eb325e8ba80201aa0a5d1590088f",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/images/CachingImage.qml": {
+    "sha256": "1975baaa613da28cabd65a685ea0884682b475fd161d92d11cbee03ba7fbd159",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/images/FadeImage.qml": {
+    "sha256": "0508b06456979d969c854ea21ed58ae83f625da0cbd71e2c399cbc243d40f57e",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/misc/CustomShortcut.qml": {
+    "sha256": "b5351e36bc106c7e06206b597be28262715eb73423864a498f794423af147208",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/misc/Ref.qml": {
+    "sha256": "9d00330ddda0749f754260f0340dc59532051243a419a0e507e0f4a103104cd5",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/widgets/CoverArt.qml": {
+    "sha256": "373542849aa3a57f66e626357054453460bea101df34a7b5cafeecb30298e791",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/widgets/ExtraIndicator.qml": {
+    "sha256": "bff33027a1bcd6a52fa931148b0a0e948c9756cdf23e2332941aeae24e0c593b",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/components/widgets/WavyTopRect.qml": {
+    "sha256": "673f19f6d52ac8ce33f007de59aadd391fd713b665ff11af842ea966d5dca9e6",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/BatteryMonitor.qml": {
+    "sha256": "fc09e2f1b4def34a83faa401bd9b17ffcd4227331ce2c066041bc66f2389e756",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/ConfigToasts.qml": {
+    "sha256": "24cc0d338f574bea1e1cedeb5756b43d44d24b458d22d241c51ab7bc938c8b08",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/GSFLoader.qml": {
+    "sha256": "1b6750279cc8c35889ad801df78d73001c0163481c8ebea9a4f247dcaf3ca4ce",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/IdleMonitors.qml": {
+    "sha256": "d606463fe9af581d79c40e4be46f0152547354bdba761ede1575baa39916e811",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/Shortcuts.qml": {
+    "sha256": "30d8c53506d70502ce326fc8278aea9328f425ded57469a961b497511e69daa8",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/activity/ActivityWindow.qml": {
+    "sha256": "fd61ea8bc7ddbb1be31ec172a2404be141cb2ee0a53c7bca9524679b3e3e2943",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/activity/Caching.qml": {
+    "sha256": "004fb6d3f6567e0f428823805116e7c11410b9e6807a2ea464cb71edfa5f1435",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/activity/MatugenColors.qml": {
+    "sha256": "a052e3e2487a7b5671c57b8f02c542aa596ae69ff487d6c2cb2e9af117105452",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/activity/Scaler.qml": {
+    "sha256": "c5f055b03660d6df334a400683f08cbd867af400aa10ab94c541bb71925a7b06",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/activity/WindowRegistry.js": {
+    "sha256": "7fda81ae3ea0f0958230d8e30f0fef21e21c42344cf2ac453018f38d13c1aeab",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/activity/upstream/FocusTimePopup.qml": {
+    "sha256": "8d738744b015c7088de18a575e143312ae64de4fca73e0cc79f72a4d2bc85068",
+    "mode": 493
+  },
+  ".config/quickshell/caelestia/modules/activity/upstream/focus_daemon.py": {
+    "sha256": "9e5f94ad613866b29b98c600a256137b17e64387afd404c773f51c6570a005d7",
+    "mode": 493
+  },
+  ".config/quickshell/caelestia/modules/activity/upstream/get_stats.py": {
+    "sha256": "a63c131477835a6963e53bd5eb40e7c87357055e6d17551e21fd087a9e70130c",
+    "mode": 493
+  },
+  ".config/quickshell/caelestia/modules/areapicker/AreaPicker.qml": {
+    "sha256": "ca086c67278d3675ac8150785ecadd1a7771f8260880386fcef5a2eb73c63648",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/areapicker/Picker.qml": {
+    "sha256": "4155b8284b9fa60bf6c3df8fd0cf4c4cec9379328f2a39028ea01954df8ecb2c",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/background/Background.qml": {
+    "sha256": "5b207804d08866e49f7e5acd0f4ab18046623dc980d7b97e1d5541c928881d74",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/background/DesktopClock.qml": {
+    "sha256": "f772c7b151e50e9dd901f764c8933ab9e4aa5c0a59f04e532bca4cbfb38cd95c",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/background/Visualiser.qml": {
+    "sha256": "9cb3f03982593bd45f9bff1c6ed03dce0c1f9eb55954e62c6765d494dbbef66e",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/background/Wallpaper.qml": {
+    "sha256": "acd7161dfc66c8ebdf993e312e5352976aab4d0d8501d36e01c077a6761bcc8b",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/Bar.qml": {
+    "sha256": "03d90e2a15e681110b4ceb8a32b46b493218c462ff1ea9b2ace4dc75115b546c",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/BarWrapper.qml": {
+    "sha256": "0a69500803ecc425f59cb45c3c5659ac0c8753a12295db4dc1351521b51b6f86",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/components/ActiveWindow.qml": {
+    "sha256": "ff07b20d8e05ce5f5107ebb229f7d7eadebc8922c5e11aa85963006195313c98",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/components/Clock.qml": {
+    "sha256": "8f394557fd16b8ba8d38acbb27cb4254dd61b80c40cbafcdbb8b5f75afd672a5",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/components/OsIcon.qml": {
+    "sha256": "0cce51136a260edda291357821250ec86c4b274b21f4ae7932a7c779861b8fee",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/components/Power.qml": {
+    "sha256": "5d9bcbef504288c6a610e36957ac1cad8472a793eddd9352f33349e096d9e872",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/components/StatusIcons.qml": {
+    "sha256": "ee8216aba810a05223f7826244fa3a777f0234beb72f6103ff04186b2626eb19",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/components/Tray.qml": {
+    "sha256": "abac1e02af4419cf6e8d88eddf4c14638dbc586f18ac2b346de91b6728a2216f",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/components/TrayItem.qml": {
+    "sha256": "d39fa9a7d1ae72072f94dd59af2ec41cca2967c7c5c21439f42273ce4296ffc7",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/components/workspaces/ActiveIndicator.qml": {
+    "sha256": "21499168887af5e211517e64dfad00212484c456b440d9c97afb55446cce3b3c",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/components/workspaces/OccupiedBg.qml": {
+    "sha256": "53dbcebcaca0622f24b45547ff979faefdebd489d082f0ce551774271e05a54f",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/components/workspaces/SpecialWorkspaces.qml": {
+    "sha256": "e301bb7ffa8ca8c59690875cd4ee9ae4bf2c791b556dcc4f11e423a67f29f039",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/components/workspaces/Workspace.qml": {
+    "sha256": "6ed9f4c28287707a9034d8309aaeb7628261330780416ccd5c514d0447eedd87",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/components/workspaces/Workspaces.qml": {
+    "sha256": "6629c0e665cca1adcedb116e1b114162ef8da07b6cc27c6975d5b31f3a9c43e5",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/popouts/ActiveWindow.qml": {
+    "sha256": "bbf0371c2f774f147f6f6f6c167749c1e7f2161d8285c3bdbcd2fc4b8ffcd174",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/popouts/Audio.qml": {
+    "sha256": "ea823d72f2d88eb9d69e852c06b72ebe5c8045482a8052cc650491ec20a2ae67",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/popouts/Battery.qml": {
+    "sha256": "a2340772a4a37393cf82f4a1d0f281fce9d4e066a9b6855a1bb7aa62f787bcf4",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/popouts/Bluetooth.qml": {
+    "sha256": "a37933d7857c81222b8384dd6389665d18b5eb1779d8af8238db24cec9296255",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/popouts/ClipWrapper.qml": {
+    "sha256": "7622cbb2909049ec2b43ef148ec3384cf46a4d0a2184529b970ad2c61bdc44a9",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/popouts/Content.qml": {
+    "sha256": "1240b651438e1153c3f21e700e323152f389383df273cb1045ac12db41814a62",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/popouts/LockStatus.qml": {
+    "sha256": "8d0aa340e6491791d74b082d0f66d5fae1740f40cf604ac50e9128e868664e8e",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/popouts/Network.qml": {
+    "sha256": "bf1992fbad58da9026f84bb42fa7818393be4fb42474bcfe70ebc7f3d0890c09",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/popouts/PopoutState.qml": {
+    "sha256": "7e202ed323c64a5e8b9e01062bc130ec72df52f57647dacf35234872a930b47a",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/popouts/TrayMenu.qml": {
+    "sha256": "3c1bb30607f42a025cf9c07bd2783a153dedd6367727a3e38ff1252d90a77a2e",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/popouts/WirelessPassword.qml": {
+    "sha256": "2dd7eeac7d862a5cdd0658fd312e63018c7f2ea59c3c62f8a47ef41e2e667551",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/popouts/Wrapper.qml": {
+    "sha256": "8d93e877b0325335471206975c71126429942fe13f0a40e9c43838d085fcc426",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/popouts/kblayout/KbLayout.qml": {
+    "sha256": "96bdaa6c62c80c7e1be0f723fdbd6ca376acd105cb81b34bbcf0b1aff5cf7fac",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/bar/popouts/kblayout/KbLayoutModel.qml": {
+    "sha256": "775e4c9038b0558c43610282e55b00d91688430e010a9aaa29d326ed981b73fa",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/clipboard/ClipboardWindow.qml": {
+    "sha256": "1a4c2542bafb4760287e2754fa42ffc73cfe42f03f10c9aafef57b7d2d2eb554",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/Activity.qml": {
+    "sha256": "d32ac42b3dc8341db74188e624d76a7a4561d224626d839369f8f42147a456c2",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/Content.qml": {
+    "sha256": "34a442be89266fbdbbfd13c105f9d72294f42ce5bf53c5ae98ad5616e171c4f8",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/Dash.qml": {
+    "sha256": "d8cfa57d55aaf8f8a951fc16b3488fd1bce142559221787bcb6499927a029d46",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/Media.qml": {
+    "sha256": "b93ab60e9bfaf547eb230682c32d08644e58e5e7479aa3efd37bf2d83a7beb7f",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/Performance.qml": {
+    "sha256": "537fd2bd9ecad948895545b8a05581b84520ecdcea166f005f2e90218d1e5cfa",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/Tabs.qml": {
+    "sha256": "1c4bdb2ac4b7df853a804bed6aa161d1f4e09eb690e1b3d8d35af10119cf1238",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/WeatherTab.qml": {
+    "sha256": "7012d953fea3c8b22986f761ca70310f9a1292af2f7b7f64fb7541a86c4056e0",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/Wrapper.qml": {
+    "sha256": "515d6e0ef69c15e0f9b4069500ab4046499ba25269991fe5b9fcc074376b2b28",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/dash/Calendar.qml": {
+    "sha256": "16cdbf25061df43b2fc835398119468fcec3daa7484b89712b0feb961bd4f562",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/dash/DateTime.qml": {
+    "sha256": "bd90652b6cb7691e6a04d95e5c385dab7a561ff88fe440f2cedf823a2a83b7be",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/dash/Media.qml": {
+    "sha256": "892acd783c4a168b37182fbbe0a7137ec319697434909ef9cd912b5ad9d045d8",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/dash/Resources.qml": {
+    "sha256": "1ddde3ab29a61da7373da2523de25030e95de25b9228892c4c7247804db2a0ce",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/dash/SmallWeather.qml": {
+    "sha256": "3633a51017b12f6493604a3a5956f318f743ca14339fbb6831fc1620e9428bed",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/dash/User.qml": {
+    "sha256": "a13188652aa92187f575f66aee54739881550a28abeb652680413f4b138e7e3f",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/media/BackgroundShapes.qml": {
+    "sha256": "d12dac4b46c2160321a344d8b31af4e7250499ca4c2fc6293c51fdd12813621a",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/media/CoverVisualiser.qml": {
+    "sha256": "d326d57c082df97f29c7f7e90067519b52e63e0f39e2c825dfa0ac4df185d008",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/media/Details.qml": {
+    "sha256": "fa92ae22b15b883540af34195b5a5607b6378b59cb7001e0e985cd710c20cb5a",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/media/LyricList.qml": {
+    "sha256": "7c04d6ffe6e7e3c2d5f65bb88c31b421cab35c02a50b6b3aef41b787e9c52f51",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/media/LyricsAndSelector.qml": {
+    "sha256": "51c49eabd2590729d7271796a0fd96f81d85e27c5dbd6b62d9b0d656174d68ed",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/media/LyricsInfo.qml": {
+    "sha256": "e3cb5b4ebcd0acc31a3fa9b3aac008ea91b105fcd179c444fd5dd62d1b79cecd",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/performance/BatteryTank.qml": {
+    "sha256": "dc149859cc689686b73827313d0b756015070139a56fe485dfd93cb438ebc4ef",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/performance/HeroCard.qml": {
+    "sha256": "e3a692d62da378ef1dfddf795144fc71859161dd88dc67b1fc52378a5e301f7c",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/performance/MemoryCard.qml": {
+    "sha256": "6df496a19eb29ec9eb51fea39cdd69a534860bb03d664c316669753a7430e6f1",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/performance/NetworkCard.qml": {
+    "sha256": "ea6376d992cdbb433a24235994e81bdf0c41f87f20682c21246ff489d04b5b51",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/dashboard/performance/StorageCard.qml": {
+    "sha256": "67673f0883187b4e8dfd5829917194faf13f46a654dee1d287a859a52c429814",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/drawers/ContentWindow.qml": {
+    "sha256": "d2ed65993f973ac8c769b0d157b522b7fb8a6b163959a7308dc099c1bce36a84",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/drawers/Drawers.qml": {
+    "sha256": "0c959f41e5419de50c137441b580338f434a3ecd03622c45c52ec2fd590188a7",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/drawers/Exclusions.qml": {
+    "sha256": "5ef6e34905a6034b7e9901b0e7d159fc337c27d3458dc08a1e5ff51481715764",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/drawers/Interactions.qml": {
+    "sha256": "a229d4e3e418b42e624342f74c38934412d8e4d546424311a2ce4fca9649bcd0",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/drawers/Panels.qml": {
+    "sha256": "122214b9d98653d2e6e774dcbc255de6e2e1360d8911ae6132c663e354de0bb2",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/drawers/Regions.qml": {
+    "sha256": "a7da0518d8f8d9fcabcb90101e082baba1550395dffef5e6957edfc19bd0d675",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/AppList.qml": {
+    "sha256": "675efc3417d30d41d53d34b5cb4d16ccf2ea5308ff8df359e25192ccd9ec5b7a",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/Content.qml": {
+    "sha256": "556b84d216b60482b31a63ab896da71d605c7622e1911ca3f354f7a98ddd1bc1",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/ContentList.qml": {
+    "sha256": "91358e4a47320d272a7c0ea97d9a21f7e2905449cef46dcf15e6d40a4d15817b",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/WallpaperList.qml": {
+    "sha256": "72c19ea21e19810203e4a393837d734f2ba8122e884d5fd560f32ec61c91d5fd",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/Wrapper.qml": {
+    "sha256": "1de496ae5d173662209ec8ff613abcfe6f0d038521f82a72efb6917c05d7dd12",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/items/ActionItem.qml": {
+    "sha256": "da1fd29446f865e196e7c666bb5ae757e09f6a0c854990335bad399afca4b824",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/items/AppItem.qml": {
+    "sha256": "d0ba71a6e0ee066e48e6ba57c7b128ea96d48538c30b2bf37725d42098b79719",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/items/CalcItem.qml": {
+    "sha256": "a655df374958de443aac54021dd387d88656d1bb5d4be2a103c16f133fe6f175",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/items/ClipboardItem.qml": {
+    "sha256": "788a85355af3be7a33ad73c0a514d5cd2519d2db4a885e9a77b9f61ada6d0694",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/items/EmojiItem.qml": {
+    "sha256": "f99486313f0955560a16ea39187238f58c00ec1ecc85b45524027fca6887b80f",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/items/KeybindItem.qml": {
+    "sha256": "2e7219b7d7e9f05fbeb770c5ef8f61ee61e99dc70741496f80a7f69e5a301ab9",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/items/SchemeItem.qml": {
+    "sha256": "a99363cdfdfb7612f9af26decf49af860bbc15034c0ba5aac9710dc4bf607bb2",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/items/VariantItem.qml": {
+    "sha256": "1edab66efbef98b56a304372ffb65f1eaf9c3d71eabbf44bcb78b585018d9dfe",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/items/WallpaperItem.qml": {
+    "sha256": "84271048104f1e3547a4cb380b3706ca117fe1bf1a89c9d54cf40f29546b79c4",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/services/Actions.qml": {
+    "sha256": "0657bf96c0469a5cc4adfe014eecb2bcd96ab8128f3a0d867410c0991e89887a",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/services/Apps.qml": {
+    "sha256": "8d7af77a13f7bf8cdbdb49d181fbfdac712f92bb09316a48daf3cec9823e60d6",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/services/Clipboard.qml": {
+    "sha256": "dc46165edfd904d2bc4597bae5252f55263641844348abf00256b52ca412c286",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/services/Emoji.qml": {
+    "sha256": "ef46e41dbcfeafd0498b62a2dd9847934510600ff53cd3804a2f06edbff87ba0",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/services/Keybinds.qml": {
+    "sha256": "9b7134ed336b037d0294bb6ea337b52e1eab925b38ce0fadb49c703bb4c0505f",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/services/M3Variants.qml": {
+    "sha256": "8f26a7612d922c3ba846aed032b4d22374ec9a3e1068b77a40f8139ff0e2e95d",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/launcher/services/Schemes.qml": {
+    "sha256": "34c5216cf1e261e9da4ccb9afaed1589edd5b97712c9629aec26e611d325637c",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/lock/Center.qml": {
+    "sha256": "817b15a25e2ffd2ac2b5404c903c9d66c6ab540df3c056b31418b5f8b1a02078",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/lock/Content.qml": {
+    "sha256": "79f3f560a9345c8611f1331ad781edda2d3ad117dd046440d514e1492e1d9aff",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/lock/Fetch.qml": {
+    "sha256": "9fdd64ab84b6b608e7d303c10bbccfef2bb102e3a6e4e0376667fa1227e4e78e",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/lock/Lock.qml": {
+    "sha256": "53780d8e5545007b2f546c4822567b4c7717b3e54235a7e3c67beb33e80c9178",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/lock/LockSurface.qml": {
+    "sha256": "12b1652a5c80d3362f39ac70e204244bf3ed7142cba12f694b745e765f1e6b1f",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/lock/Media.qml": {
+    "sha256": "8ea11f92150d179fdf70b219d581bb76c3cb7985f6257d347ea8dae86a351bdd",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/lock/NotifDock.qml": {
+    "sha256": "e244fc453c2e81804fed6740deef2ea935a6906fbdb0fca4d1b2e8b861fe7fa7",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/lock/NotifGroup.qml": {
+    "sha256": "cca842a88bf414ad47a49b6585d1699b7b7950cbcd866ad314b40002abecadd6",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/lock/Pam.qml": {
+    "sha256": "357507706e14f466a6e870a1bf61d8944fccda40728e571b62c2ef9278293290",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/lock/Resources.qml": {
+    "sha256": "10aa9197cfcd77665eccf6f5e1f7a970c7903c20777c97e3d80508d0c3886c01",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/lock/WeatherInfo.qml": {
+    "sha256": "37d81e6e10c11616d9cf98bb799a56f304403ca4f0a1160cc6e13dc1168e26f3",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/lock/center/Clock.qml": {
+    "sha256": "87926b642e0b812d39c40b9a8fdb616b2619bbbdad79f521f1d4e088c0bc3c43",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/lock/center/InputField.qml": {
+    "sha256": "0c1a446cf3225cf083ca3f7a9fbae0e402cbb74646b29b0fe5c00c9bba3a5bbd",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/lock/center/PasswordInput.qml": {
+    "sha256": "0998d7153740ee2d693d065c8ac91956c0e3d0c8c8a0915b97dce56fab618af2",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/lock/center/ProfilePic.qml": {
+    "sha256": "b38f25dd2604223bbf2dae1f2046399bd80182c17742710893a06dad64fe90a9",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/lock/center/StateMessage.qml": {
+    "sha256": "75bdcead5e4f2ea46d4e3dfb5bcd0eb6e43cc1ad4ad0e49b121cc6dd231ce88b",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/lock/weather/BriefInfo.qml": {
+    "sha256": "e4c89545166a53ee8360978ce3fbd5bd8b89cfc42b064cf6fb5ee672b9872da0",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/lock/weather/Forecast.qml": {
+    "sha256": "04d8ea0e77d11c66ae26c2609c428cfeaa7bbe7fb7a4650eafb2a3cdb81dec30",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/NavPane.qml": {
+    "sha256": "36f690a9a489fce34d0ccac5d38d2a199b24a7bb51906f7e6c9be07a66a58293",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/Nexus.qml": {
+    "sha256": "e1beb5893b94b27abb9a468c4990a0c333d35d1586f3f0739f58b111b102c85a",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/NexusState.qml": {
+    "sha256": "3ac2184b6476cc8aca48cdc021ce0b7bc10ac9f5bf638f0e066f236d129d9e47",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/PageCompRegistry.qml": {
+    "sha256": "ee2773512ff0ce192a1f6d8edeecc16eb250c7b4084913a62101a64091644d56",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/PageRegistry.qml": {
+    "sha256": "311ecd39a5fe0882b7fed12f5a2ff2ef2d25ff9d681a0f16da9071306fd13a11",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/Pages.qml": {
+    "sha256": "16e3034d64a687621480b7b9cb63e8598ce9940aee7d26a5338758e3fafbec35",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/WindowFactory.qml": {
+    "sha256": "3cbc146cf38ef08caf5f481a55cf1217bc66aef32efff0bd6b08de3fa4e81721",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/common/AnimatedLogo.qml": {
+    "sha256": "d91ad38b8a17846c3289238c19636491acb876629778e96dddbe5579c21574ab",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/common/AudioDeviceList.qml": {
+    "sha256": "a95bf94eba2eca1642d098d892e8da6c412ac685e85538f54fcd2c2805fe10dc",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/common/ConnectedRect.qml": {
+    "sha256": "131b59bb4e7f31976bc559960a0ee79f9a7e0b3c23fe8690a1d87064b2932ddc",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/common/InfoRow.qml": {
+    "sha256": "684101fe5ca6afd84f624d3b0024023735a7377c6885cabec95bc21ceeec1da5",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/common/ItemList.qml": {
+    "sha256": "da94bfc7c70bef1f29e9442e1ec4585abae36083f2e2026a7cffbe2fdd3deca5",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/common/NavRow.qml": {
+    "sha256": "56c2c9c6c9d35236473f3c38b18f3d03ca1c6a3d96240f46ee14d3f3ac8f8eeb",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/common/PageBase.qml": {
+    "sha256": "d20311cb57bf546643c21935b9c53eaee38a00f67da93d91733676d527cc24ac",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/common/SectionHeader.qml": {
+    "sha256": "eecfe13d3f4423b27cde003c93fd9340360b7fb12a0eed76576c6879b9579930",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/common/SelectRow.qml": {
+    "sha256": "b05ad195cf5743c983307f5a84b4ac924853469333d5c09d17bfe09caf0d3200",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/common/SliderRow.qml": {
+    "sha256": "0f0c90c490b13737eeb22e2e02d2eec84900fadcdc984a94a7359f5c3b8ec526",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/common/StackPage.qml": {
+    "sha256": "4fb085fe09e7f3fb562bff4adda7e388e4fe9b2d7fe5d14b1498e4cc364dcef5",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/common/StepperRow.qml": {
+    "sha256": "c5a97faca41e6f8a09d854c897eea0c51a5e6899c39241469180a2d8c7ea2897",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/common/ToggleRow.qml": {
+    "sha256": "670e8854f7c72be5b4514843c56d8136c4b1ab23c987fb8487bc4f856fc64057",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/common/WallItem.qml": {
+    "sha256": "d3bc3977dbe9ed34e97f77820d134c6a5e4c7ef382c19935a8a1de095b7e1568",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/navpane/NavLocations.qml": {
+    "sha256": "bc66c6b8b712650289c9a869479cc779c7b0569642dd29fe1fa373af6f53fbf0",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/navpane/SearchBar.qml": {
+    "sha256": "ba792242f63e1c19f68d6ad154db44f06c617526e6f7196e4a767a99b4a85ce4",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/AboutPage.qml": {
+    "sha256": "03383d0463c776aa06a23789b877f6fa4c7c99049ad32c34aac8a1232294ab37",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/AudioPage.qml": {
+    "sha256": "4eff24610e7383868c4ab886348714de5110b4d5cf20cd0f20ab4981133089bf",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/BluetoothPage.qml": {
+    "sha256": "02082035922d60feb3fe3d75e4ea66a64c27e87bbfb8879e326bdd01b8c1a6ba",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/LanguageAndRegion.qml": {
+    "sha256": "905c677cca5d9266db6df18d9630a62cd7f1b0d398cbab171503736c1fa4ad56",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/NetworkPage.qml": {
+    "sha256": "7c32ffb3881037565a028ee69fca2d49524b5ac57f37cef0592355a6ec1864d9",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/PanelsPage.qml": {
+    "sha256": "1389e2e5e3ba22eb68fcc20617f29b145a8cf06b4b39574c37cf2ceb93845527",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/ServicesPage.qml": {
+    "sha256": "7aaebab995d33c7360830d008415c3e7d849fdb9f0727af6d078e9c1a4ab15e3",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/WallpaperAndStyle.qml": {
+    "sha256": "220f750dc78ac9f61194a196abf21dd8fdfb04c99908cfbf0214a3e763c6102c",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/audio/AppVolumes.qml": {
+    "sha256": "eeb3ad2ad6c89083a2546425a339ba95c2b33edba94e5cd22fde867cff3b3283",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/bluetooth/BluetoothPairing.qml": {
+    "sha256": "46dec3013517acef2205ae61dd474f0b6b56aa42a04c75248bd093aa20065e2d",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/bluetooth/BtDeviceInfo.qml": {
+    "sha256": "5ecea76944c025880b0e3727b75ed8ef17cebd82b66c13b6598ba4730e74c726",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/panels/DashboardPanel.qml": {
+    "sha256": "ae98d79a78b2bf5bfe9fd35104b0ce704927e2efa5bd2d2e64263b368f17441a",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/panels/LauncherPanel.qml": {
+    "sha256": "513f303ae2006b80324cbbcd0e3b8155116839d9e245de8349e9b34d74e189ef",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/panels/SidebarPanel.qml": {
+    "sha256": "61c0d2641c83931dad6498145f9685bfdc23279cb360460147a2aceb8008416a",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/panels/TaskbarPanel.qml": {
+    "sha256": "b45a049b597de5d49f119a1e12a88e24f5e9896258b1ca823d4f272d8421852a",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/panels/taskbar/BarActiveWindow.qml": {
+    "sha256": "c867c88f64a5ecd9565f85ea1612c5ced0c29cd41c7828476ebc13ed2fe35283",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/panels/taskbar/BarClock.qml": {
+    "sha256": "5187ec767f070f2957d57f1724558ac879c320cd81fe338235e6f417a9acde11",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/panels/taskbar/BarStatusIcons.qml": {
+    "sha256": "cac92279c0e4b35625b9bd5ce1f7dbae13b1327b6ea19a07ea4b5c893a6fb427",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/panels/taskbar/BarTray.qml": {
+    "sha256": "d5b7a8009831cdecc0efec1c98c7c739874f3b4c29cba1c34ef2f1325a36b225",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/panels/taskbar/BarWorkspaces.qml": {
+    "sha256": "c3f15e8bb326653baa07c7ac0850743252e5df7e895c0ba134704546b5489ba9",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/wallandstyle/ColourSelect.qml": {
+    "sha256": "b22b768a646f8d53bcea725f23c06a09def6e8c01724967ba58ff0cf0af11c10",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/wallandstyle/WallpaperCategory.qml": {
+    "sha256": "e49c2f7a21519ede49f878cad9819fb4b011f7c8c93f117eb0835733555de0b6",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/nexus/pages/wallandstyle/WallpaperSelect.qml": {
+    "sha256": "a8a69bc5a0b24bb60d6499cbf34d2bb8773199fecf41840f0fd038bd1a8f3b85",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/notifications/Content.qml": {
+    "sha256": "9811780141657be602e8ca7260fd994b4e34c17b912737cc6c6eab21c4f3fc8c",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/notifications/Notification.qml": {
+    "sha256": "bd4893383c697e583b95d7c413b0fc613cc107d820771145f75b9a2d12c85c1c",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/notifications/Wrapper.qml": {
+    "sha256": "b539154937e4d6efb7e92452fadc6a5419e7449c83197d25a905fba01f450f0b",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/osd/Content.qml": {
+    "sha256": "26cdf338446852293d51e8f9008e64035dbc35613edf502ca33c5ca2260848bd",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/osd/Wrapper.qml": {
+    "sha256": "c24dfd81e8688618894c18cfc9933d4810503b7e741ccd11c02e6cd702ccd9a8",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/session/Content.qml": {
+    "sha256": "09fd933925681d9964fcce6ebd9ca80bd17703d07f7b0822316d413d49ef9d14",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/session/LiquidFillButton.qml": {
+    "sha256": "8b179c9c3b4cf092f206842e6a274892822cfdfa439fdac8953126e8a4912024",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/session/Wrapper.qml": {
+    "sha256": "218b5f152fd03a85744b8761e937b67cb3025476a54e5357c25ca98e6d28d6e2",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/sidebar/Content.qml": {
+    "sha256": "35971eca58e4affe46c5414c4862657465eb81b576ce2d53eab9f2f7b2d80748",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/sidebar/Notif.qml": {
+    "sha256": "d99e563838db97acbe08b58bdfee7a089dcf85f37450b6cf29b4c9acff155345",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/sidebar/NotifActionList.qml": {
+    "sha256": "e7a555fef29509ba375e70afed7da8d97b1e3cba17011acec4dd84f6eec0406b",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/sidebar/NotifDock.qml": {
+    "sha256": "948109ed29d63790f2f8d0c2fb6d2ac22717f0d4a63dd24c30fc875934421b13",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/sidebar/NotifDockList.qml": {
+    "sha256": "23c71a3341791a4f5a968351424eb5204a96738a3c8632fd49ea1799a4ce51f2",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/sidebar/NotifGroup.qml": {
+    "sha256": "933f092d87c4cf21e0d67302f23204ef367345639457be094860acfb1e5c0c24",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/sidebar/NotifGroupList.qml": {
+    "sha256": "75f0676bbd6f7c2e2a70eaa440d37d5b37fe32d202883c60f6308f82664bad26",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/sidebar/Props.qml": {
+    "sha256": "2689cf71454c14625afd7270f6e4aa36f150c1bafe8937a957b072881d487b14",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/sidebar/Wrapper.qml": {
+    "sha256": "ea124caf4dd2a9bf7d81d380f6205eaeb4c4d44e2a278dd42e77cfd778bab133",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/utilities/Background.qml": {
+    "sha256": "0b5e6e86dd1ee046be2c0ce0a5af6fcd11f1d3dc963cfc4b5a514ff6b3b12df9",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/utilities/Content.qml": {
+    "sha256": "15a599f2545f97d77ab456f9c851b926474a21d81174a738d599dca3a93a36cb",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/utilities/RecordingDeleteModal.qml": {
+    "sha256": "70d9efd995b470dbc55a8c36f6dff25dbd1a8cea59b081d62ad57c64e348a1be",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/utilities/Wrapper.qml": {
+    "sha256": "d79901ad165aba6903e56f89b94fcdb8666e3232031f46282ef78487e712fdba",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/utilities/cards/IdleInhibit.qml": {
+    "sha256": "90a02f4188249f190c4444f5459407f64e0cc8897830d509fc3d2b19d96aa1d6",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/utilities/cards/Record.qml": {
+    "sha256": "56b0339a1292a9024021e701f765f43766eadc152a39e68dba1e565e7dbc01aa",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/utilities/cards/RecordingList.qml": {
+    "sha256": "2343326bd66a136d58f19735929e6c883bc5e8f9d0e677ba7995bfe4db10f749",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/utilities/cards/Toggles.qml": {
+    "sha256": "cb10101a95b55abac385ad45653522d88d99121404e113ad5568079d87410732",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/utilities/toasts/ToastItem.qml": {
+    "sha256": "9ceeb17d1a8a5557942ea46ba700f37fc5bacb8550390918c9d34b44bdbaca65",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/utilities/toasts/Toasts.qml": {
+    "sha256": "03c0657bdfa2ceb910a1f4edfdfad5b97fad52069dcb7760110a1a24eadd9767",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/windowinfo/Buttons.qml": {
+    "sha256": "a4af6aeb5fcc675e3c46228784dae42e53bbf6ea868247a4de2f1fc8d62d619e",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/windowinfo/Details.qml": {
+    "sha256": "8bbca667cf65b272cab226b73185daedc0a482431d9be1628cfc1eca5caafa67",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/windowinfo/Preview.qml": {
+    "sha256": "bb8111d433ecf44f98535a463608c6e09a8a9037a921fe6f0a8a91592d24b2f3",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/modules/windowinfo/WindowInfo.qml": {
+    "sha256": "ad60c980357833e07bcf686071a208e707e25e040680c02420fa8f3af5693f82",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/ActivityData.qml": {
+    "sha256": "a6e90a5fa656f1b9884a2a94e3b69c7b0b1925c6e7b13cf93cd733c125e0aed3",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/Audio.qml": {
+    "sha256": "1bb1daa9fe7d1a3bb405d28927847adc874ed3e7625e582d72a0367904b8cbd8",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/Brightness.qml": {
+    "sha256": "55379d529ce80cd00bb7722632a7d60522e57c390a934fe06a03215845e60e1e",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/Colours.qml": {
+    "sha256": "dbd57b4392f53ff3192563cab0801a759ad5cfce9a26cb7ba0a038fe39ff3c30",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/GameMode.qml": {
+    "sha256": "604d02987e512d1f32c3ca79e8694a061202d4684124ef1de2e4801e22f16d2e",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/Hypr.qml": {
+    "sha256": "6d840f937df17063d61e44d9370f5404337548b854902ea7edfd30c73dd3c7f2",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/IdleInhibitor.qml": {
+    "sha256": "3a6f125d4f7fdbcd1fad4a86ccc4e2a64eb53fb46d03f8be654cf21b535d6e1f",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/Network.qml": {
+    "sha256": "0e49b791711aab264b409c5d584b3e46ecfe8fd5f9d52ee2df0ac4facc96a74b",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/NetworkUsage.qml": {
+    "sha256": "4a4a93241b10473123db229fe776af7a7345b21dca497d5f8e86f42f66c22375",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/Nmcli.qml": {
+    "sha256": "2767afb815eafdf0b57d26ce7c389c7b147fcbecd6da5e9a65c0f787f51d68f5",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/NotifData.qml": {
+    "sha256": "988bb07969aa0582b5b8ba3d813707ffc927b428ba1bdc122a3b97e6c6a250b4",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/Notifs.qml": {
+    "sha256": "b509e3d06270fa229260ea95971ccf8f5163672cff38e224628a47168a5c7cee",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/Players.qml": {
+    "sha256": "14576774c7bdd89ccfeccb5280723bb1bbc8cd64d71f3385566ff2f45753b44d",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/Recorder.qml": {
+    "sha256": "5dfe7c4114bffae36e78a032d3557b1f7e6e9a318d19a53b89d26a195666c97c",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/Screens.qml": {
+    "sha256": "a67f9402dc91deec37860ae3a6ff8f919404fa7af19bbbe7c541f74a41f49d30",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/Time.qml": {
+    "sha256": "9604efd7166e73c2c9b6672e43c433f0d39cd7ed4531731b741751090739235e",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/VPN.qml": {
+    "sha256": "c50f9f51ad589b09f8f6821ad11eb9316ae6a360e67ede1e84302e5a449ade11",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/Visibilities.qml": {
+    "sha256": "792de5b8facaa188bd860f80c947d646d388b2ad48f918acf6661f480ace3048",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/Wallpapers.qml": {
+    "sha256": "4ca7c20c2b6e7b7c38e19781835b7d31aed0e76d3b9be1bf7d4411045879b397",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/services/Weather.qml": {
+    "sha256": "e5970dd50ee17e71856ad052bb0afcd10f01c48f9d8ad4a81a01d32dfa4ad474",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/shell.qml": {
+    "sha256": "058c1310177e95ad019bd10b95cf86be1c07ce756b806f9ea6617b47f56eb9b0",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/utils/Icons.qml": {
+    "sha256": "0deff2fc50b2e8b3d770428b78a887bd5866932906239bbec0ae05eeac25e2b9",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/utils/Images.qml": {
+    "sha256": "02b6f2e8bed87d801cbe1ebc53a3cfb2d8a5d914132fbe183955a55304ee2861",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/utils/NetworkConnection.qml": {
+    "sha256": "a582528bf3c456151e74c672ce11c18bf12775231fd07810d65f645d4882ff63",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/utils/Paths.qml": {
+    "sha256": "8717c6e48cf9ffd7c3dc8233e687f83652aa59ee59b031d289bc58e4885b7844",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/utils/Searcher.qml": {
+    "sha256": "3b242d8ef1e9df4040a676b1066ebc293f7e8f64523e1a94afe2b38c63c83172",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/utils/Strings.qml": {
+    "sha256": "a5be862e904ead43af9a2984927e2c8d632b1fdd952f9643e9710ec2d934a788",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/utils/SysInfo.qml": {
+    "sha256": "16fb7d0e01a050ab5d69ff1eaaa6f10fa602119e99bebea0e3af7d7b39d699f6",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/utils/scripts/fuzzysort.js": {
+    "sha256": "19fdf028c3135674e346aedaa26b44b054437dc93b7d65a78fed14ec929184ba",
+    "mode": 420
+  },
+  ".config/quickshell/caelestia/utils/scripts/fzf.js": {
+    "sha256": "ce06080572d93af0465a74d114ab3ca034b7e51ce7cfe5b4769ca9e6fd084e6d",
+    "mode": 420
+  },
+  ".config/rofi/config.rasi": {
+    "sha256": "8420ff57d9ee66632d2303060fa3e01ef477588e261ff24bc993252ac0f8820f",
+    "mode": 420
+  },
+  ".config/rofi/power-profiles.rasi": {
+    "sha256": "2e5f1c96aa10ab3df3342ecf5c57c51d9b5cb07d5e97b051ce6433ff1a4fe814",
+    "mode": 420
+  },
+  ".config/rofi/powermenu.rasi": {
+    "sha256": "ded12dd474e871afb16dd417e2fc8a5459a22ac4934da07007741a0fc505c9fb",
+    "mode": 420
+  },
+  ".config/rofi/rofidmenu.rasi": {
+    "sha256": "8250a074e8aae68741b71cfafcbcd4838286d23130eec23c502eafc0a4e5aeaa",
+    "mode": 420
+  },
+  ".config/rofi/rofikeyhint.rasi": {
+    "sha256": "5f96ec1cf6848e40dc184a1385a3b81c935266d7217ad0f14e25ffed669b9bab",
+    "mode": 420
+  },
+  ".config/spicetify/Themes/caelestia/color.ini": {
+    "sha256": "eec4c8340b296681198b5f467db0b29de1e60b6362064f7978ecde15996930bf",
+    "mode": 384
+  },
+  ".config/starship.toml": {
+    "sha256": "2ef1831018ab634e76e728a08b579a2dfe5dec8216005ea904b27e6a3c568180",
+    "mode": 420
+  },
+  ".config/systemd/user/codex-notify-bridge.service": {
+    "sha256": "3ea27f33f1a71c02de60a3ccdd6954247e6d7684fb5c09584b6ec57c13b7d581",
+    "mode": 420
+  },
+  ".config/systemd/user/devrelay-update.service": {
+    "sha256": "c5ffed1e65a21889d1c585d9db1ae908ac2db15cce410fc6aff4783d1653758f",
+    "mode": 420
+  },
+  ".config/systemd/user/devrelay-update.timer": {
+    "sha256": "7092480a8a16a1e8b86ced433846879d3c15c6a2432af513ccec4b1c6f1330e9",
+    "mode": 420
+  },
+  ".config/systemd/user/nala.service.d/gradient.conf": {
+    "sha256": "23c8a50527736ce535b0d95a67cd3be3f986f1688fd722d381ffb75ee147b413",
+    "mode": 420
+  },
+  ".config/systemd/user/notif-sound.service": {
+    "sha256": "0cb7a3436752b217e9b48e957a3729a0a43a7cbbdf141fcb8082ddebc616ba2c",
+    "mode": 420
+  },
+  ".config/systemd/user/phone-lab-monitor.service": {
+    "sha256": "19256cb54455deaad97cd8c603d7ccdbae7f46f4e7f03d4f2ddc547652d219c9",
+    "mode": 420
+  },
+  ".config/systemd/user/phone-lab-monitor.timer": {
+    "sha256": "2e2b1b14160bf6416da00aeb217c4bb0b1fce95168c74339871b9d97681edf1a",
+    "mode": 420
+  },
+  ".config/systemd/user/phone-vault-backup.service": {
+    "sha256": "12d3964940fb209bd63abc1ee4dca23f6aef9069e85ecafb438fdcc7928eebc8",
+    "mode": 420
+  },
+  ".config/systemd/user/phone-vault-backup.timer": {
+    "sha256": "2e4408ff0cf7578886762c3886323a5d9de9182fadbe57917b74227a31caa61b",
+    "mode": 420
+  },
+  ".config/systemd/user/timers.target.wants/devrelay-update.timer": {
+    "sha256": "7092480a8a16a1e8b86ced433846879d3c15c6a2432af513ccec4b1c6f1330e9",
+    "mode": 420
+  },
+  ".config/systemd/user/timers.target.wants/phone-lab-monitor.timer": {
+    "sha256": "2e2b1b14160bf6416da00aeb217c4bb0b1fce95168c74339871b9d97681edf1a",
+    "mode": 420
+  },
+  ".config/systemd/user/timers.target.wants/phone-vault-backup.timer": {
+    "sha256": "2e4408ff0cf7578886762c3886323a5d9de9182fadbe57917b74227a31caa61b",
+    "mode": 420
+  },
+  ".config/user-dirs.dirs": {
+    "sha256": "f40be4b6772dc3b7ec699a0cc156bbb505ccc6965ae0b3254613e1d0e8bfb07c",
+    "mode": 384
+  },
+  ".config/uwsm/env": {
+    "sha256": "b89567b983c1921b4d20d425a4f18235b4db613d0821281815c4417797345d9f",
+    "mode": 420
+  },
+  ".config/uwsm/env-hyprland": {
+    "sha256": "829b5cabc80844a4aef445490e51806c4928a281fb56da34ff05cc76ddcc1525",
+    "mode": 420
+  },
+  ".config/xfce4/xfconf/xfce-perchannel-xml/thunar.xml": {
+    "sha256": "276104b4c42ca3ef372f5ae54912018c0376e8bf8d2ab2d6395a8132b5150032",
+    "mode": 420
+  },
+  ".config/xfce4/xfconf/xfce-perchannel-xml/xfce4-desktop.xml": {
+    "sha256": "dfa090d1873a763530f1491cd2f15c2efbe56559a9ef760197d79d898c4a9be7",
+    "mode": 420
+  },
+  ".config/xfce4/xfconf/xfce-perchannel-xml/xfce4-terminal.xml": {
+    "sha256": "8cff4c431f19275ca314211a6b4b658bed7eaca7ab243703718b3ee60330b495",
+    "mode": 420
+  },
+  ".config/xsettingsd/xsettingsd.conf": {
+    "sha256": "9e23787a8e216249c0d4450da9bdb79e0356b9b96c9d6db87047cf7978600b6c",
+    "mode": 493
+  },
+  ".config/yazi/theme.toml": {
+    "sha256": "9e15d1d72de7aee04cadfe98ff6bcf198b3efca178c39a35ebb27221a3234065",
+    "mode": 384
+  },
+  ".config/zed/settings.json": {
+    "sha256": "6493c7f9a8105048ac73374897d3b9c012ad2a03d2d5bbd63d023b6fba53486e",
+    "mode": 420
+  },
+  ".config/zed/themes/caelestia.json": {
+    "sha256": "2f6bcb8b682c3ca3d4f2c6d151e11e5d3c577ae82cd8990aee39bb6a536756f0",
+    "mode": 384
+  },
+  ".gitconfig": {
+    "sha256": "158ca848e835f0f776dc800375f3689cf50d08ae5c258c6879f622af51a5e6cb",
+    "mode": 384
+  },
+  ".gtkrc-2.0": {
+    "sha256": "f65ab1f33d3eb0c58d744295f33e4c7be30066407118ca3d6d46d0eadaaf2654",
+    "mode": 493
+  },
+  ".icons/default/index.theme": {
+    "sha256": "2054943fa2fff1e4c430f2fb4bb37e64c18335199e2a7979392a859c0219eb3a",
+    "mode": 493
+  },
+  ".local/bin/beatrice-client": {
+    "sha256": "d7e884e55c001d45a8df5f76c87e2cc998f8055e6029028e4f771f537defb444",
+    "mode": 493
+  },
+  ".local/bin/caelestia-clipboard-copy": {
+    "sha256": "7985c1d4ea4573b661c281ea1e89333ad0701b8d55bf9de322af79250ff58c46",
+    "mode": 493
+  },
+  ".local/bin/caelestia-clipboard-delete": {
+    "sha256": "71603601364f31b25faf47e6431ee107bd75d4a1a07127b6f15017c442d57d64",
+    "mode": 493
+  },
+  ".local/bin/caelestia-clipboard-json": {
+    "sha256": "d94d3ddf275c6328f489514b26fa64e777316416b0cede7262608389a9d7b5c1",
+    "mode": 493
+  },
+  ".local/bin/caelestia-emoji-copy": {
+    "sha256": "86b9bf5461935f5916bb7fce01f34b09e784cfb87578874207996bb1588dd24b",
+    "mode": 493
+  },
+  ".local/bin/caelestia-emoji-json": {
+    "sha256": "cab94fed8b62b149ded4a4a3cab648945985db0c266fe92f0b6e9ffe8f7cec4f",
+    "mode": 493
+  },
+  ".local/bin/caelestia-keybinds-json": {
+    "sha256": "7eab4f204b0fd89f8fc886869515c93aa398acd7b4390d459cd79b3291ff4f0c",
+    "mode": 493
+  },
+  ".local/bin/cmatrix": {
+    "sha256": "7e4481cd0b9bc9d65216a8368f577979f65bef0963e5df26c3bdf260e6eaf485",
+    "mode": 493
+  },
+  ".local/bin/codex-notify-bridge.sh": {
+    "sha256": "f8939350a9d7262a493ca7901b82dfb9d494f5a3f5b762d49b97f8f88ee8bb38",
+    "mode": 493
+  },
+  ".local/bin/controller-mode": {
+    "sha256": "ae15d022b958c54f678a619d8c578d4709ee73c30c7c21eb7e8ea05771d54bba",
+    "mode": 493
+  },
+  ".local/bin/git-filter-repo": {
+    "sha256": "4e236d293b15196cd35795b8f2a0532bb12092cf676f9eef07fef7767f01c742",
+    "mode": 493
+  },
+  ".local/bin/lesgo": {
+    "sha256": "03e19ed6e8e9920ee3fc9c28266a5fd4aa0ad914e1850d79fb1f82d317d47f47",
+    "mode": 493
+  },
+  ".local/bin/liquid": {
+    "sha256": "2b183f0965c85957941de1fa18b209d88fa7a2491acc16235a3c78d6ce8d67a3",
+    "mode": 493
+  },
+  ".local/bin/lutris": {
+    "sha256": "60008addbdd9c0608a7a03d8d6de30f64d860f6a3d0b4c390aa98ea7e190fe13",
+    "mode": 493
+  },
+  ".local/bin/ncdu-view": {
+    "sha256": "a40a969c4393ffa871f9cb046ab942d03f621ac90f294196de588c08442bf123",
+    "mode": 493
+  },
+  ".local/bin/onlyoffice": {
+    "sha256": "e2097eb3d1701d1805346653fd64e61ecabe66dcdf3deb4183e4ad4314493ca8",
+    "mode": 493
+  },
+  ".local/bin/pvm": {
+    "sha256": "0def9903251f131fcf17ffd2808618c120ca976fb43df1a6eb70b2ec25e6e91d",
+    "mode": 493
+  },
+  ".local/bin/py.test": {
+    "sha256": "7add5b30fb0695cf72ad552e87c084e8f3e2a12af36ae0152e7e115c75ef4ba6",
+    "mode": 493
+  },
+  ".local/bin/pygmentize": {
+    "sha256": "9d5ecf3bc6647acf0f77447cfc2c1ede58bd91fd9abd832434529d4e0cfee538",
+    "mode": 493
+  },
+  ".local/bin/pytest": {
+    "sha256": "7add5b30fb0695cf72ad552e87c084e8f3e2a12af36ae0152e7e115c75ef4ba6",
+    "mode": 493
+  },
+  ".local/bin/usb-watch": {
+    "sha256": "887f6facffa1037c201d69c45f796515f68510aec77436c3fbf5bc67677721d2",
+    "mode": 493
+  },
+  ".local/bin/zen": {
+    "sha256": "5802c676aef9f829483ef529bb74298a9c5ea6073bb2fdd1cb04b2528dd3f073",
+    "mode": 493
+  },
+  ".local/bin/zen-bin": {
+    "sha256": "5802c676aef9f829483ef529bb74298a9c5ea6073bb2fdd1cb04b2528dd3f073",
+    "mode": 493
+  },
+  ".local/bin/zen-browser": {
+    "sha256": "5802c676aef9f829483ef529bb74298a9c5ea6073bb2fdd1cb04b2528dd3f073",
+    "mode": 493
+  },
+  ".local/share/applications/One-armed robber.desktop": {
+    "sha256": "46c25beffc0898655c50761cc305d84ff508ef916b0d2ff39d257218496fd32e",
+    "mode": 493
+  },
+  ".local/share/applications/beatrice-client.desktop": {
+    "sha256": "d4b46fc8e2e1ab9427accef7631b78d75e171717cc47a768900cdac67e187123",
+    "mode": 420
+  },
+  ".local/share/applications/beatrice-lesgo.desktop": {
+    "sha256": "9f76bc9dc7e0ac029765a64c7225c04df713b79590679c35772f8284be5c96bc",
+    "mode": 420
+  },
+  ".local/share/applications/codex-desktop.desktop": {
+    "sha256": "7fd55249b2da06bf470bb0b57cb53d0cb826f32d025d0bf7f170310e1a0e2535",
+    "mode": 493
+  },
+  ".local/share/applications/discord.desktop": {
+    "sha256": "ac9f0f4834143858640527354eed59eb2c8ef3f1c7ad376375486ba07c425dc3",
+    "mode": 420
+  },
+  ".local/share/applications/freedownloadmanager.desktop": {
+    "sha256": "a79e02f0c748bd3c6312c752d7c45807597bc3f1d56fae11b608129327217039",
+    "mode": 420
+  },
+  ".local/share/applications/freedownloadmanager_fdm_up.desktop": {
+    "sha256": "4d3488a7273d0f40257f44c814eda4fa517a02dba30e000d401fc5851142d5a7",
+    "mode": 420
+  },
+  ".local/share/applications/freedownloadmanager_magnet_up.desktop": {
+    "sha256": "5aae32c6dc4d00e00e7f15c515cef5cec59fe32282f042a65145bce734d7f34a",
+    "mode": 420
+  },
+  ".local/share/applications/freedownloadmanager_torrent.desktop": {
+    "sha256": "be7cf3552af0f69cc5d9714a580cffc5b9a4b2748fc24e851123d2624bb1837e",
+    "mode": 420
+  },
+  ".local/share/applications/hollow-knight.desktop": {
+    "sha256": "7e32d6ead4abcef04e6ccc9dc391e2310e1470e0fb6aeef54bd9cf0a08e55883",
+    "mode": 493
+  },
+  ".local/share/applications/mimeapps.list": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "mode": 420
+  },
+  ".local/share/applications/nala.desktop": {
+    "sha256": "79cb4d18588993c5b4d2eb65aeca4a0a94d325f67d874a4bfa983da477564015",
+    "mode": 420
+  },
+  ".local/share/applications/ncdu-explorer.desktop": {
+    "sha256": "817de07c044b084632ca5f24478d9ad3c625ebefb5536456853f1e0b1118933a",
+    "mode": 420
+  },
+  ".local/share/applications/net.lutris.Lutris.desktop": {
+    "sha256": "187e98bf06f242fd6d36e3a6bcae093100c4fe88695d083ebfd51e629fd1f8bc",
+    "mode": 420
+  },
+  ".local/share/applications/obsidian.desktop": {
+    "sha256": "04fa8bdacafb370d847519cee3de1b6d2d5d85e59de234bd866f44d417992126",
+    "mode": 493
+  },
+  ".local/share/applications/onlyoffice.desktop": {
+    "sha256": "891fa7c063c07e33ec7c68e490fa2c4876f9d7b385afb42baf4dc8b5f717e646",
+    "mode": 420
+  },
+  ".local/share/applications/opencode.desktop": {
+    "sha256": "34887ffd8dcb063c610024137748c558279cbce1323b6589eae95bf00c1dbffd",
+    "mode": 420
+  },
+  ".local/share/applications/openwhispr-dev-url-handler.desktop": {
+    "sha256": "26ffe742ddb9f94e3baa2732ce196bd4c385adb3aa84ddaae8c23aa114b77704",
+    "mode": 420
+  },
+  ".local/share/applications/openwhispr-url-handler.desktop": {
+    "sha256": "d760d42d4e84183ea92d594debc79b9c1154cd6c70bfe4feadd062768508dbb6",
+    "mode": 420
+  },
+  ".local/share/applications/openwhispr.desktop": {
+    "sha256": "0626e56dfcc4a5bcba79f8ffbbea296d9890d41930ae6333276570175aae1446",
+    "mode": 493
+  },
+  ".local/share/applications/org.telegram.desktop._c898ff95bd08685f9e37429ed2c529f6.desktop": {
+    "sha256": "ba04728b34c3694ce3a0ce238a9cab7764fc4f021d69e8861384df013881f6a9",
+    "mode": 493
+  },
+  ".local/share/applications/org.telegram.desktop._ddf668b5360549b99284cbd5e097a3e6.desktop": {
+    "sha256": "2269b032da1f2f89d760e5390d7eb8d7f25f869b3e03a237506bf66903468db5",
+    "mode": 493
+  },
+  ".local/share/applications/wine-extension-chm.desktop": {
+    "sha256": "14a911d802e7b0193fbfa7ce0e94b1c0bb358520dc03f15ba09e1ab81d660cfc",
+    "mode": 420
+  },
+  ".local/share/applications/wine-extension-crt.desktop": {
+    "sha256": "88ff0bfc6d35fcc8ffc4e59cb89d0086f4dc014bcb7dc0ba353c1598a641b6ac",
+    "mode": 420
+  },
+  ".local/share/applications/wine-extension-hlp.desktop": {
+    "sha256": "c8a2d244d4e34ee358f863cdce818cfc2518502daf2ce7afbc9e0cb6c8adbe9c",
+    "mode": 420
+  },
+  ".local/share/applications/wine-extension-msp.desktop": {
+    "sha256": "6e1927fc8c7a8bceccc2481e8469b41f0cc5ca512627c368f0504c52a15e0d87",
+    "mode": 420
+  },
+  ".local/share/applications/wine-extension-reg.desktop": {
+    "sha256": "c67f736d079f28c2f0a45149291f6d189f8c8d74cd9fd2f192ac78fd230cf66a",
+    "mode": 420
+  },
+  ".local/share/applications/wine-extension-vbs.desktop": {
+    "sha256": "e51d3581ca29d7d53c5f773c6ee2e302231361231e86b6207a4edf1004f68f64",
+    "mode": 420
+  },
+  ".local/share/applications/ytm-rs.desktop": {
+    "sha256": "2bc949d4f14c4cddba1ee1e31a28720bb2b168c1ba6e8c8dbcacd860b2d015e5",
+    "mode": 420
+  },
+  ".local/share/applications/zen.desktop": {
+    "sha256": "8e86ff8b5b205b4ec5b8b240bab89398080d81ff2a46292d3b343732c2bb3a24",
+    "mode": 420
+  },
+  ".local/share/caelestia/.SRCINFO": {
+    "sha256": "1fe2227ef660d6d38dcf048a279087820cd13983411969d091c5971f8454fa86",
+    "mode": 384
+  },
+  ".local/share/caelestia/.github/CONTRIBUTING.md": {
+    "sha256": "b925376baca2ad12406eedf886aeba31a73b4240c3948a18da6ffa823bbe93d0",
+    "mode": 420
+  },
+  ".local/share/caelestia/.github/FUNDING.yml": {
+    "sha256": "26d2055366f537085499cb5f851e806cc69bb439784687491000d41bf6171aa7",
+    "mode": 420
+  },
+  ".local/share/caelestia/.github/ISSUE_TEMPLATE/config.yml": {
+    "sha256": "1f103c6a9dd07cd13a9a6f17ace6b813f47747eb9cb7e00488cb2073caaf91bb",
+    "mode": 420
+  },
+  ".local/share/caelestia/.github/ISSUE_TEMPLATE/feature.yml": {
+    "sha256": "ea331d41ba926094466a5ac08e4e3d6f8b427d5e569ffa3bd85f2bf71661a76d",
+    "mode": 420
+  },
+  ".local/share/caelestia/.github/ISSUE_TEMPLATE/issue.yml": {
+    "sha256": "84a8b7d93cb28157491d0740252a7f0c657cfb3c9c636b0965d0211221da9fb9",
+    "mode": 420
+  },
+  ".local/share/caelestia/.gitignore": {
+    "sha256": "10f45fb4a6c35a007bc43c9601eaf542a278c464025cf247f0db422c4072edda",
+    "mode": 420
+  },
+  ".local/share/caelestia/PKGBUILD": {
+    "sha256": "5a2f9b439034e1f9f7879d08217c3c4ff16747c44bc38441ab4714d75ec94ac1",
+    "mode": 420
+  },
+  ".local/share/caelestia/README.md": {
+    "sha256": "d39a99ace29023fee6d126eb8db283218753062e5ad299477395b970afa70bc4",
+    "mode": 420
+  },
+  ".local/share/caelestia/btop/btop.conf": {
+    "sha256": "8331af0a13668a692bea11f364f9a150b1df85d42f227a82f03dc11322167eaf",
+    "mode": 420
+  },
+  ".local/share/caelestia/btop/themes/caelestia.theme": {
+    "sha256": "08a124735acd837170251cc3142d4b8e97f37744c00479acf7a6ad5a8071a810",
+    "mode": 384
+  },
+  ".local/share/caelestia/fastfetch/ascii.txt": {
+    "sha256": "2c2003dd025feb8726903211976f805f4c9f527b1d49c4cc58639d0059b90ed7",
+    "mode": 420
+  },
+  ".local/share/caelestia/fastfetch/config.jsonc": {
+    "sha256": "2c2da72da203400ce0329ff36ec20012b1cc5c0b341c1eb4dc7b91a4a373b42d",
+    "mode": 420
+  },
+  ".local/share/caelestia/fastfetch/hollow.png": {
+    "sha256": "32e9f7ab05b118ab4d9c3e1206a0d043c0bd3ae8eb280708dd7802b5c89939dc",
+    "mode": 420
+  },
+  ".local/share/caelestia/fastfetch/hollow.txt": {
+    "sha256": "4bbfc7a2d2d71aae6ebc4ef4c6b4810392416a756cac1059b67662232fec316c",
+    "mode": 420
+  },
+  ".local/share/caelestia/firefox/userChrome.css": {
+    "sha256": "0d92fbc9bc6712850e891702934425eaf797671bdb2c026159b06e7283c450ef",
+    "mode": 420
+  },
+  ".local/share/caelestia/fish/config.fish": {
+    "sha256": "f8bebd2b9b73570effb0a02a08e34e1a5cdf2fc2c7a18ff287457a44f675b346",
+    "mode": 420
+  },
+  ".local/share/caelestia/fish/functions/cls.fish": {
+    "sha256": "d3882d7918cbbce988c5cf441ae4d9d63f474807bf580dca834601688f90d2e3",
+    "mode": 420
+  },
+  ".local/share/caelestia/fish/functions/fish_greeting.fish": {
+    "sha256": "f540f5280476d0e2795952281f8e668c15bddc593b7a49ca82fa812c8ef84f0d",
+    "mode": 420
+  },
+  ".local/share/caelestia/foot/foot.ini": {
+    "sha256": "735605e0716c3c23c5e4154830d9d8124fb47cdca8d84f73e69821cf2b7fb733",
+    "mode": 420
+  },
+  ".local/share/caelestia/foot/liquid.ini": {
+    "sha256": "605ec29527d29f84fd53d8df517effac63c7a03488847c0bfac9c264b41dc957",
+    "mode": 420
+  },
+  ".local/share/caelestia/hypr/hyprland.conf": {
+    "sha256": "b911155c5f220a7d81470066494e33043646ef60bba7328f957ff2bac709b7fd",
+    "mode": 420
+  },
+  ".local/share/caelestia/hypr/hyprland.lua.disabled": {
+    "sha256": "1eba0583d524a6647fc0f8bac5a427e261443062d6aea12e6506371205fe1763",
+    "mode": 420
+  },
+  ".local/share/caelestia/hypr/hyprland/animations.conf": {
+    "sha256": "089c9dfbd0e5a64e58732b9229cb20dcae69d59d966ec7daf3109dbb88dfa535",
+    "mode": 420
+  },
+  ".local/share/caelestia/hypr/hyprland/decoration.conf": {
+    "sha256": "6136930755cda3751bd8ac9d9bd7c1586e32ed86777a47442ff3517abdaaeacb",
+    "mode": 420
+  },
+  ".local/share/caelestia/hypr/hyprland/env.conf": {
+    "sha256": "8389954e442b446e10e79562917a99fb8576484af4bc12550c45c9ac32b7aab3",
+    "mode": 420
+  },
+  ".local/share/caelestia/hypr/hyprland/execs.conf": {
+    "sha256": "899391d72d44e06bdf50d758505692e665f2c6b0360bdd7d3fceeae6a8d71263",
+    "mode": 420
+  },
+  ".local/share/caelestia/hypr/hyprland/general.conf": {
+    "sha256": "aae47027ddd1397e30eace8767752ca99ac354a0ca4b9464eada482abf001d27",
+    "mode": 420
+  },
+  ".local/share/caelestia/hypr/hyprland/gestures.conf": {
+    "sha256": "6312bcf9c52b08e9aab39117386160b4b547a09ffd18238ce18af6db185f1d50",
+    "mode": 420
+  },
+  ".local/share/caelestia/hypr/hyprland/group.conf": {
+    "sha256": "725eac9e4a8dcc130c1e02b6327f9655d6cb02daf62a6f0ef619e736f8550e29",
+    "mode": 420
+  },
+  ".local/share/caelestia/hypr/hyprland/input.conf": {
+    "sha256": "0fe8301dd2c8fb6fe15505f792de4445a098c91cfaec6f386d83bff05480ee63",
+    "mode": 420
+  },
+  ".local/share/caelestia/hypr/hyprland/keybinds.conf": {
+    "sha256": "eff171f58a589f44ad07c977b2d7d648459992be60b6aab784178356e2dd9b62",
+    "mode": 420
+  },
+  ".local/share/caelestia/hypr/hyprland/misc.conf": {
+    "sha256": "ff50250edf14113af8d703bd680f92575f0fcaa3c86e616ec5390e8beb3e8d22",
+    "mode": 420
+  },
+  ".local/share/caelestia/hypr/hyprland/rules.conf": {
+    "sha256": "5e91a4d60a55a6b283fb89c9e998d5f4c28d64565cfcb1c3516131d06fd432c6",
+    "mode": 420
+  },
+  ".local/share/caelestia/hypr/hyprland/scrolling.conf": {
+    "sha256": "4310962f0edde79b0d5658eb95c6868d965c420d1e09badc5b6b445f32d561f3",
+    "mode": 420
+  },
+  ".local/share/caelestia/hypr/openwhispr-binds.conf": {
+    "sha256": "2b75fbe671b0734548f4061c170319a8e9fad9a60c713d149d7cbe1b3d009e59",
+    "mode": 420
+  },
+  ".local/share/caelestia/hypr/scheme/current.conf": {
+    "sha256": "620c5e9a37ed02ba2b31d13a98514ceb2f7262edfcf69768ca4ad255bc8b8e50",
+    "mode": 384
+  },
+  ".local/share/caelestia/hypr/scheme/default.conf": {
+    "sha256": "474cc4cbc37c218853c93da8368b931ab97ec9d2edb146af745d3636b06ee625",
+    "mode": 420
+  },
+  ".local/share/caelestia/hypr/scripts/bt-agent.py": {
+    "sha256": "3b4d693f331aec8d63bc45bd38fc1d1b8c518dcbc8c8d383b5e8f05f23c0ce41",
+    "mode": 493
+  },
+  ".local/share/caelestia/hypr/scripts/configs.fish": {
+    "sha256": "d697e48d7e2c23c874285ec234f923d9ed98a1cd3e5ad0b893997d9663ac1a90",
+    "mode": 493
+  },
+  ".local/share/caelestia/hypr/scripts/wsaction.fish": {
+    "sha256": "aeaa3575ba0745f7a1fcc2721e9592cdfedb0769d55cec4610b28e072747556b",
+    "mode": 493
+  },
+  ".local/share/caelestia/hypr/scripts/wsswap.fish": {
+    "sha256": "2594c51464f15ec02654c145d6c5394860a848559b5b18c05d73a8a265a8391f",
+    "mode": 493
+  },
+  ".local/share/caelestia/hypr/shaders/liquid-screen.phase": {
+    "sha256": "1f3e6ee038b0018cd1332b52b51f8225cb09edb058911a973ad72dee755924da",
+    "mode": 420
+  },
+  ".local/share/caelestia/hypr/variables.conf": {
+    "sha256": "5b95d049d0a929de389ca9325201846548d5e18ddb50c09796b20bea6d4ec692",
+    "mode": 420
+  },
+  ".local/share/caelestia/install.fish": {
+    "sha256": "e32d66036d71dd1c4015d0f3cbc8e70a90b421cdf75bed6d282c7bbd1e26a420",
+    "mode": 493
+  },
+  ".local/share/caelestia/micro/settings.json": {
+    "sha256": "8dfdb9313b5df2c0672061ff52076ee1b6698e78f2a604a8e59a31446febdb17",
+    "mode": 420
+  },
+  ".local/share/caelestia/spicetify/Themes/caelestia/user.css": {
+    "sha256": "a9f233e9a3d07fe5be90c8675957baeeaec99103ccfe44cdc3578b1f65ddc49a",
+    "mode": 420
+  },
+  ".local/share/caelestia/starship.toml": {
+    "sha256": "2ef1831018ab634e76e728a08b579a2dfe5dec8216005ea904b27e6a3c568180",
+    "mode": 420
+  },
+  ".local/share/caelestia/thunar/thunar-volman.xml": {
+    "sha256": "928d6b694b97fbb5a993dfe44d83351301271e0f19eb17f41b599d8f5e419b6e",
+    "mode": 420
+  },
+  ".local/share/caelestia/thunar/uca.xml": {
+    "sha256": "b6406f32ee349e8c85494faa80ad5f94487327cfc03746ca15e0c7356142f358",
+    "mode": 420
+  },
+  ".local/share/caelestia/uwsm/env": {
+    "sha256": "b89567b983c1921b4d20d425a4f18235b4db613d0821281815c4417797345d9f",
+    "mode": 420
+  },
+  ".local/share/caelestia/uwsm/env-hyprland": {
+    "sha256": "829b5cabc80844a4aef445490e51806c4928a281fb56da34ff05cc76ddcc1525",
+    "mode": 420
+  },
+  ".local/share/caelestia/vscode/caelestia-vscode-integration/.gitignore": {
+    "sha256": "9741a6ddd8abb4d22efa14eb0a2749596417ceb0b47a875b74454ab7a15dc5b9",
+    "mode": 420
+  },
+  ".local/share/caelestia/vscode/caelestia-vscode-integration/.vscode/launch.json": {
+    "sha256": "7f0de566c12395a5a1d9f27667fd44e99bcbc224ad4596cadd31fa2d7749d1f3",
+    "mode": 420
+  },
+  ".local/share/caelestia/vscode/caelestia-vscode-integration/.vscodeignore": {
+    "sha256": "0c0665eb81f26908c0806b53344552fd5e0d38e9a30682faf51d5f74d93cd0ce",
+    "mode": 420
+  },
+  ".local/share/caelestia/vscode/caelestia-vscode-integration/caelestia-vscode-integration-1.2.0.vsix": {
+    "sha256": "88ed74a0e6c5ac261dbbc66ae8a1721b9d307d19a18948c68ddb85d471a979fb",
+    "mode": 420
+  },
+  ".local/share/caelestia/vscode/caelestia-vscode-integration/package-lock.json": {
+    "sha256": "93b83bc709f712edfd12af4f30a54e6ae3933740ddd2213c31f0412ccc709ec2",
+    "mode": 420
+  },
+  ".local/share/caelestia/vscode/caelestia-vscode-integration/package.json": {
+    "sha256": "caa27575b03b00d222f71d5819720cdb955b8ea8642d15322f5548a6c979839e",
+    "mode": 420
+  },
+  ".local/share/caelestia/vscode/caelestia-vscode-integration/src/extension.ts": {
+    "sha256": "472d8f6d39e79f523b81a281ec21b025745388822a52251655c5619f6b7b214a",
+    "mode": 420
+  },
+  ".local/share/caelestia/vscode/caelestia-vscode-integration/src/theme.ts": {
+    "sha256": "9b8905cb58a67b9c5552a2536a6da7369c421cf5b836e239a43c81f064c3ea5c",
+    "mode": 420
+  },
+  ".local/share/caelestia/vscode/caelestia-vscode-integration/themes/caelestia.json": {
+    "sha256": "e302cf347bb8783606c186d8197e0dadf4a096eb0cb7aa6fc1b22115048bba8a",
+    "mode": 420
+  },
+  ".local/share/caelestia/vscode/caelestia-vscode-integration/tsconfig.json": {
+    "sha256": "be20d422b97d88187d187eb8367a7860c45c5dcfddade96a9f2e4381474517fc",
+    "mode": 420
+  },
+  ".local/share/caelestia/vscode/flags.conf": {
+    "sha256": "6d1557e4c9edfc73a61dc210dcfbc4402acfae7eadd00b14479af343e2c04a15",
+    "mode": 420
+  },
+  ".local/share/caelestia/vscode/keybindings.json": {
+    "sha256": "56ef2fc9f936e3a133829a9c268ef13dacdb9cf41e0af822cafeb8b315d8e9b5",
+    "mode": 420
+  },
+  ".local/share/caelestia/vscode/settings.json": {
+    "sha256": "ae2926b5bfc827c0a9bd5dcc2a6e46bda3e1b4c6efee39dd3417b0af23629577",
+    "mode": 420
+  },
+  ".local/share/caelestia/zed/keymap.json": {
+    "sha256": "0b04112533cc191c2a1f626d172c014d05d6a55a2af961f27588d5ccf54f45fd",
+    "mode": 420
+  },
+  ".local/share/caelestia/zed/settings.json": {
+    "sha256": "b38385df06e138b51de3954e7798bc829d810b7e415d85a261f52a6215c63c54",
+    "mode": 420
+  },
+  ".local/share/caelestia/zen/.gitignore": {
+    "sha256": "e0b7e0b5a0d2a3af3a471fa1706e0abc69d07045fec310c59ce122e36913e90c",
+    "mode": 420
+  },
+  ".local/share/caelestia/zen/caelestia-firefox-integration/manifest.json": {
+    "sha256": "cf9b9e9e3ffab2433ee866ec92164d969ef1b9f964ae90aecd7db79d2488ea58",
+    "mode": 420
+  },
+  ".local/share/caelestia/zen/caelestia-firefox-integration/package-lock.json": {
+    "sha256": "171118b1b21b6bb9051971cbeb166ff5613fe8504132d419fdc39c1832f25be5",
+    "mode": 420
+  },
+  ".local/share/caelestia/zen/caelestia-firefox-integration/package.json": {
+    "sha256": "e6dea5a72fb2d28cee852f266e0288633e9df597882d98e815e57096094f6811",
+    "mode": 420
+  },
+  ".local/share/caelestia/zen/caelestia-firefox-integration/src/extension.ts": {
+    "sha256": "15bbc1e2021a11124de074d55c1d65c427edaf0192e347a3b74e81b1ffef8d6a",
+    "mode": 420
+  },
+  ".local/share/caelestia/zen/caelestia-firefox-integration/tsconfig.json": {
+    "sha256": "9e3550113e45a51883cf45c7ecb41e500a451164ba32b88aff41f82c7a8e5683",
+    "mode": 420
+  },
+  ".local/share/caelestia/zen/native_app/app.fish": {
+    "sha256": "88d62013f78ba44086af00e6fa31db1b4418268b9f257ce6d29abb8b63d01fe0",
+    "mode": 493
+  },
+  ".local/share/caelestia/zen/native_app/manifest.json": {
+    "sha256": "cdc6e93c6660f0ce24519ad832d84738ee453ee7a55f0b2c9acccfcf5caed9a2",
+    "mode": 420
+  },
+  ".local/share/caelestia/zen/userChrome.css": {
+    "sha256": "3553d38e0fffb31a8e795e051544c83bc20943ffedf63ab04cf4c547bc42be11",
+    "mode": 420
+  },
+  ".profile": {
+    "sha256": "7cc4e855da75dfef1948eff9502ab95e2856e2afd0eabbe993c0afaae6adc911",
+    "mode": 420
+  },
+  ".zshrc": {
+    "sha256": "841878082024064eed0fd5598c65be55c8ec9cd53fd1f415981d3939a4a0de5e",
+    "mode": 420
+  },
+  "Nala/.clang-format": {
+    "sha256": "ea07339ed95c4be619ae4ca5993b5ea28c47beb9874c317b834bc88f61a48400",
+    "mode": 420
+  },
+  "Nala/.gitignore": {
+    "sha256": "125bbdbebd7d533d05b309eea78bf5089bdb3e45164d393a4c7a5c04701820dd",
+    "mode": 420
+  },
+  "Nala/CMakeLists.txt": {
+    "sha256": "b04fcf5c5b967e74a260e8900a85111a50b9fc64f7e39287cadbd9201874e6b6",
+    "mode": 420
+  },
+  "Nala/LICENSE": {
+    "sha256": "b930002fe39396c1324c18560a26debc4e9e578dec0f6b229d8d945bef71d93a",
+    "mode": 420
+  },
+  "Nala/PKGBUILD": {
+    "sha256": "794242ac154e98832a0db2fcc53aaf52f23078a36b73d688e38c283c92b9e1cf",
+    "mode": 420
+  },
+  "Nala/README.md": {
+    "sha256": "fdd9fb08c7276418d9449aafc265029ebbab0eede6cfd21aa818a6a3232b274d",
+    "mode": 420
+  },
+  "Nala/assets/nala.svg": {
+    "sha256": "461e2553ca6640e0427e0ec2b6137319a763f05de593912c3d74ae47e8df421c",
+    "mode": 420
+  },
+  "Nala/docs/animation.md": {
+    "sha256": "fb902b0dc78083c1b87d39b571af02480ee9b50f7c9c097b309daa1dfe306477",
+    "mode": 420
+  },
+  "Nala/packaging/nala.desktop": {
+    "sha256": "df98f34fc9fee3e7efc57cd4beff0f2ebb08450ea9f94062ad23f378d567234f",
+    "mode": 420
+  },
+  "Nala/packaging/nala.service": {
+    "sha256": "a8216d18becde6e9d162ce9083796db0b172b4d1019ed754a6dcafd1b3b39303",
+    "mode": 420
+  },
+  "Nala/qml/Mascot.qml": {
+    "sha256": "75018447b19cbcc4935705c9ae8703a4680b6132532e329c5101ffee75697565",
+    "mode": 420
+  },
+  "Nala/qml/Settings.qml": {
+    "sha256": "73e76319d4308c46f1eac3d86ccb02cdf82e2176a52392a3be5bf3f757a9adb2",
+    "mode": 420
+  },
+  "Nala/scripts/build.sh": {
+    "sha256": "75d82c807f4b70b5db8c7811e1e4d59cfacc701ddf7c6215accfb71b9e91b61b",
+    "mode": 493
+  },
+  "Nala/scripts/check-install.sh": {
+    "sha256": "a8e8d8bbc2ef067201510f42e7c67b23bc23883257e375f47ea098a7ad430479",
+    "mode": 493
+  },
+  "Nala/scripts/film.sh": {
+    "sha256": "9f5349fa09b2a405fcb66b6d00b360343644e5df6d72aa833c8096f9dbc6eed9",
+    "mode": 493
+  },
+  "Nala/scripts/poses.sh": {
+    "sha256": "dc7538a0f3af1d0fb5c48ad46af37feaae796f31672343e3586c7fd32101704a",
+    "mode": 493
+  },
+  "Nala/scripts/run.sh": {
+    "sha256": "487f9cf3e6c2b4a21f9e5a36adb93ad61a182039a9ece520f0faa23a39f2c93e",
+    "mode": 493
+  },
+  "Nala/scripts/test.sh": {
+    "sha256": "7d3982af1bb1bad1ee3f00d3f81feecfca1e710a2a0975cfacbeebba9c4b4899",
+    "mode": 493
+  },
+  "Nala/shaders/mascot.frag": {
+    "sha256": "db4f69b4673059549e5d539ceaaa64694f7e26b3b0d1579f3b4d6afc06225b27",
+    "mode": 420
+  },
+  "Nala/src/activity.cpp": {
+    "sha256": "473d64cb37b20840ba23a8cca1a7fc015bc654f74a4a352ae341516a21d017c8",
+    "mode": 420
+  },
+  "Nala/src/activity.h": {
+    "sha256": "953432c7ec0ff01a18741880f9adc8ebf08eff37b1502d8fbddb6da2dda4940c",
+    "mode": 420
+  },
+  "Nala/src/backend.cpp": {
+    "sha256": "acbbbb0c81632aa4a0613c79fdeebfc156f6bf41cebfb33f830eb6f32ec11a34",
+    "mode": 420
+  },
+  "Nala/src/backend.h": {
+    "sha256": "d3590f7eace81255a0c7b067dac1c98fb4c206b92278297675fde04413ba9614",
+    "mode": 420
+  },
+  "Nala/src/compositor.cpp": {
+    "sha256": "b91fd928ada792b2115a7ab7e61593e721d3db8147e134a08c0944c3fb0b77bc",
+    "mode": 420
+  },
+  "Nala/src/compositor.h": {
+    "sha256": "854087627f2ca2ea8a26a59c3bb5c33760bade84269d4e525aa4727298c18e66",
+    "mode": 420
+  },
+  "Nala/src/cursor.cpp": {
+    "sha256": "40975aaca5320abd3f017bbdf108e8a58f86dc8bdd7bc41aface941d244eedbe",
+    "mode": 420
+  },
+  "Nala/src/cursor.h": {
+    "sha256": "7c8dc440be175a2b66dc8df18f0c1c990e7fc2f02054f30700d32f35b55db928",
+    "mode": 420
+  },
+  "Nala/src/main.cpp": {
+    "sha256": "fdac1fe3350958a1be8d365dab95267efb5cf7907a0ece636ef8debfbec249fb",
+    "mode": 420
+  },
+  "Nala/src/mascot.cpp": {
+    "sha256": "77e096203ed6a4899e382f60ef12d4740553850143ec6175b4414de554038581",
+    "mode": 420
+  },
+  "Nala/src/mascot.h": {
+    "sha256": "e1827eadcd77ad4d8a2e8fbc944cc27229414b106c2a575149627ef204b56b0e",
+    "mode": 420
+  },
+  "Nala/src/music.cpp": {
+    "sha256": "1dfd5f71afecc92e0e84a1661fd6115e6650d4a1ee6dca055c63068e4da8c16a",
+    "mode": 420
+  },
+  "Nala/src/music.h": {
+    "sha256": "88cd10af704fca52a96eac7af5377f928fca8621edaee977f5b79ed7febc23ab",
+    "mode": 420
+  },
+  "Nala/src/orbits.cpp": {
+    "sha256": "6b9ac1a8381ce8528b66fa0176554a94cdee45b11a27f07077499563a12fb875",
+    "mode": 420
+  },
+  "Nala/src/orbits.h": {
+    "sha256": "22f4ae4ea2cf935f086e76d23eb4baeed1928b5d56a347260f0c122e6a11b1d6",
+    "mode": 420
+  },
+  "Nala/src/selftest.cpp": {
+    "sha256": "57bcc66b500472d1ece5fdb976c30d32d2b6a3a59d6c5730f3e679c9bd2f75bd",
+    "mode": 420
+  },
+  "Nala/src/selftest.h": {
+    "sha256": "780ea5b82705eeb10b2a1bc80e865948b0c88b243fd14fa1dcfab61949b4ee9b",
+    "mode": 420
+  },
+  "Nala/src/stroke.h": {
+    "sha256": "15d73cdcbc6804853384233e776f5990d191fb6a103a2138f6aa869da11435c6",
+    "mode": 420
+  },
+  "Nala/src/theme.cpp": {
+    "sha256": "51d8181918901ac3d9765b12c4bc484ab528a93b6c15753c40f0ddd2079d891d",
+    "mode": 420
+  },
+  "Nala/src/theme.h": {
+    "sha256": "1e374357d7b0af9a2fa3068126e03f11835c5f9dcf2ae49d378966dbc8bddbed",
+    "mode": 420
+  },
+  "Nala/src/trail.cpp": {
+    "sha256": "72524883dc3df738761fc1b1e48fd301229f74d6829d5382f08ba035cd0202e4",
+    "mode": 420
+  },
+  "Nala/src/trail.h": {
+    "sha256": "ebb2db34402b94904071fd527a7ae5bd601dbab090c46a9df91db0f2d531d30f",
+    "mode": 420
+  },
+  "usb-watch/README.md": {
+    "sha256": "fa9d923604542dccbd16bd5fce3d3710d853326867e914830021e76c9b52cf83",
+    "mode": 420
+  },
+  "usb-watch/install.sh": {
+    "sha256": "022e2c6a9a4a5da026818d935a1f139a1e69c6ecb43301c81f904655ffdc4d10",
+    "mode": 493
+  },
+  "usb-watch/usb_watch.py": {
+    "sha256": "887f6facffa1037c201d69c45f796515f68510aec77436c3fbf5bc67677721d2",
+    "mode": 493
+  }
+}

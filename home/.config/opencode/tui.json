@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/tui.json",
+  "attention": {
+    "enabled": true,
+    "notifications": true,
+    "sound": true,
+    "volume": 1.0,
+    "sounds": {
+      "default": "/home/puneet/Downloads/opencode_completion.wav",
+      "question": "/home/puneet/Downloads/opencode_completion.wav",
+      "permission": "/home/puneet/Downloads/opencode_completion.wav",
+      "error": "/home/puneet/Downloads/opencode_completion.wav",
+      "done": "/home/puneet/Downloads/opencode_completion.wav",
+      "subagent_done": "/home/puneet/Downloads/codex_completion.wav"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+.snapshot-*/
+.previous-home/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+auth.json
+credentials.json
+secrets.json
+*.pem
+*.key
+id_rsa*
+id_ed25519*

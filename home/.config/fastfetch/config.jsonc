@@ -1,0 +1,112 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+
+    "logo": {
+        "source": "Arch",
+        "type": "small",
+        "padding": {
+            "top": 1,
+            "left": 2,
+            "right": 2
+        },
+        "color": {
+            "1": "magenta",
+            "2": "blue"
+        }
+    },
+
+    "display": {
+        "separator": " "
+    },
+
+    "modules": [
+        "break",
+        {
+            "type": "title",
+            "key": " "
+        },
+        "separator",
+        "break",
+
+        {
+            "type": "custom",
+            "format": "\u001b[38;2;191;193;255m  \uf0e7 Hardware"
+        },
+        {
+            "type": "host",
+            "key": "\u001b[38;2;191;193;255m  \u001b[38;2;244;178;226m\uf4a4",
+            "keyColor": "38;2;191;193;255"
+        },
+        {
+            "type": "cpu",
+            "key": "\u001b[38;2;191;193;255m  \u001b[38;2;244;178;226m\uf2db",
+            "keyColor": "38;2;191;193;255",
+            "format": "{name} ({cores-physical}C/{cores-logical}T) @ {freq-max}"
+        },
+        {
+            "type": "gpu",
+            "key": "\u001b[38;2;191;193;255m  \u001b[38;2;244;178;226m\uf233",
+            "keyColor": "38;2;191;193;255"
+        },
+        {
+            "type": "memory",
+            "key": "\u001b[38;2;191;193;255m  \u001b[38;2;244;178;226m\ueb9e",
+            "keyColor": "38;2;191;193;255"
+        },
+
+        "break",
+        {
+            "type": "custom",
+            "format": "\u001b[38;2;191;193;255m  \uf17c System"
+        },
+        {
+            "type": "os",
+            "key": "\u001b[38;2;191;193;255m  \u001b[38;2;244;178;226m\uf30b",
+            "keyColor": "38;2;191;193;255"
+        },
+        {
+            "type": "kernel",
+            "key": "\u001b[38;2;191;193;255m  \u001b[38;2;244;178;226m\uf49a",
+            "keyColor": "38;2;191;193;255"
+        },
+        {
+            "type": "packages",
+            "key": "\u001b[38;2;191;193;255m  \u001b[38;2;244;178;226m\ud48e",
+            "keyColor": "38;2;191;193;255"
+        },
+        {
+            "type": "shell",
+            "key": "\u001b[38;2;191;193;255m  \u001b[38;2;244;178;226m\ueb9e",
+            "keyColor": "38;2;191;193;255"
+        },
+
+        "break",
+        {
+            "type": "custom",
+            "format": "\u001b[38;2;191;193;255m  \uf308 Desktop"
+        },
+        {
+            "type": "wm",
+            "key": "\u001b[38;2;191;193;255m  \u001b[38;2;244;178;226m\uf848",
+            "keyColor": "38;2;191;193;255"
+        },
+        {
+            "type": "terminal",
+            "key": "\u001b[38;2;191;193;255m  \u001b[38;2;244;178;226m\ueb9e",
+            "keyColor": "38;2;191;193;255"
+        },
+        {
+            "type": "terminalfont",
+            "key": "\u001b[38;2;191;193;255m  \u001b[38;2;244;178;226m\ud83d\udd24",
+            "keyColor": "38;2;191;193;255"
+        },
+
+        "break",
+
+        {
+            "type": "colors",
+            "symbol": "circle",
+            "paddingLeft": 2
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+[Unit]
+Description=Back up the phone lab vault to this laptop
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/puneet/Documents/Codex/2026-08-23/can
+ExecStart=/usr/bin/bash /home/puneet/Documents/Codex/2026-08-23/can/work/backup-phone-vault.sh --apply

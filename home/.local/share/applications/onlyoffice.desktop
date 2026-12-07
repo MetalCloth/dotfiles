@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=ONLYOFFICE Desktop Editors
+Comment=Create and edit documents, spreadsheets, presentations, and PDFs
+Exec=/home/puneet/.local/bin/onlyoffice %U
+Icon=application-vnd.oasis.opendocument.text
+Terminal=false
+Type=Application
+Categories=Office;WordProcessor;Spreadsheet;Presentation;
+MimeType=application/vnd.openxmlformats-officedocument.wordprocessingml.document;application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;application/vnd.openxmlformats-officedocument.presentationml.presentation;application/msword;application/vnd.ms-excel;application/vnd.ms-powerpoint;application/pdf;

@@ -1,0 +1,25 @@
+[Desktop Entry]
+Type=Application
+Name=ncdu Disk Explorer
+GenericName=Disk Usage Analyzer
+Comment=Find what is filling your disk — midnight colors, precise bars, and Trash recovery
+Exec=/home/puneet/.local/bin/ncdu-view
+Icon=/home/puneet/.local/share/icons/hicolor/scalable/apps/ncdu-explorer.svg
+Terminal=false
+Categories=System;Filesystem;
+Keywords=ncdu;disk;space;storage;cleanup;size;
+StartupNotify=true
+StartupWMClass=ncdu-explorer
+Actions=home;downloads;filesystem;
+
+[Desktop Action home]
+Name=Explore Home
+Exec=/home/puneet/.local/bin/ncdu-view /home/puneet
+
+[Desktop Action downloads]
+Name=Explore Downloads
+Exec=/home/puneet/.local/bin/ncdu-view /home/puneet/Downloads
+
+[Desktop Action filesystem]
+Name=Explore System Disk
+Exec=/home/puneet/.local/bin/ncdu-view --one-file-system /

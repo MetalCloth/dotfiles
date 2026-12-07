@@ -1,0 +1,4 @@
+interface:
+  display_name: "Billing & Pricing"
+  short_description: "Pricing tables, paywalls, and upgrade prompts"
+  default_prompt: "Help me build pricing UI with plan cards, billing toggles, and usage meters"

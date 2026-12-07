@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Tokens & Theming"
+  short_description: "CSS variables, Tailwind config, and dark mode"
+  default_prompt: "Help me set up a design system with semantic tokens, Tailwind, and dark mode"

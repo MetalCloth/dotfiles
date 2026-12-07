@@ -1,0 +1,16 @@
+# Disk Explorer — readable, complete disk accounting.
+--color dark
+--graph-style eighth-block
+--show-graph
+--show-percent
+--show-itemcount
+--show-hidden
+--sort disk-usage-desc
+--enable-natsort
+--extended
+--hide-mtime
+--exclude-kernfs
+--threads 4
+# Confirm first, then move to the desktop Trash instead of permanently deleting.
+--confirm-delete
+--delete-command gio trash --

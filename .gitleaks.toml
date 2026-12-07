@@ -1,0 +1,9 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Two verified VS Code key chords, restricted to the original keybindings file"
+condition = "AND"
+paths = ['''(^|/)home/\.local/share/caelestia/vscode/keybindings\.json$''']
+regexTarget = "line"
+regexes = ['''^\s*"key": "(?:ctrl\+shift\+down|shift\+alt\+down)",?\s*$''']

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dashboard Layout"
+  short_description: "KPI cards, charts, and responsive dashboard grids"
+  default_prompt: "Help me build a dashboard with stat cards, charts, and responsive layout"

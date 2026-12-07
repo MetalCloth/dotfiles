@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend Design"
+  short_description: "Distinctive visual design for web UI"
+  default_prompt: "Help me create distinctive, intentional visual design for a web page or component"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notifications & Toasts"
+  short_description: "Toasts, alerts, and notification center"
+  default_prompt: "Help me implement toast notifications, inline alerts, and user feedback"

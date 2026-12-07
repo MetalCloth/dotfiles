@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=One-armed robber
+Comment=Play this game on Steam
+Exec=steam steam://rungameid/2551020
+Icon=steam_icon_2551020
+Terminal=false
+Type=Application
+Categories=Game;

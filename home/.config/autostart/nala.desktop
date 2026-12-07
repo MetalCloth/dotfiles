@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Nala
+Comment=Desktop companion
+Exec=/usr/bin/nala
+Terminal=false
+X-GNOME-Autostart-enabled=true

@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /home/puneet/.local/bin/lutris lutris:rungame/beatrice-lesgo "$@"

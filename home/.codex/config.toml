@@ -1,0 +1,88 @@
+model = "gpt-6.1-sol"
+model_reasoning_effort = "high"
+service_tier = "default"
+[notice.model_migrations]
+"gpt-5.4" = "gpt-5.5"
+
+[tui]
+screen_reader_detection_done = true
+
+[tui.model_availability_nux]
+"gpt-5.5" = 4
+"gpt-5.6-sol" = 4
+"gpt-6.1-sol" = 2
+
+[plugins."superpowers@openai-curated"]
+enabled = true
+
+[plugins."ponytail@ponytail"]
+enabled = true
+
+[plugins."google-calendar@openai-curated"]
+enabled = true
+
+[plugins."slack@openai-curated"]
+enabled = true
+
+[plugins."documents@openai-primary-runtime"]
+enabled = true
+
+[plugins."pdf@openai-primary-runtime"]
+enabled = true
+
+[plugins."spreadsheets@openai-primary-runtime"]
+enabled = true
+
+[plugins."presentations@openai-primary-runtime"]
+enabled = true
+
+[plugins."template-creator@openai-primary-runtime"]
+enabled = true
+
+[marketplaces.ponytail]
+last_updated = "2026-08-08T10:56:22Z"
+last_revision = "2ed6c52c9d7e5e56942508591085fd45dea277d3"
+source_type = "git"
+source = "https://github.com/DietrichGebert/ponytail.git"
+
+[marketplaces.openai-primary-runtime]
+source_type = "local"
+source = "/home/puneet/.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime"
+
+[features]
+js_repl = false
+
+[mcp_servers.leetcode]
+command = "npx"
+args = ["-y", "@jinzcdev/leetcode-mcp-server", "--site", "global"]
+
+[desktop]
+conversationDetailMode = "STEPS_COMMANDS"
+ambient-suggestions-enabled = true
+followUpQueueMode = "queue"
+keepRemoteControlAwakeWhilePluggedIn = false
+enabled-reasoning-efforts = ["low", "medium", "high", "xhigh", "ultra", "max"]
+appearanceTheme = "system"
+appearanceLightCodeThemeId = "codex"
+selected-avatar-id = "null-signal"
+avatar-overlay-mascot-width-px = 99
+notifications-turn-mode = "always"
+show-context-window-usage = true
+
+[desktop.appearanceLightChromeTheme]
+accent = "#0169cc"
+contrast = 45
+ink = "#0d0d0d"
+opaqueWindows = false
+surface = "#ffffff"
+
+[desktop.appearanceLightChromeTheme.fonts]
+
+[desktop.appearanceLightChromeTheme.semanticColors]
+diffAdded = "#00a240"
+diffRemoved = "#e02e2a"
+skill = "#751ed9"
+
+[mcp_servers.devrelay-gateway]
+command = "/home/puneet/.devrelay/bin/dev_mlh_mcp_server"
+args = ["--stdio"]

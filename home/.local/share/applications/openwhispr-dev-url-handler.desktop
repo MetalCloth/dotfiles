@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=OpenWhispr
+Exec=/home/puneet/openwhispr/node_modules/electron/dist/electron /home/puneet/openwhispr/--ozone-platform=x11 %U
+Terminal=false
+NoDisplay=true
+MimeType=x-scheme-handler/openwhispr-dev;

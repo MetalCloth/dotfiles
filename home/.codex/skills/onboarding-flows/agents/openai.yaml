@@ -1,0 +1,4 @@
+interface:
+  display_name: "Onboarding Flows"
+  short_description: "Multi-step wizards and setup checklists"
+  default_prompt: "Help me build onboarding wizards, setup checklists, and progressive disclosure flows"

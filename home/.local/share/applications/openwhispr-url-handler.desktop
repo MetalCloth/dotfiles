@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=OpenWhispr
+Exec=/home/puneet/Applications/OpenWhispr-1.10.4-linux-x86_64.AppImage %U
+Terminal=false
+NoDisplay=true
+MimeType=x-scheme-handler/openwhispr;

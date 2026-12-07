@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily phone lab vault backup
+
+[Timer]
+OnCalendar=*-*-* 02:00:00
+Persistent=true
+Unit=phone-vault-backup.service
+
+[Install]
+WantedBy=timers.target

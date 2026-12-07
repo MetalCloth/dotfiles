@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=OpenCode
+Exec=/home/puneet/.opencode/bin/opencode
+Icon=opencode
+Type=Application
+Terminal=true
+Categories=Development;

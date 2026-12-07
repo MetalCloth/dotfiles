@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=rundll32
+MimeType=application/pkix-cert;
+Exec=env "WINEPREFIX=/home/puneet/.local/share/beatrice-lesgo/wineprefix" wine start /ProgIDOpen "CERFile" %f
+NoDisplay=true
+StartupNotify=true
+Icon=5742_rundll32.0

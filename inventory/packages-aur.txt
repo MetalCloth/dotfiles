@@ -1,0 +1,11 @@
+brave-bin
+caelestia-meta
+dotool
+google-chrome
+libjxl012-compat
+postman-bin
+spotify
+visual-studio-code-bin
+windscribe
+xone-dkms
+zen-browser-bin

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Hollow Knight
+Comment=Metroidvania action-adventure game
+Exec=env WINEPREFIX=/home/puneet/.wine wine "C:\\Hollow Knight\\hollow_knight.exe"
+Type=Application
+StartupNotify=true
+Path=/home/puneet/.wine/drive_c/Hollow Knight/
+Icon=3201_hollow_knight.0
+StartupWMClass=hollow_knight.exe
+Categories=Game;ActionGame;
+Terminal=false

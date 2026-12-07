@@ -1,0 +1,4 @@
+interface:
+  display_name: "Modals & Dialogs"
+  short_description: "Dialog, Sheet, Drawer, and AlertDialog patterns"
+  default_prompt: "Help me build modals, sheets, and confirmation dialogs with proper focus management"

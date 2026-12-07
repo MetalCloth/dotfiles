@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=OpenWhispr
+GenericName=Dictation
+Comment=Privacy-first voice-to-text dictation and meeting notes
+Exec=/home/puneet/Applications/OpenWhispr-1.10.4-linux-x86_64.AppImage %U
+Icon=openwhispr
+Terminal=false
+Categories=Utility;
+Keywords=dictation;speech;transcription;voice;whisper;
+StartupNotify=true
+StartupWMClass=OpenWhispr

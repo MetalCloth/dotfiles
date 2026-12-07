@@ -1,0 +1,92 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+REAL_CMATRIX="/usr/bin/cmatrix"
+THEME_SEQUENCES="${HOME}/.local/state/caelestia/sequences.txt"
+
+if [[ ! -x "$REAL_CMATRIX" ]]; then
+  echo "cmatrix binary not found at $REAL_CMATRIX" >&2
+  exit 1
+fi
+
+if [[ "${1:-}" == "--raw" ]]; then
+  shift
+  exec "$REAL_CMATRIX" "$@"
+fi
+
+# Curated defaults tuned for the user's dark Caelestia-style terminal palette:
+# - classic green matrix by default
+# - async scroll for smoother motion
+# - slightly faster refresh without becoming noisy
+# - no bold glyphs, which looks cleaner with transparent foot backgrounds
+COLOR="${CMATRIX_COLOR:-green}"
+DELAY="${CMATRIX_DELAY:-2}"
+
+user_supplied_color=false
+user_supplied_delay=false
+
+for arg in "$@"; do
+  case "$arg" in
+    -C|--color)
+      user_supplied_color=true
+      ;;
+    -u|--update|--delay)
+      user_supplied_delay=true
+      ;;
+  esac
+done
+
+effective_color="$COLOR"
+for ((i = 1; i <= $#; i++)); do
+  if [[ "${!i}" == "-C" ]] && (( i < $# )); then
+    next_index=$((i + 1))
+    effective_color="${!next_index}"
+  fi
+done
+
+restore_theme() {
+  if [[ -r "$THEME_SEQUENCES" ]]; then
+    cat "$THEME_SEQUENCES"
+  fi
+}
+
+apply_cmatrix_palette() {
+  local bg="rgb:13/13/17"
+
+  if [[ -r "$THEME_SEQUENCES" ]]; then
+    local extracted
+    extracted="$(grep -o '11;rgb:[^\\]*' "$THEME_SEQUENCES" | head -n1 | cut -d';' -f2- || true)"
+    if [[ -n "$extracted" ]]; then
+      bg="$extracted"
+    fi
+  fi
+
+  # Align both the terminal background and palette slot 0 so ncurses apps that
+  # paint "black" inherit the same canvas tone as the shell.
+  printf '\033]11;%s\033\\' "$bg"
+  printf '\033]4;0;%s\033\\' "$bg"
+
+  if [[ "$effective_color" == "green" ]]; then
+    # Override ANSI green for the duration of cmatrix so themed cyan palettes
+    # still render a true "hacker green".
+    printf '\033]4;2;rgb:66/ff/66\033\\'
+    printf '\033]4;10;rgb:98/ff/98\033\\'
+  fi
+}
+
+trap restore_theme EXIT
+apply_cmatrix_palette
+
+args=(-a -n)
+
+if [[ "$user_supplied_delay" == false ]]; then
+  args+=(-u "$DELAY")
+fi
+
+if [[ "$user_supplied_color" == false ]]; then
+  args+=(-C "$COLOR")
+fi
+
+args+=("$@")
+
+exec "$REAL_CMATRIX" "${args[@]}"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Settings Pages"
+  short_description: "Account, profile, team, and workspace settings"
+  default_prompt: "Help me build settings pages with sectioned layouts and danger zones"

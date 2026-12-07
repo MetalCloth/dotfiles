@@ -1,0 +1,11 @@
+[Unit]
+Description=Notification Sound Daemon
+After=graphical-session.target
+
+[Service]
+ExecStart=/home/puneet/.config/opencode/sounds/notif-sound-daemon.sh
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target

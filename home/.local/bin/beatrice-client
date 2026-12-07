@@ -1,0 +1,5 @@
+#!/bin/sh
+# WebView2 needs software rendering and this sandbox workaround under Wine.
+export WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS="${WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS:-} --disable-gpu --no-sandbox"
+cd /home/puneet/.local/opt/beatrice-client || exit 1
+exec /usr/bin/wine /home/puneet/.local/opt/beatrice-client/beatrice-client.exe "$@"

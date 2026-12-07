@@ -1,0 +1,4 @@
+interface:
+  display_name: "Empty & Loading States"
+  short_description: "Skeletons, empty states, error states, and optimistic UI"
+  default_prompt: "Help me implement loading skeletons, empty states, and error handling for data views"

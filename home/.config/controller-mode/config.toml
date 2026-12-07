@@ -1,0 +1,31 @@
+profile = "browser"
+device_match = ""
+deadzone = 0.18
+pointer_speed = 26.0
+pointer_acceleration = 1.8
+scroll_speed = 2
+
+[axis]
+x_axis = "ABS_X"
+y_axis = "ABS_Y"
+scroll_axis = "ABS_RY"
+invert_x = false
+invert_y = false
+invert_scroll = false
+
+[dashboard]
+host = "127.0.0.1"
+port = 8765
+open_browser = false
+
+[mappings]
+btn_east = "browser_back"
+btn_north = "close_tab"
+btn_select = "browser_forward"
+btn_south = "left_click"
+btn_start = "toggle_pause"
+btn_thumbl = "middle_click"
+btn_thumbr = "play_pause"
+btn_tl = "prev_tab"
+btn_tr = "next_tab"
+btn_west = "new_tab"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Accessible Components"
+  short_description: "WCAG 2.2 AA compliance for interactive UI"
+  default_prompt: "Help me build accessible React components with proper ARIA, keyboard navigation, and focus management"

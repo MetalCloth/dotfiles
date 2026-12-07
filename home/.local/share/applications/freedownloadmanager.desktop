@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Free Download Manager
+GenericName=Download Manager
+Comment=Manage and accelerate downloads
+Exec=/home/puneet/.local/opt/freedownloadmanager/fdm %U
+Icon=/home/puneet/.local/opt/freedownloadmanager/icon.png
+Terminal=false
+Categories=Network;FileTransfer;Qt;
+Keywords=download;torrent;fdm;
+StartupNotify=true

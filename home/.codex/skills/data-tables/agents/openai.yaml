@@ -1,0 +1,4 @@
+interface:
+  display_name: "Data Tables"
+  short_description: "TanStack Table with sorting, filtering, and bulk actions"
+  default_prompt: "Help me build data tables with sorting, filtering, pagination, and row selection"

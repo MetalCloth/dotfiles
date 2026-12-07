@@ -1,0 +1,11 @@
+[Unit]
+Description=Check Phone Lab every five minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=5min
+Persistent=true
+Unit=phone-lab-monitor.service
+
+[Install]
+WantedBy=timers.target
