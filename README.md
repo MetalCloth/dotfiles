@@ -1,6 +1,6 @@
 # Puneet's dotfiles and custom tools
 
-Private recovery snapshot for an EndeavourOS / Arch Linux desktop.
+Recovery snapshot for an EndeavourOS / Arch Linux desktop.
 
 `home/` mirrors selected paths under `/home/puneet`. It includes Hyprland and
 Caelestia/Quickshell, terminal and shell preferences, GTK themes, editor settings,
@@ -36,7 +36,7 @@ rules might otherwise omit. Never force-add unrelated home directories.
 ## Recover on a replacement machine
 
 1. Install Git, Python 3.10+, and GitHub CLI using your system package manager.
-2. Run `gh auth login` to sign in to the GitHub account with access to this private repo.
+2. Run `gh auth login` to sign in to the GitHub account with access to this repo.
 3. Clone to a permanent user location:
 
    ```bash
@@ -82,7 +82,8 @@ are excluded because they can hold secrets; aliases/functions in config files re
 The script skips suspicious files and records their paths and line numbers without
 copying the suspected value. Third-party code retains its original license files.
 
-Keep this repository private. Keep irreplaceable personal files and recovery keys
+This repository is public. Review each update for credentials and personal details.
+Keep irreplaceable personal files and recovery keys
 in a separate backup. Do not run upstream install scripts without reviewing them.
 
 ## Verify recovery
